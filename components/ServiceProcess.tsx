@@ -26,7 +26,7 @@ export default function ServiceProcess({ heading, steps, centeredFour = false }:
           {steps.map((step, i) => (
             <Reveal key={step.number} delay={i * 0.08} className="h-full">
               <div className="relative flex h-full flex-col items-center rounded-3xl bg-cream p-5 text-center transition-shadow duration-300 hover:shadow-xl hover:shadow-ink/10 md:p-6">
-                <span className="absolute left-4 top-4 grid h-8 w-8 place-items-center rounded-full bg-brand text-xs font-bold text-white">
+                <span className="absolute left-4 top-4 grid h-8 w-8 place-items-center rounded-full bg-brand text-xs font-bold text-ink">
                   {step.number}
                 </span>
                 <div className="mt-6 grid h-14 w-14 place-items-center rounded-full bg-white">

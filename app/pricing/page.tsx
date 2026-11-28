@@ -158,7 +158,7 @@ export default function PricingPage() {
                     {t.badge === "Most Popular" ? "Studio + Lifestyle" : t.badge}
                   </span>
                 )}
-                <h3 className="font-display text-lg font-semibold text-brand-readable">
+                <h3 className={`font-display text-lg font-semibold ${t.featured ? "text-brand" : "text-brand-readable"}`}>
                   {t.name}
                 </h3>
                 <p

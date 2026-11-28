@@ -1225,7 +1225,7 @@ export default function ServiceSlugPage({
         <section key={section.title} className="container-site py-8">
           <Reveal>
             <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
-              <h2 className="font-display text-3xl font-bold text-brand sm:text-4xl">{section.title}</h2>
+              <h2 className="font-display text-3xl font-bold text-brand-readable sm:text-4xl">{section.title}</h2>
               {section.intro && <p className="mt-5 leading-relaxed text-ink-soft">{section.intro}</p>}
               {section.items && <ul className="mt-4 list-disc space-y-2 pl-6 text-ink-soft">{section.items.map(item => <li key={item}>{item}</li>)}</ul>}
               {section.paragraphs.map(paragraph => <p key={paragraph} className="mt-4 leading-relaxed text-ink-soft">{paragraph}</p>)}
