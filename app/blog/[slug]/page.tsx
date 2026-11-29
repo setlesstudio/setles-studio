@@ -221,9 +221,9 @@ export default async function BlogPostPage({
           {params.slug === comparisonSlug && (
             <section aria-labelledby="studio-shoot-question" className="mb-12 space-y-5 text-ink-soft">
               <h2 id="studio-shoot-question" className="font-display text-2xl font-semibold text-ink sm:text-3xl">
-                Can an AI fashion photoshoot replace a traditional studio shoot?
+                How realistic are AI fashion models compared with a studio photoshoot?
               </h2>
-              <p>For catalog images, often yes. A clear flat lay can give you enough detail to create an on-model front view and a lifestyle image for a collection launch. Book a physical shoot when the buying decision depends on how a skirt moves, how sheer a blouse looks in daylight, or where a hem falls on someone wearing a particular size.</p>
+              <p>AI on-model images can look convincing in a front-facing catalog shot when the reference clearly shows the garment and its details. In the navy set below, the front view gives you a better look at the neckline and shorts. The seated pose partly hides the waistband. Use a photo of the actual garment for details a generated view cannot prove, such as fabric transparency, movement, or where a hem falls on someone wearing a particular size.</p>
               <h3 className="font-display text-xl font-semibold text-ink">One navy workout set, three ways to see it</h3>
               <p>Start with the tank and shorts on their own. In the outdoor front view, follow the neckline and compare the length of the shorts with the original. In the reading scene, notice how the seated pose changes what you can see of the waistband. The front view helps a shopper inspect the design. The seated image gives the same outfit a setting for a campaign.</p>
               <div className="grid gap-4 sm:grid-cols-3">
@@ -241,6 +241,7 @@ export default async function BlogPostPage({
                 ))}
               </div>
               <p>For your first test, choose one garment with a detail a customer would recognize immediately, such as an asymmetrical strap or an embroidered logo. Send a close-up of that detail with the flat lay. Compare both references with the finished image before approving the rest of the collection. For sizing questions, use measurements from the actual garment.</p>
+              <p>To see how we check print placement, compare the original flat lay and the two finished views in our <Link className="font-semibold text-ink underline decoration-brand" href="/blog/ai-fashion-photography-case-study-us-fashion-brands">on-model fashion photography case study</Link>. For a wider collection launch, see how the same approach can produce <Link className="font-semibold text-ink underline decoration-brand" href="/services/luxury-fashion-ai-campaign">coordinated fashion campaign images</Link>.</p>
               <Link className="inline-block font-semibold text-ink underline decoration-brand" href="/services/realistic-ai-studio-photography">See our on-model photography for clothing brands</Link>
             </section>
           )}

@@ -309,17 +309,17 @@ const services: Record<string, ServiceData> = {
     }
   },
   "beforeAfter": {
-    "heading": "Turn Apparel Product Photos into Fashion Campaign Images",
-    "introduction": "Transform simple clothing product images into professional fashion campaign photography. We use your original product references to create realistic AI fashion models, natural poses and carefully selected campaign backgrounds while focusing on accurate garment colors, fit, fabric textures and design details.",
+    "heading": "From Product Photo to Fashion Campaign: A Desert Knitwear Example",
+    "introduction": "The reference for this desert editorial is a white halter knit dress with black trim. The two finished views give an apparel brand different ways to show the same piece. Use the wider view to introduce the collection and the angled view to show the dress in context. Compare the neckline, edge trim and overall shape with the original before choosing images for the launch.",
     "before": "/images/campaign-desert-knit-dress-product.jpg",
-    "beforeCaption": "Original product photograph of the white halter knit dress with black trim.",
+    "beforeCaption": "Product reference. Use the original photo to check the halter neckline, black trim and shape.",
     "beforeAlt": "White halter knit dress with black trim shown as a product reference",
     "after": "/images/ai-fashimodel-photography.webp",
     "afterAlt": "AI model wearing a white halter knit maxi dress and sunglasses in the desert",
-    "afterCaption": "SetlesStudio presents the white knit dress on an AI model in a desert campaign scene.",
+    "afterCaption": "On-model campaign view. Use the full outfit and desert setting for a lookbook opener or launch email.",
     "after2": "/images/ai-apparel-lifestyle-campaign.webp",
     "after2Alt": "AI model in a white knit dress posing beside a rock in the desert",
-    "after2Caption": "A second campaign pose shows the dress from the side beside a desert rock."
+    "after2Caption": "Alternate campaign angle. Use the side pose for a lookbook sequence or a second social crop."
   },
   "description": {
     "titleHighlight": "AI Fashion Campaign Photography",
