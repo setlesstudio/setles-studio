@@ -14,6 +14,7 @@ import { blogTitle, breadcrumbData } from "@/lib/seo";
 
 export const revalidate = 60;
 
+const portraitCaseStudySlug = "ai-fashion-photography-case-study-us-fashion-brands";
 const comparisonSlug = "ai-fashion-photography-vs-traditional-photoshoot-which-one-actually-fits-your-brand";
 
 const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
@@ -96,8 +97,8 @@ export async function generateMetadata({
       images: [
         {
           url: blogImage,
-          width: 1200,
-          height: 630,
+          width: params.slug === portraitCaseStudySlug ? 1440 : 1200,
+          height: params.slug === portraitCaseStudySlug ? 1800 : 630,
           alt: title,
         },
       ],
@@ -205,11 +206,11 @@ export default async function BlogPostPage({
 
         {post.image && (
           <div className="container-site mt-12 max-w-5xl">
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream">
+            <div className={`relative w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream ${params.slug === portraitCaseStudySlug ? "mx-auto aspect-[4/5] max-w-lg" : "aspect-[16/9]"}`}>
               <img
                 src={post.image}
                   {...coverSizes(post.image, "(min-width: 1024px) 960px, 100vw")}
-                alt={imageDescription(post.image, post.title)}
+                alt={imageDescription(post.image, params.slug === portraitCaseStudySlug ? "SetlesStudio case study cover with an AI model wearing a black graphic top" : post.title)}
                 className="object-cover w-full h-full"
               />
             </div>
