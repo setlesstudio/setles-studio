@@ -1073,7 +1073,7 @@ export default function ServiceSlugPage({
       <div className="container-site pb-10">
         <p className="leading-relaxed text-ink-soft">
           Planning a campaign? Our{" "}
-          <Link href="/blog/ai-video-ads-for-fashion-brands" className="font-medium text-brand-readable underline">
+          <Link href="/blog/ai-video-ads-for-fashion-brands" className="font-medium text-ink underline decoration-brand">
             guide to AI video ads for fashion brands
           </Link>{" "}
           covers production costs, creative testing, and platform disclosure.
@@ -1120,7 +1120,7 @@ export default function ServiceSlugPage({
         lifestylePhotos={lifestylePhotos}
         lightStudio={lightStudio}
         eyebrow={svc.hero.eyebrow}
-        title={handbagPhotos ? <><span className="block lg:whitespace-nowrap">{svc.hero.titlePrefix}</span><span className="block text-brand-readable lg:text-brand lg:whitespace-nowrap">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span><span className="block text-brand-readable">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-brand-readable md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-brand-readable lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
+        title={handbagPhotos ? <><span className="block lg:whitespace-nowrap">{svc.hero.titlePrefix}</span><span className="block text-ink lg:text-brand lg:whitespace-nowrap">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span><span className="block text-ink">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-ink lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
         text={handbagPhotos ? <><span className="lg:block">Turn your bag photos into realistic AI images.</span>{" "}<span className="lg:block">Create studio, lifestyle, and model photography.</span>{" "}<span className="lg:block">Made for ecommerce stores and fashion brands.</span></> : svc.hero.subtitle}
         image={svc.hero.image}
         imageMobile={svc.hero.mobileImage}
@@ -1144,7 +1144,7 @@ export default function ServiceSlugPage({
             <div className="mb-6 max-w-3xl">
               <p className="eyebrow">Beauty, skincare and fragrance</p>
               <h2 className="mt-2 font-display text-3xl font-semibold text-ink">From product photos to brand campaigns</h2>
-              <p className="mt-3 leading-relaxed text-ink-soft">Explore sunscreen product photography, AI model portraits and perfume campaign images. Start with a clear product reference, then build a coordinated collection of studio and lifestyle visuals. See our <Link href="/blog/ai-skincare-product-photography-ecommerce-guide" className="font-semibold text-brand-readable underline underline-offset-4">skincare photography guide</Link> for a shot list.</p>
+              <p className="mt-3 leading-relaxed text-ink-soft">Explore sunscreen product photography, AI model portraits and perfume campaign images. Start with a clear product reference, then build a coordinated collection of studio and lifestyle visuals. See our <Link href="/blog/ai-skincare-product-photography-ecommerce-guide" className="font-semibold text-ink underline decoration-brand underline-offset-4">skincare photography guide</Link> for a shot list.</p>
             </div>
             <div className="mx-auto grid max-w-5xl grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
               {beautyGallery.map((photo) => (
@@ -1166,7 +1166,7 @@ export default function ServiceSlugPage({
         <Reveal>
           <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
             <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
-              <span className="text-brand-readable">{svc.description.titleHighlight}</span>{" "}
+              <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">{svc.description.titleHighlight}</span>{" "}
               <span className="text-ink">{svc.description.titleSuffix}</span>
             </h2>
             {svc.description.paragraphs.map((p, i) => (
@@ -1177,7 +1177,7 @@ export default function ServiceSlugPage({
             {lifestylePhotos && (
               <p className="mt-4 leading-relaxed text-ink-soft">
                 Planning a collection launch? Read our{" "}
-                <Link href="/blog/ai-fashion-product-photography-studio-or-lifestyle" className="font-medium text-brand-readable underline">
+                <Link href="/blog/ai-fashion-product-photography-studio-or-lifestyle" className="font-medium text-ink underline decoration-brand">
                   studio or lifestyle photography guide
                 </Link>{" "}
                 to decide which image type should lead your product page and campaign.
@@ -1187,27 +1187,27 @@ export default function ServiceSlugPage({
               <>
                 <p className="mt-4 leading-relaxed text-ink-soft">
                   Working on a skincare collection? See our{" "}
-                  <Link href="/services/ai-beauty-skincare-photography" className="font-medium text-brand-readable underline">
+                  <Link href="/services/ai-beauty-skincare-photography" className="font-medium text-ink underline decoration-brand">
                     beauty and skincare product photography examples
                   </Link>.
                 </p>
                 <p className="mt-4 leading-relaxed text-ink-soft">
                   Prepping a catalog shoot? Read our{" "}
-                  <Link href="/blog/clothing-photography-guide-shoot-like-a-pro-studio" className="font-medium text-brand-readable underline">
+                  <Link href="/blog/clothing-photography-guide-shoot-like-a-pro-studio" className="font-medium text-ink underline decoration-brand">
                     clothing photography guide
                   </Link>{" "}
                   and{" "}
-                  <Link href="/blog/ecommerce-product-photography-tips-2026-increase-sales" className="font-medium text-brand-readable underline">
+                  <Link href="/blog/ecommerce-product-photography-tips-2026-increase-sales" className="font-medium text-ink underline decoration-brand">
                     ecommerce product photography tips
                   </Link>.
                 </p>
                 <p className="mt-4 leading-relaxed text-ink-soft">
                   Considering AI for your next collection? See how to{" "}
-                  <Link href="/blog/ai-fashion-fabric-texture-fix-guide" className="font-medium text-brand-readable underline">
+                  <Link href="/blog/ai-fashion-fabric-texture-fix-guide" className="font-medium text-ink underline decoration-brand">
                     improve AI fabric texture
                   </Link>{" "}
                   and{" "}
-                  <Link href="/blog/ai-fashion-photography-cuts-ecommerce-content-costs" className="font-medium text-brand-readable underline">
+                  <Link href="/blog/ai-fashion-photography-cuts-ecommerce-content-costs" className="font-medium text-ink underline decoration-brand">
                     compare AI and traditional photography costs
                   </Link>.
                 </p>
@@ -1225,7 +1225,7 @@ export default function ServiceSlugPage({
         <section key={section.title} className="container-site py-8">
           <Reveal>
             <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
-              <h2 className="font-display text-3xl font-bold text-brand-readable sm:text-4xl">{section.title}</h2>
+              <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">{section.title}</h2>
               {section.intro && <p className="mt-5 leading-relaxed text-ink-soft">{section.intro}</p>}
               {section.items && <ul className="mt-4 list-disc space-y-2 pl-6 text-ink-soft">{section.items.map(item => <li key={item}>{item}</li>)}</ul>}
               {section.paragraphs.map(paragraph => <p key={paragraph} className="mt-4 leading-relaxed text-ink-soft">{paragraph}</p>)}

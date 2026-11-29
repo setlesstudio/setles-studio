@@ -150,7 +150,7 @@ export default function AboutPage() {
         <Reveal>
           <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
             <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
-              Trusted Expertise. <span className="text-brand-readable">Proven Results.</span>
+              Trusted Expertise. <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Proven Results.</span>
             </h2>
             <p className="mt-8 text-justify leading-relaxed text-ink-soft">
               Our team has worked with fashion brands worldwide through
@@ -245,7 +245,7 @@ export default function AboutPage() {
           />
           {process.map((p, i) => (
             <Reveal key={p.step} delay={i * 0.1} className="relative text-center">
-              <span className="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border-2 border-brand bg-white font-display font-bold text-brand-readable">
+              <span className="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border-2 border-brand bg-white font-display font-bold text-ink">
                 {p.step}
               </span>
               <h3 className="mt-4 font-display text-lg font-semibold">{p.title}</h3>
@@ -260,11 +260,11 @@ export default function AboutPage() {
       <section className="container-site py-14" aria-labelledby="about-faq-heading">
         <h2 id="about-faq-heading" className="mb-8 text-center font-display text-2xl font-semibold sm:text-3xl">Questions About Our AI Fashion and Product Photography Services</h2>
         <FAQ faqs={aboutFaqs} />
-        <p className="mt-8 text-center text-ink-soft">Explore our <Link href="/services" className="text-brand-readable underline">AI photography services</Link>, <Link href="/portfolio" className="text-brand-readable underline">portfolio</Link>, and <Link href="/pricing" className="text-brand-readable underline">pricing</Link>. You can also <Link href="/contact" className="text-brand-readable underline">request a photography sample</Link> for your collection.</p>
+        <p className="mt-8 text-center text-ink-soft">Explore our <Link href="/services" className="text-ink underline decoration-brand">AI photography services</Link>, <Link href="/portfolio" className="text-ink underline decoration-brand">portfolio</Link>, and <Link href="/pricing" className="text-ink underline decoration-brand">pricing</Link>. You can also <Link href="/contact" className="text-ink underline decoration-brand">request a photography sample</Link> for your collection.</p>
       </section>
       <section className="bg-cream px-6 py-16 text-center">
         <div className="mx-auto max-w-3xl">
-          <h2 className="font-display text-3xl font-semibold sm:text-4xl">Let’s create your next <span className="text-brand-readable">product images</span></h2>
+          <h2 className="font-display text-3xl font-semibold sm:text-4xl">Let’s create your next <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">product images</span></h2>
           <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-ink-soft">Share your product photos, creative references, and image requirements. We’ll help you plan AI product photography for your collection, online store, or next campaign.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to discuss AI product photography with SetlesStudio.")}`} className="btn-primary">Discuss Your Project</a>

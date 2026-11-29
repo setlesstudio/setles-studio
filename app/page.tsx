@@ -256,7 +256,7 @@ export default function HomePage() {
           />
           {process.map((p, i) => (
             <Reveal key={p.step} delay={i * 0.1} className="relative text-center">
-              <span className="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border-2 border-brand bg-white font-display font-bold text-brand-readable">
+              <span className="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border-2 border-brand bg-white font-display font-bold text-ink">
                 {p.step}
               </span>
               <h3 className="mt-4 font-display text-lg font-semibold">

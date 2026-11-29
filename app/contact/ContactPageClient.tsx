@@ -276,7 +276,7 @@ export default function ContactPageClient() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-widest text-ink-soft">{label}</p>
                 {href ? (
-                  <a href={href} className="mt-0.5 font-semibold text-brand-readable hover:underline">
+                  <a href={href} className="mt-0.5 font-semibold text-ink underline decoration-brand">
                     {value}
                   </a>
                 ) : (

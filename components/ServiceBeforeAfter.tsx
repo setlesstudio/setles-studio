@@ -57,7 +57,7 @@ export default function ServiceBeforeAfter({
     ];
     return (
       <section className="container-site py-8 md:py-12">
-        {heading && <h2 className="mb-4 text-center font-display text-3xl font-semibold text-brand-readable sm:text-4xl">{heading}</h2>}
+        {heading && <h2 className="mb-4 text-center font-display text-3xl font-semibold text-ink sm:text-4xl">{heading}</h2>}
         {introduction && <p className="mx-auto mb-8 max-w-3xl text-center leading-relaxed text-ink-soft">{introduction}</p>}
         <div className={`mx-auto grid max-w-[240px] grid-cols-1 items-start gap-4 md:gap-5 ${photos.length === 3 ? "md:max-w-[820px] md:grid-cols-3" : "md:max-w-[540px] md:grid-cols-2"}`}>
           {photos.map((photo) => (
@@ -87,7 +87,7 @@ export default function ServiceBeforeAfter({
 
   return (
     <section className="container-site py-8 md:py-12">
-      {heading && <h2 className="mb-4 text-center font-display text-3xl font-semibold text-brand-readable sm:text-4xl">{heading}</h2>}
+      {heading && <h2 className="mb-4 text-center font-display text-3xl font-semibold text-ink sm:text-4xl">{heading}</h2>}
       {introduction && <p className="mx-auto mb-8 max-w-3xl text-center leading-relaxed text-ink-soft">{introduction}</p>}
       <div className={`grid gap-4 ${hasTwo ? "md:grid-cols-[0.8fr_1fr_1fr]" : afterVideo ? "md:grid-cols-[1fr_0.45fr]" : "md:grid-cols-[0.8fr_1fr]"}`}>
         {/* Before */}

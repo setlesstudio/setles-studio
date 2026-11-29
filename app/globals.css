@@ -39,7 +39,7 @@ body {
     @apply btn border border-white/30 text-white hover:bg-white hover:text-ink;
   }
   .eyebrow {
-    @apply text-xs font-bold uppercase tracking-[0.22em] text-brand-readable;
+    @apply text-xs font-bold uppercase tracking-[0.22em] text-ink;
   }
   .card {
     @apply rounded-3xl border border-ink/[0.06] bg-white shadow-[0_2px_24px_-12px_rgba(28,24,20,0.12)];

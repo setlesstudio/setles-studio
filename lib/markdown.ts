@@ -108,7 +108,7 @@ function processInlineFormatting(text: string): string {
     (_, linkText, url) => {
       const isExternal = url.startsWith("http");
       const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
-      return `<a href="${url}" ${targetAttr} class="text-brand-readable font-semibold underline decoration-brand/30 hover:decoration-brand hover:text-brand-readable transition-all">${linkText}</a>`;
+      return `<a href="${url}" ${targetAttr} class="text-ink font-semibold underline decoration-brand transition-all">${linkText}</a>`;
     }
   );
 
@@ -118,7 +118,7 @@ function processInlineFormatting(text: string): string {
     (_, url, linkText) => {
       const isExternal = url.startsWith("http");
       const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
-      return `<a href="${url}" ${targetAttr} class="text-brand-readable font-semibold underline decoration-brand/30 hover:decoration-brand hover:text-brand-readable transition-all">${linkText}</a>`;
+      return `<a href="${url}" ${targetAttr} class="text-ink font-semibold underline decoration-brand transition-all">${linkText}</a>`;
     }
   );
 
