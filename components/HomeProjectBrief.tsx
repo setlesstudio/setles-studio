@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
+import { site } from "@/lib/data";
 
 export default function HomeProjectBrief() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -38,7 +39,7 @@ export default function HomeProjectBrief() {
         {status === "sending" ? "Sending…" : "Send the brief"} <ArrowRight size={16} aria-hidden="true" />
       </button>
       <p role="status" className="mt-2 text-center text-xs leading-relaxed text-white">
-        {status === "sent" ? "Your brief has been sent. We’ll reply to your email." : status === "error" ? "Your brief couldn’t be sent. Please try again or message us on WhatsApp below." : "We reply within one business day."}
+        {status === "sent" ? "Your brief has been sent. We’ll reply to your email." : status === "error" ? <>Your brief couldn’t be sent. Try again or <a className="underline" href={`mailto:${site.email}`}>email us</a>.</> : "We’ll reply by email."}
       </p>
     </form>
   );

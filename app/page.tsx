@@ -20,7 +20,7 @@ import HomeFAQs from "@/components/HomeFAQs";
 import StructuredData from "@/components/StructuredData";
 import { process, site, studioDetails } from "@/lib/data";
 const homeMetaTitle = "AI Fashion & Product Photography Services for US Brands | SetlesStudio";
-const homeMetaDescription = "AI fashion and product photography services for US clothing, beauty and ecommerce brands. Realistic AI model photography, product images and commercial campaigns.";
+const homeMetaDescription = "Create AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Request a free sample from SetlesStudio.";
 
 export const metadata: Metadata = {
   title: homeMetaTitle,
@@ -132,6 +132,14 @@ export default function HomePage() {
   return (
     <>
       
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": `${site.url}/#website`,
+        url: `${site.url}/`,
+        name: site.name,
+        publisher: { "@id": `${site.url}/#organization` },
+      }} />
       <StructuredData
         data={{
           "@context": "https://schema.org",
@@ -141,6 +149,7 @@ export default function HomePage() {
           name: "AI Fashion & Product Photography Services for US Brands",
           description: homeMetaDescription,
           about: { "@id": "https://www.setlesstudio.com/#organization" },
+          isPartOf: { "@id": "https://www.setlesstudio.com/#website" },
           mainEntity: {
             "@type": "Service",
             name: "AI Fashion & Product Photography Services",
@@ -158,6 +167,7 @@ export default function HomePage() {
         }}
       />
       <PageHero
+        mobileImageQuality={80}
         preserveImageQuality
         eyebrow="Professional Photography Services for US & Global Brands"
         title={<HomeHeroTitle />}
@@ -181,7 +191,7 @@ export default function HomePage() {
           Message us on WhatsApp
         </a>
         <p className="w-full text-sm text-white/50">
-          {studioDetails.standardDeliveryDays}-day standard delivery · {studioDetails.completedProjects} projects completed · {studioDetails.includedRevisions} revision included
+          {studioDetails.standardDeliveryDays}-day standard delivery on eligible projects · {studioDetails.completedProjects} projects completed · {studioDetails.includedRevisions} revision included
         </p>
       </PageHero>
 

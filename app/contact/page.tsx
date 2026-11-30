@@ -3,13 +3,13 @@ import ContactPageClient from "./ContactPageClient";
 
 export const metadata: Metadata = {
   title: "Contact SetlesStudio | AI Photography Services for US Brands",
-  description: "Contact SetlesStudio about professional AI fashion and product photography services for brands across the United States and worldwide. Share your project brief, request a quote and discuss image requirements.",
+  description: "Share your fashion, beauty or ecommerce photography brief with SetlesStudio. Request a quote or ask about image formats, quantities and delivery.",
   alternates: {
     canonical: "https://www.setlesstudio.com/contact",
   },
   openGraph: {
     title: "Contact SetlesStudio | AI Photography Services for US Brands",
-    description: "Contact SetlesStudio about professional AI fashion and product photography services for brands across the United States and worldwide. Share your project brief, request a quote and discuss image requirements.",
+    description: "Share your fashion, beauty or ecommerce photography brief with SetlesStudio. Request a quote or ask about image formats, quantities and delivery.",
     url: "https://www.setlesstudio.com/contact",
     siteName: "SetlesStudio",
     images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Contact SetlesStudio | AI Photography Services for US Brands",
-    description: "Contact SetlesStudio about professional AI fashion and product photography services for brands across the United States and worldwide. Share your project brief, request a quote and discuss image requirements.",
+    description: "Share your fashion, beauty or ecommerce photography brief with SetlesStudio. Request a quote or ask about image formats, quantities and delivery.",
     site: "@SetlesStudio",
     creator: "@SetlesStudio",
     images: ["https://www.setlesstudio.com/images/portfolio-page-banner.jpeg"],

@@ -7,6 +7,7 @@ export default function PageHero({
   footwearPhotos = false,
   preserveImageQuality = false,
   imageQuality,
+  mobileImageQuality,
   lightStudio = false,
   lifestylePhotos = false,
   campaignPhotos = false,
@@ -28,6 +29,7 @@ export default function PageHero({
   footwearPhotos?: boolean;
   preserveImageQuality?: boolean;
   imageQuality?: number;
+  mobileImageQuality?: number;
   lightStudio?: boolean;
   lifestylePhotos?: boolean;
   campaignPhotos?: boolean;
@@ -97,7 +99,7 @@ export default function PageHero({
     className: productPhotography || lightStudio || lifestylePhotos ? "object-contain" : "object-cover object-top",
   };
   const desktopProps = image ? getImageProps({ ...imageOptions, src: image }).props : null;
-  const mobileProps = imageMobile ? getImageProps({ ...imageOptions, src: imageMobile, unoptimized: !imageMobile.startsWith("/") }).props : null;
+  const mobileProps = imageMobile ? getImageProps({ ...imageOptions, src: imageMobile, quality: mobileImageQuality ?? imageOptions.quality, unoptimized: !imageMobile.startsWith("/") }).props : null;
 
   if (productPhotography && desktopProps) {
     return (

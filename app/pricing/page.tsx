@@ -235,6 +235,9 @@ export default function PricingPage() {
             <div className="px-10 pb-10 sm:px-14 sm:pb-14 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-ink">
               <Link href="/services/realistic-ai-studio-photography">AI fashion photography</Link>
               <Link href="/services/lifestyle-realistic-ai-photography">AI lifestyle photography</Link>
+              <Link href="/services/ai-beauty-skincare-photography">AI beauty product photography</Link>
+              <Link href="/services/luxury-fashion-ai-campaign">AI fashion campaign photography</Link>
+              <Link href="/services/realistic-ai-video-ads-ugc">AI video ads</Link>
               <Link href="/services/footwear-realistic-ai-photography">AI footwear photography</Link>
               <Link href="/services/bags-accessories-realistic-ai-photography">AI handbag photography</Link>
             </div>

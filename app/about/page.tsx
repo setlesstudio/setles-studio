@@ -10,13 +10,13 @@ import { process, site, stats, studioDetails, team } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About SetlesStudio | AI Photography Services for US Brands",
-  description: "Meet SetlesStudio, a professional AI fashion and product photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide.",
+  description: "Meet the SetlesStudio team and see how we create AI fashion, beauty and ecommerce photography remotely for brands in the US and worldwide.",
   alternates: {
     canonical: "https://www.setlesstudio.com/about",
   },
   openGraph: {
     title: "About SetlesStudio | AI Photography Services for US Brands",
-    description: "Meet SetlesStudio, a professional AI fashion and product photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide.",
+    description: "Meet the SetlesStudio team and see how we create AI fashion, beauty and ecommerce photography remotely for brands in the US and worldwide.",
     url: "https://www.setlesstudio.com/about",
     siteName: "SetlesStudio",
     images: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About SetlesStudio | AI Photography Services for US Brands",
-    description: "Meet SetlesStudio, a professional AI fashion and product photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide.",
+    description: "Meet the SetlesStudio team and see how we create AI fashion, beauty and ecommerce photography remotely for brands in the US and worldwide.",
     site: "@SetlesStudio",
     creator: "@SetlesStudio",
     images: ["https://www.setlesstudio.com/images/about-setlesstudio.webp"],
