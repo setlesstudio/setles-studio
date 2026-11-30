@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "AI Fashion & Product Photography Pricing | SetlesStudio",
-  description: "Compare AI fashion and product photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Review image quantities, services and custom project options.",
+  description: "Compare SetlesStudio’s AI photography packages by price, final image count and included services, or request a quote for a custom project.",
   alternates: {
     canonical: "https://www.setlesstudio.com/pricing",
   },
   openGraph: {
     title: "AI Fashion & Product Photography Pricing | SetlesStudio",
-    description: "Compare AI fashion and product photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Review image quantities, services and custom project options.",
+    description: "Compare SetlesStudio’s AI photography packages by price, final image count and included services, or request a quote for a custom project.",
     url: "https://www.setlesstudio.com/pricing",
     siteName: "SetlesStudio",
     images: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Fashion & Product Photography Pricing | SetlesStudio",
-    description: "Compare AI fashion and product photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Review image quantities, services and custom project options.",
+    description: "Compare SetlesStudio’s AI photography packages by price, final image count and included services, or request a quote for a custom project.",
     site: "@SetlesStudio",
     creator: "@SetlesStudio",
     images: ["https://www.setlesstudio.com/images/ai-photography-pricing-banner.webp"],

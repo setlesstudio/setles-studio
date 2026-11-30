@@ -17,6 +17,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/services/luxury-fashion-campaigns",
+        destination: "/services/luxury-fashion-ai-campaign",
+        permanent: true,
+      },
+      {
         source: "/services/footwear-photography",
         destination: "/services/footwear-realistic-ai-photography",
         permanent: true,

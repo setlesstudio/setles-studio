@@ -13,13 +13,13 @@ import SectionHeading from "@/components/SectionHeading";
 
 export const metadata: Metadata = {
   title: "AI Fashion & Product Photography Services | SetlesStudio",
-  description: "Professional AI fashion and product photography services for clothing, beauty and ecommerce brands across the United States and worldwide. Explore model, product, lifestyle and video services.",
+  description: "Explore seven AI photography and video services for fashion, beauty and ecommerce, from studio model and product images to lifestyle campaigns and UGC-style ads.",
   alternates: {
     canonical: "https://www.setlesstudio.com/services",
   },
   openGraph: {
     title: "AI Fashion & Product Photography Services | SetlesStudio",
-    description: "Professional AI fashion and product photography services for clothing, beauty and ecommerce brands across the United States and worldwide. Explore model, product, lifestyle and video services.",
+    description: "Explore seven AI photography and video services for fashion, beauty and ecommerce, from studio model and product images to lifestyle campaigns and UGC-style ads.",
     url: "https://www.setlesstudio.com/services",
     siteName: "SetlesStudio",
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Fashion & Product Photography Services | SetlesStudio",
-    description: "Professional AI fashion and product photography services for clothing, beauty and ecommerce brands across the United States and worldwide. Explore model, product, lifestyle and video services.",
+    description: "Explore seven AI photography and video services for fashion, beauty and ecommerce, from studio model and product images to lifestyle campaigns and UGC-style ads.",
     site: "@SetlesStudio",
     creator: "@SetlesStudio",
     images: ["https://www.setlesstudio.com/images/studio-service-banner.png"],

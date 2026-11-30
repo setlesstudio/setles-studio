@@ -18,7 +18,8 @@ export default function HomeValueProps() {
   }, []);
 
   return (
-    <section className="container-site py-24">
+    <section aria-labelledby="home-studio-approach" className="container-site py-24">
+      <h2 id="home-studio-approach" className="sr-only">How we work with brands</h2>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {items.map((item, index) => {
           const Icon = icons[index % icons.length];

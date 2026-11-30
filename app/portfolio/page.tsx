@@ -41,7 +41,7 @@ const faqSchema = {
 
 export const metadata: Metadata = {
   title: "AI Fashion & Product Photography Portfolio | SetlesStudio",
-  description: "Explore SetlesStudio AI fashion and product photography for clothing, beauty, skincare, footwear and handbags. We work remotely with brands across the United States and worldwide.",
+  description: "See SetlesStudio’s AI model photos, beauty product images, footwear and handbag photography, and campaign videos for fashion and ecommerce brands.",
   alternates: { canonical: "https://www.setlesstudio.com/portfolio" },
   keywords: [
     "AI fashion photography portfolio",

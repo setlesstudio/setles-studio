@@ -50,8 +50,7 @@ export default function HomeServices() {
     <section className="bg-cream py-14 rounded-3xl">
       <div className="container-site">
         <SectionHeading
-          eyebrow="Professional Photography Services"
-          title="AI Fashion & Product Photography Services for US Brands"
+          title="Explore Our Photography and Video Services"
           text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
         />
         <div className="mt-14 grid gap-6 md:grid-cols-2">

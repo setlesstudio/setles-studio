@@ -20,7 +20,7 @@ const sans = localFont({
   display: "swap",
 });
 
-const homeDescription = "AI fashion and product photography services for US clothing, beauty and ecommerce brands. Realistic AI model photography, product images and commercial campaigns.";
+const homeDescription = "Create AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Request a free sample from SetlesStudio.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.setlesstudio.com"),
