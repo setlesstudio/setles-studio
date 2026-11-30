@@ -1,5 +1,6 @@
 import { client } from "@/sanity/client";
 
+import fashionContent from "@/content/ai-content-creation-fashion-ecommerce.json";
 import plumGuide from "@/content/plum-outfit-guide.json";
 
 import burgundyGuide from "@/content/burgundy-look.json";
@@ -15,7 +16,7 @@ function revisedComparison(post: { slug?: { current?: string }; _updatedAt?: str
   return post?.slug?.current === comparisonSlug && post._updatedAt && post._updatedAt <= comparisonPublishedAt;
 }
 
-const studioGuides = [plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy];
+const studioGuides = [fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy];
 
 const apparelArticleSlug = "apparel-photography-stop-losing-sales-to-bad-photos";
 const legacyApparelSlug = `${apparelArticleSlug}-`;

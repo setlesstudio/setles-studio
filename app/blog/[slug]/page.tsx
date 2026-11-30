@@ -206,7 +206,7 @@ export default async function BlogPostPage({
 
         {post.image && (
           <div className="container-site mt-12 max-w-5xl">
-            <div className={`relative w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream ${params.slug === portraitCaseStudySlug ? "mx-auto aspect-[4/5] max-w-lg" : "aspect-[16/9]"}`}>
+            <div className={`relative w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream ${([portraitCaseStudySlug, "ai-content-creation-fashion-ecommerce"].includes(params.slug)) ? "mx-auto aspect-[4/5] max-w-lg" : "aspect-[16/9]"}`}>
               <img
                 src={post.image}
                   {...coverSizes(post.image, "(min-width: 1024px) 960px, 100vw")}
