@@ -123,33 +123,8 @@ export default async function BlogPage() {
         animateReveal
       />
 
-      <section className="container-site pt-16">
-        <div className="max-w-3xl">
-          <p className="eyebrow">Essential guides</p>
-          <h2 className="mt-3 font-display text-3xl font-semibold text-ink sm:text-4xl">
-            AI Fashion and Product Photography Guides
-          </h2>
-          <p className="mt-4 leading-relaxed text-ink-soft">
-            Start with practical guides for clothing photography, skincare and beauty product images, ecommerce, AI fashion production and video advertising.
-          </p>
-        </div>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {priorityGuides.map((guide) => (
-            <Link key={guide.href} href={guide.href} className="card group p-6">
-              <h3 className="font-display text-lg font-semibold text-ink group-hover:underline group-hover:decoration-brand">
-                {guide.title}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{guide.text}</p>
-              <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-ink">
-                Read guide
-                <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="container-site py-24">
+      <section className="container-site pt-12">
+        <p className="eyebrow mb-4">Latest article</p>
         {featured ? (
           <Link
             href={`/blog/${featured.slug?.current || featured.slug}`}
@@ -195,7 +170,35 @@ export default async function BlogPage() {
             <p className="text-ink-soft font-bold">No published blogs found.</p>
           </div>
         )}
+      </section>
 
+      <section className="container-site pt-12">
+        <div className="max-w-3xl">
+          <p className="eyebrow">Essential guides</p>
+          <h2 className="mt-3 font-display text-3xl font-semibold text-ink sm:text-4xl">
+            AI Fashion and Product Photography Guides
+          </h2>
+          <p className="mt-4 leading-relaxed text-ink-soft">
+            Start with practical guides for clothing photography, skincare and beauty product images, ecommerce, AI fashion production and video advertising.
+          </p>
+        </div>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {priorityGuides.map((guide) => (
+            <Link key={guide.href} href={guide.href} className="card group p-6">
+              <h3 className="font-display text-lg font-semibold text-ink group-hover:underline group-hover:decoration-brand">
+                {guide.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{guide.text}</p>
+              <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-ink">
+                Read guide
+                <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="container-site pb-24">
         {rest.length > 0 && (
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((post: any, i: number) => (
