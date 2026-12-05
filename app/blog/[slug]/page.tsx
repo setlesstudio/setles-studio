@@ -19,6 +19,7 @@ const comparisonSlug = "ai-fashion-photography-vs-traditional-photoshoot-which-o
 
 const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
   [comparisonSlug]: [
+    { slug: "ai-model-realism-luxury-fashion-brands", title: "How realistic are AI models for luxury fashion brands?" },
     { slug: "ai-fashion-photography-cuts-ecommerce-content-costs", title: "How much AI fashion photography costs" },
     { slug: "ai-fashion-product-photography-studio-or-lifestyle", title: "Choose studio or lifestyle photography for a collection" },
   ],
@@ -35,6 +36,7 @@ const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
     { slug: "ai-fashion-photography-cuts-ecommerce-content-costs", title: "Compare AI fashion photography production costs" },
   ],
   "ai-fashion-fabric-texture-fix-guide": [
+    { slug: "ai-model-realism-luxury-fashion-brands", title: "Evaluate realistic AI fashion models and garment accuracy" },
     { slug: "clothing-photography-guide-shoot-like-a-pro-studio", title: "Prepare clothing references for better photography" },
     { slug: "ai-fashion-photography-for-clothing-brands-2026-guide", title: "Read the AI fashion photography guide for clothing brands" },
   ],
@@ -206,7 +208,7 @@ export default async function BlogPostPage({
 
         {post.image && (
           <div className="container-site mt-12 max-w-5xl">
-            <div className={`relative w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream ${([portraitCaseStudySlug, "ai-content-creation-fashion-ecommerce"].includes(params.slug)) ? "mx-auto aspect-[4/5] max-w-lg" : "aspect-[16/9]"}`}>
+            <div className={`relative w-full overflow-hidden rounded-4xl border border-ink/5 bg-cream ${([portraitCaseStudySlug, "ai-content-creation-fashion-ecommerce", "ai-model-realism-luxury-fashion-brands"].includes(params.slug)) ? "mx-auto aspect-[4/5] max-w-lg" : "aspect-[16/9]"}`}>
               <img
                 src={post.image}
                   {...coverSizes(post.image, "(min-width: 1024px) 960px, 100vw")}
