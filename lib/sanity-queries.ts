@@ -17,7 +17,9 @@ function revisedComparison(post: { slug?: { current?: string }; _updatedAt?: str
   return post?.slug?.current === comparisonSlug && post._updatedAt && post._updatedAt <= comparisonPublishedAt;
 }
 
-const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy];
+import flatLayModelGuide from "@/content/flat-lay-to-ai-model-photography.json";
+
+const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy, flatLayModelGuide];
 
 const apparelArticleSlug = "apparel-photography-stop-losing-sales-to-bad-photos";
 const legacyApparelSlug = `${apparelArticleSlug}-`;
