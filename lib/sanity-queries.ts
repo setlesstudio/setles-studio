@@ -19,7 +19,9 @@ function revisedComparison(post: { slug?: { current?: string }; _updatedAt?: str
 
 import flatLayModelGuide from "@/content/flat-lay-to-ai-model-photography.json";
 
-const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy, flatLayModelGuide];
+import fashionCampaignGuide from "@/content/ai-fashion-campaign-photography-guide.json";
+
+const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy, flatLayModelGuide, fashionCampaignGuide];
 
 const apparelArticleSlug = "apparel-photography-stop-losing-sales-to-bad-photos";
 const legacyApparelSlug = `${apparelArticleSlug}-`;

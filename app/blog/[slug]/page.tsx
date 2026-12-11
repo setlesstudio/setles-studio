@@ -18,6 +18,13 @@ const portraitCaseStudySlug = "ai-fashion-photography-case-study-us-fashion-bran
 const comparisonSlug = "ai-fashion-photography-vs-traditional-photoshoot-which-one-actually-fits-your-brand";
 
 const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
+  "ai-fashion-campaign-photography-guide": [
+    { slug: "flat-lay-to-ai-model-photography", title: "Turn clothing references into AI model studio images" },
+    { slug: "ai-fashion-fabric-texture-fix-guide", title: "Check garment texture and construction" },
+  ],
+  "flat-lay-to-ai-model-photography": [
+    { slug: "ai-fashion-campaign-photography-guide", title: "Plan an AI fashion campaign for your clothing collection" },
+  ],
   [comparisonSlug]: [
     { slug: "ai-model-realism-luxury-fashion-brands", title: "How realistic are AI models for luxury fashion brands?" },
     { slug: "ai-fashion-photography-cuts-ecommerce-content-costs", title: "How much AI fashion photography costs" },
