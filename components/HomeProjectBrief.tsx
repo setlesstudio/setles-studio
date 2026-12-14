@@ -25,14 +25,15 @@ export default function HomeProjectBrief() {
       setStatus("error");
     }
   }
-  const field = "mt-1 block w-full rounded-xl border border-white/35 bg-black/15 px-3 py-1.5 text-base font-normal tracking-normal text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white";
+  const field = "mt-1 block w-full rounded-full border border-white/25 bg-black/15 px-3 py-1.5 text-base font-normal tracking-normal text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white";
   return (
-    <form onSubmit={submit} aria-labelledby="project-brief-heading" className="w-full max-w-[560px] rounded-2xl border border-brand/40 bg-[linear-gradient(125deg,rgba(242,106,27,0.17),rgba(255,255,255,0.05)_65%)] p-3.5 text-white shadow-[0_8px_28px_rgba(0,0,0,0.12)] backdrop-blur-md sm:p-4">
-      <h2 id="project-brief-heading" className="font-display text-lg font-semibold">Tell us about your project.</h2>
+    <form onSubmit={submit} aria-labelledby="project-brief-heading" className="w-full max-w-[520px] rounded-2xl border border-brand/40 bg-[linear-gradient(120deg,rgba(242,106,27,0.24),rgba(64,30,12,0.24)_60%,rgba(28,24,20,0.20))] p-4 text-white shadow-[0_8px_28px_rgba(0,0,0,0.12)] backdrop-blur-[8px] sm:p-5">
+      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/90">Start a project</p>
+      <h2 id="project-brief-heading" className="mt-1 font-display text-lg font-semibold">Tell us what you’re launching.</h2>
       <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2">
         <label className="text-sm font-medium">Name<input className={field} name="name" autoComplete="name" required /></label>
         <label className="text-sm font-medium">Email<input className={field} type="email" name="email" autoComplete="email" required /></label>
-        <label className="text-sm font-medium sm:col-span-2">Project brief<textarea className={field + " resize-y"} name="message" rows={2} required /></label>
+        <label className="text-sm font-medium sm:col-span-2">What are you launching?<textarea className={field + " !rounded-xl resize-y"} name="message" rows={2} required /></label>
       </div>
       <button type="submit" disabled={status === "sending"} className="mt-2.5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-brand-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white disabled:opacity-70">
         {status === "sending" ? "Sending…" : "Send brief"} <ArrowRight size={16} aria-hidden="true" />

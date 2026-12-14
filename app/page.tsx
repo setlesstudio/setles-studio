@@ -172,6 +172,7 @@ export default function HomePage() {
         preserveImageQuality
         eyebrow="For US & Global Brands"
         title={<HomeHeroTitle />}
+        text="Professional AI fashion and product photography for clothing, beauty and ecommerce brands across the United States. We create realistic AI model photography, product images and commercial campaigns for growing brands."
         image="/images/navy-activewear-banner.webp"
         imageMobile="/images/navy-activewear-banner-mobile.webp"
         mobileMedia="(max-width: 767px) and (max-aspect-ratio: 25/32)"
@@ -179,14 +180,14 @@ export default function HomePage() {
         animateReveal
       >
         <div className="w-full"><HomeProjectBrief /></div>
-        <Link href="/portfolio" className="btn-ghost-light !px-5 !py-2.5">
+        <Link href="/portfolio" className="btn-ghost-light !px-4 !py-1.5 !text-xs">
           View Portfolio <ArrowRight size={16} />
         </Link>
         <a
           href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to book a free consultation about AI fashion photography for my brand.")}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-ghost-light !px-5 !py-2.5"
+          className="btn-ghost-light !px-4 !py-1.5 !text-xs"
         >
           Message us on WhatsApp
         </a>

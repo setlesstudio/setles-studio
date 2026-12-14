@@ -105,21 +105,42 @@ export default function PageHero({
 
   if (homeHero && desktopProps) {
     return (
-      <section className="relative isolate overflow-hidden bg-ink text-white lg:flex lg:min-h-[clamp(610px,88svh,760px)] lg:items-center">
-        <picture className="relative block h-[clamp(260px,45svh,430px)] w-full lg:absolute lg:inset-0 lg:h-full">
+      <section className="relative isolate overflow-hidden bg-ink text-white lg:flex lg:min-h-[clamp(600px,84svh,740px)] lg:items-center">
+        <picture className="relative block h-[clamp(280px,48svh,450px)] w-full lg:absolute lg:inset-0 lg:h-full">
           {mobileProps && <source media={mobileMedia} srcSet={mobileProps.srcSet ?? mobileProps.src} sizes={mobileProps.sizes} />}
           <img {...desktopProps} className="object-cover object-top" {...{ fetchpriority: "high" }} />
         </picture>
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/65 to-transparent" />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[clamp(260px,45svh,430px)] bg-gradient-to-t from-ink via-transparent to-transparent lg:hidden" />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden lg:block bg-[linear-gradient(90deg,rgba(28,24,20,0.90)_0%,rgba(28,24,20,0.75)_29%,rgba(28,24,20,0.48)_45%,rgba(28,24,20,0)_64%)]" />
-        <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-28 hidden h-24 w-80 -rotate-12 rounded-[50%] border-t border-brand/30 lg:block" />
-        <div className="container-site relative -mt-10 pb-9 lg:mt-0 lg:pb-9 lg:pt-24">
-          <div className="w-full lg:w-[54%] xl:w-[52%]">
-            <p className="eyebrow text-brand">{eyebrow}</p>
-            <h1 className="mt-3 font-display text-[clamp(1.95rem,4.6vw,3.25rem)] font-semibold leading-[1.08] tracking-tight lg:text-[clamp(2rem,3.3vw,3.25rem)]">{title}</h1>
-            {text && <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/90 sm:text-base">{text}</p>}
-            {children && <div className="mt-5 flex flex-wrap items-center gap-3">{children}</div>}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[clamp(280px,48svh,450px)] bg-gradient-to-t from-ink via-transparent to-transparent lg:hidden" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(28,24,20,0.92)_0%,rgba(45,25,14,0.76)_25%,rgba(28,24,20,0.52)_43%,rgba(28,24,20,0)_60%)] lg:block" />
+        <svg aria-hidden="true" className="pointer-events-none absolute inset-0 hidden h-full w-full lg:block" viewBox="0 0 1440 660" preserveAspectRatio="none" fill="none">
+          <defs>
+            <linearGradient id="homeHeroTopRibbon" x1="0" y1="0" x2="0" y2="1">
+              <stop stopColor="#F26A1B" stopOpacity="0.13" />
+              <stop offset="1" stopColor="#F26A1B" stopOpacity="0.015" />
+            </linearGradient>
+            <linearGradient id="homeHeroBottomRibbon" x1="0" y1="1" x2="1" y2="0">
+              <stop stopColor="#F26A1B" stopOpacity="0.035" />
+              <stop offset="1" stopColor="#F26A1B" stopOpacity="0.28" />
+            </linearGradient>
+            <linearGradient id="homeHeroRibbonLine">
+              <stop stopColor="#F26A1B" stopOpacity="0.08" />
+              <stop offset="0.48" stopColor="#F26A1B" stopOpacity="0.8" />
+              <stop offset="1" stopColor="#F26A1B" stopOpacity="0.04" />
+            </linearGradient>
+          </defs>
+          <path d="M0 166 C82 119 131 142 224 101 C294 70 345 65 440 77 L440 0 H0 Z" fill="url(#homeHeroTopRibbon)" />
+          <path d="M0 166 C82 119 131 142 224 101 C294 70 345 65 440 77" stroke="url(#homeHeroRibbonLine)" strokeWidth="1.3" vectorEffect="non-scaling-stroke" />
+          <path d="M1005 660 C1160 631 1193 540 1290 517 C1354 501 1407 488 1440 466 V660 Z" fill="url(#homeHeroBottomRibbon)" />
+          <path d="M1005 660 C1160 631 1193 540 1290 517 C1354 501 1407 488 1440 466" stroke="url(#homeHeroRibbonLine)" strokeWidth="1.3" vectorEffect="non-scaling-stroke" />
+        </svg>
+        <div className="container-site relative -mt-10 pb-9 lg:mt-0 lg:px-[4.5%] lg:pb-7 lg:pt-24">
+          <div className="w-full lg:w-[54%] xl:w-[53%]">
+            <p className="sr-only">{eyebrow}</p>
+            <div aria-hidden="true" className="mb-3 h-[3px] w-8 rounded-full bg-brand" />
+            <h1 className="font-display text-[clamp(1.9rem,5vw,3rem)] font-semibold leading-[1.12] tracking-tight lg:text-[clamp(1.8rem,2.65vw,2.8rem)]">{title}</h1>
+            {text && <p className="mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base">{text}</p>}
+            {children && <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
           </div>
         </div>
       </section>
