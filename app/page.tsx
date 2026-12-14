@@ -169,9 +169,9 @@ export default function HomePage() {
       <PageHero
         mobileImageQuality={80}
         preserveImageQuality
-        eyebrow="Professional Photography Services for US & Global Brands"
+        eyebrow="For US & Global Brands"
         title={<HomeHeroTitle />}
-        text="Professional AI fashion and product photography for clothing, beauty and ecommerce brands across the United States. We create realistic AI model photography, product images and commercial campaigns for growing brands."
+        text="Realistic AI model imagery, product photography and campaigns for fashion, beauty and ecommerce brands."
         image="/images/navy-activewear-banner.webp"
         imageMobile="/images/navy-activewear-banner-mobile.webp"
         mobileMedia="(max-width: 767px) and (max-aspect-ratio: 25/32)"
