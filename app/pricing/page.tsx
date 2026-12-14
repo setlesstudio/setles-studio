@@ -143,13 +143,13 @@ export default function PricingPage() {
           title="Choose the content your next launch needs"
         />
         <p className="mx-auto mt-4 max-w-2xl text-center text-ink-soft">Compare final image counts and creative options. Choose a focused studio package, add lifestyle content, or plan a complete campaign.</p>
-        <div className="mt-8 grid items-start gap-5 lg:grid-cols-3">
+        <div className="mt-10 grid items-stretch gap-7 lg:grid-cols-3">
           {currentTiers.map((t, i) => (
-            <Reveal key={t.name} delay={i * 0.08}>
+            <Reveal key={t.name} delay={i * 0.08} className="h-full min-w-0">
               <div
                 className={`relative flex h-full flex-col rounded-4xl p-6 ${
                   t.featured
-                    ? "bg-ink text-white shadow-2xl shadow-ink/25 lg:-mt-2 lg:pb-8"
+                    ? "bg-ink text-white shadow-2xl shadow-ink/25"
                     : "card"
                 }`}
               >

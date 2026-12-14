@@ -60,7 +60,7 @@ export default function PageHero({
           <Image priority sizes="100vw" quality={92} src={image} alt={imageAlt} width={2752} height={1536} className="block h-auto w-full" />
           <div className="relative px-6 py-8 lg:absolute lg:inset-y-0 lg:left-[5%] lg:flex lg:w-[42%] lg:flex-col lg:justify-center lg:px-0 lg:py-6">
             <p className="eyebrow">{eyebrow}</p>
-            <h1 className="mt-3 font-display text-[clamp(1.3rem,5.5vw,2rem)] font-semibold leading-tight lg:text-[3.2vw]">{title}</h1>
+            <h1 className="site-compact-title mt-3 font-display text-[clamp(1.3rem,5.5vw,2rem)] font-semibold leading-tight lg:text-[3.2vw]">{title}</h1>
             {text && <p className="mt-5 text-sm leading-relaxed text-ink-soft lg:text-[1.1vw]">{text}</p>}
             {children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}
           </div>
@@ -134,12 +134,12 @@ export default function PageHero({
           <path d="M1005 660 C1160 631 1193 540 1290 517 C1354 501 1407 488 1440 466 V660 Z" fill="url(#homeHeroBottomRibbon)" />
           <path d="M1005 660 C1160 631 1193 540 1290 517 C1354 501 1407 488 1440 466" stroke="url(#homeHeroRibbonLine)" strokeWidth="1.3" vectorEffect="non-scaling-stroke" />
         </svg>
-        <div className="container-site relative -mt-10 pb-9 lg:mt-0 lg:px-[4.5%] lg:pb-7 lg:pt-24">
+        <div className="container-site relative -mt-10 pb-9 lg:mt-0 lg:pb-7 lg:pt-24">
           <div className="w-full lg:w-[54%] xl:w-[53%]">
             <p className="sr-only">{eyebrow}</p>
             <div aria-hidden="true" className="mb-3 h-[3px] w-8 rounded-full bg-brand" />
-            <h1 className="font-display text-[clamp(1.9rem,5vw,3rem)] font-semibold leading-[1.12] tracking-tight lg:text-[clamp(1.8rem,2.65vw,2.8rem)]">{title}</h1>
-            {text && <p className="mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base lg:max-w-none lg:text-[clamp(0.8125rem,1.05vw,1rem)]">{text}</p>}
+            <h1 className="site-home-title font-display text-[clamp(1.9rem,5vw,3rem)] font-semibold leading-[1.12] tracking-tight lg:text-[clamp(1.8rem,2.65vw,2.8rem)]">{title}</h1>
+            {text && <p className="site-home-description mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base lg:max-w-none lg:text-[clamp(0.8125rem,1.05vw,1rem)]">{text}</p>}
             {children && <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
           </div>
         </div>
@@ -181,7 +181,7 @@ export default function PageHero({
           <div className="pointer-events-none absolute inset-x-0 top-0 hidden h-28 bg-gradient-to-b from-black/50 to-transparent lg:block" />
           <div className="relative px-6 py-8 lg:absolute lg:inset-y-0 lg:left-[5%] lg:flex lg:w-[44%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
             <p className="eyebrow lg:text-brand">{eyebrow}</p>
-            <h1 className={handbagPhotos ? "mt-3 font-display text-3xl font-semibold leading-tight lg:text-[3.2vw]" : "mt-3 font-display text-3xl font-semibold leading-tight xl:text-5xl"}>{title}</h1>
+            <h1 className={handbagPhotos ? "site-compact-title mt-3 font-display text-3xl font-semibold leading-tight lg:text-[3.2vw]" : "site-compact-title mt-3 font-display text-3xl font-semibold leading-tight xl:text-5xl"}>{title}</h1>
             {text && <p className={handbagPhotos ? "mt-4 text-sm leading-relaxed text-ink-soft lg:text-[1.15vw] lg:text-white/90" : "mt-4 text-sm leading-relaxed text-ink-soft lg:text-white/90 xl:text-lg"}>{text}</p>}
             {children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}
           </div>
@@ -201,7 +201,7 @@ export default function PageHero({
           <div className="relative px-6 pb-10 pt-8 md:absolute md:inset-0 md:flex md:items-center md:p-0">
             <div className="md:ml-[10%] md:w-[58%] md:-translate-y-6 lg:-translate-y-24">
               <p className={lifestylePhotos ? "eyebrow text-brand" : "eyebrow"}>{eyebrow}</p>
-              <h1 className={lifestylePhotos ? "mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[2.6vw]" : "mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[3.15vw]"}>{title}</h1>
+              <h1 className={lifestylePhotos ? "site-compact-title mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[2.6vw]" : "site-compact-title mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[3.15vw]"}>{title}</h1>
               {text && <p className={`mt-5 text-base leading-relaxed lg:text-lg ${lifestylePhotos ? "text-white/90" : "text-ink-soft"}`}>{text}</p>}
               {children && <div className="mt-8 flex flex-wrap gap-4">{children}</div>}
             </div>

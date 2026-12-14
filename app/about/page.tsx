@@ -148,11 +148,11 @@ export default function AboutPage() {
       {/* Trusted Expertise */}
       <section className="container-site py-8">
         <Reveal>
-          <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
+          <div className="rounded-4xl bg-cream px-5 py-10 sm:px-10 md:py-14 lg:px-14">
             <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
               Trusted Expertise. <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Proven Results.</span>
             </h2>
-            <p className="mt-8 text-justify leading-relaxed text-ink-soft">
+            <p className="mt-8 site-reading-copy text-left leading-relaxed text-ink-soft">
               Our team has worked with fashion brands worldwide through
               leading freelance marketplaces and direct client partnerships.
               With years of experience in fashion content creation, apparel
@@ -160,7 +160,7 @@ export default function AboutPage() {
               brands create premium content that stands out in competitive
               markets.
             </p>
-            <p className="mt-6 text-justify leading-relaxed text-ink-soft">
+            <p className="mt-6 site-reading-copy text-left leading-relaxed text-ink-soft">
               Our Creative Director is a Top Rated Plus professional on
               Upwork with extensive experience in apparel and fashion AI
               content creation. Having successfully delivered projects for

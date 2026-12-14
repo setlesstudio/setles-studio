@@ -55,7 +55,7 @@ export default function HomeServices() {
         />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {items.map((service, index) => (
-            <article key={service.id} className="card group relative flex h-full gap-5 p-5 transition-shadow hover:shadow-xl hover:shadow-ink/10">
+            <article key={service.id} className="card group relative flex h-full min-w-0 gap-4 p-5 sm:gap-5 sm:p-6 transition-shadow hover:shadow-xl hover:shadow-ink/10">
               {service.video ? (
                 <div className="relative z-10 hidden aspect-[3/4] w-32 shrink-0 overflow-hidden rounded-2xl bg-ink sm:block [&_img]:object-cover">
                   <div className="absolute inset-0">
@@ -71,9 +71,9 @@ export default function HomeServices() {
                   sizes="160px"
                 />
               )}
-              <div className="flex flex-col py-1">
+              <div className="flex min-w-0 flex-1 flex-col py-1">
                 <span className="font-display text-sm font-semibold text-ink">{service.number}.</span>
-                <h3 className="mt-1 font-display text-xl font-semibold group-hover:text-brand">
+                <h3 className="mt-1 font-display text-xl font-semibold leading-snug group-hover:text-brand">
                   <Link href={`/services/${service.id}`} prefetch={false} className="after:absolute after:inset-0">{service.title}</Link>
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink-soft">{service.short}</p>
