@@ -107,7 +107,7 @@ export default function Navbar() {
 
             {/* Dropdown panel — pt-3 creates a hover bridge between button and panel */}
             <div className={`absolute left-0 top-full pt-3 transition-all duration-200 ${desktopServicesOpen ? "visible opacity-100" : "invisible opacity-0"}`}>
-              <div className="w-80 overflow-hidden rounded-2xl bg-white p-2 shadow-2xl shadow-ink/10 ring-1 ring-ink/[0.06]">
+              <div className="w-[380px] max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-80px)] overflow-y-auto whitespace-normal rounded-2xl bg-white p-2 shadow-2xl shadow-ink/10 ring-1 ring-ink/[0.06]">
                 {services.map((svc) => (
                   <Link
                     key={svc.id}
@@ -115,7 +115,7 @@ export default function Navbar() {
                     className="flex items-start gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-brand-soft"
                   >
                     <span className="mt-0.5 shrink-0 text-xs font-bold text-ink/25">{svc.number}</span>
-                    <span className={`text-sm font-semibold leading-snug ${pathname === `/services/${svc.id}` ? "text-brand" : "text-ink/80"}`}>
+                    <span className={`min-w-0 break-words whitespace-normal text-sm font-semibold leading-snug ${pathname === `/services/${svc.id}` ? "text-brand" : "text-ink/80"}`}>
                       {svc.title}
                     </span>
                   </Link>
