@@ -139,7 +139,7 @@ export default function PageHero({
             <p className="sr-only">{eyebrow}</p>
             <div aria-hidden="true" className="mb-3 h-[3px] w-8 rounded-full bg-brand" />
             <h1 className="font-display text-[clamp(1.9rem,5vw,3rem)] font-semibold leading-[1.12] tracking-tight lg:text-[clamp(1.8rem,2.65vw,2.8rem)]">{title}</h1>
-            {text && <p className="mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base">{text}</p>}
+            {text && <p className="mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base lg:max-w-none lg:text-[clamp(0.8125rem,1.05vw,1rem)]">{text}</p>}
             {children && <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
           </div>
         </div>
