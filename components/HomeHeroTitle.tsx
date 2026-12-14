@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const defaultHeroTitle = "AI Fashion & Product [Photography]";
+const defaultHeroTitle = "AI Fashion & Product [Photography Services]\nfor Ecommerce Brands in the United States";
 
 function formatTitle(value: string) {
   return value.split(/(\[[^\]]+\])/g).map((part, index) => {
@@ -28,6 +28,7 @@ export default function HomeHeroTitle() {
         const home = Array.isArray(pages) ? pages.find((page: { pageId?: string }) => page.pageId === "home") : null;
         const value = typeof home?.heroTitle === "string" ? home.heroTitle : defaultHeroTitle;
         const legacy = [
+          "AI Fashion & Product [Photography]",
           "[AI Fashion & Product Photography] Services for US Brands",
           "[AI Fashion] Photography for Clothing Brands",
           "[AI Fashion] Photography for Ecommerce Brands",
@@ -45,6 +46,15 @@ export default function HomeHeroTitle() {
     window.addEventListener("setles_db_update", readTitle);
     return () => window.removeEventListener("setles_db_update", readTitle);
   }, []);
+
+  if (title === defaultHeroTitle) {
+    return (
+      <span className="block text-[clamp(1.5rem,4.7vw,2.3rem)] lg:text-[clamp(1.35rem,2.25vw,2.3rem)]">
+        <span className="block">AI Fashion &amp; Product <span className="text-brand">Photography Services</span></span>{" "}
+        <span className="mt-1 block text-[0.82em] leading-tight">for Ecommerce Brands in the United States</span>
+      </span>
+    );
+  }
 
   return <>{formatTitle(title)}</>;
 }
