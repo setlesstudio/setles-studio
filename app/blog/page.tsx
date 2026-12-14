@@ -123,7 +123,7 @@ export default async function BlogPage() {
         animateReveal
       />
 
-      <section className="container-site pt-12">
+      <section className="container-site pt-12 md:pt-16">
         <p className="eyebrow mb-4">Latest article</p>
         {featured ? (
           <Link
@@ -172,7 +172,7 @@ export default async function BlogPage() {
         )}
       </section>
 
-      <section className="container-site pt-12">
+      <section className="container-site pt-12 md:pt-16">
         <div className="max-w-3xl">
           <p className="eyebrow">Essential guides</p>
           <h2 className="mt-3 font-display text-3xl font-semibold text-ink sm:text-4xl">
@@ -198,7 +198,7 @@ export default async function BlogPage() {
         </div>
       </section>
 
-      <section className="container-site pb-24">
+      <section className="container-site pb-14 md:pb-20">
         {rest.length > 0 && (
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((post: any, i: number) => (

@@ -108,7 +108,7 @@ export default function ServicesPage() {
         </a>
       </PageHero>
 
-      <div className="container-site py-14">
+      <div className="container-site py-12 md:py-16">
         <div className="space-y-24 md:space-y-16">
           {services.map((s, i) => (
             <section
@@ -138,7 +138,7 @@ export default function ServicesPage() {
                 <h2 className="mt-2 font-display text-3xl font-semibold xl:text-4xl xl:mt-0">
                   {s.title}
                 </h2>
-                <p className="mt-3 text-base font-light leading-relaxed text-ink-soft xl:mt-4 xl:text-lg">
+                <p className="mt-3 max-w-[76ch] text-base leading-relaxed text-ink-soft xl:mt-4">
                   {s.long}
                 </p>
                 <ul className="mt-5 space-y-2 xl:mt-0 xl:space-y-3">
@@ -170,7 +170,7 @@ export default function ServicesPage() {
         </div>
       </div>
 
-      <section className="container-site py-14">
+      <section className="container-site py-12 md:py-16">
         <SectionHeading eyebrow="Common questions" title="AI Fashion and Product Photography Services FAQs" text="Answers about our photography services, remote work with US brands, product references and project planning." />
         <div className="mt-8">
           <FAQ faqs={serviceFaqs} />

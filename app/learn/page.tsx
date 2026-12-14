@@ -133,7 +133,7 @@ export default function LearnPage() {
       </section>
 
       {/* Resources */}
-      <section id="resources" className="scroll-mt-24 py-14">
+      <section id="resources" className="scroll-mt-24 py-12 md:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="Featured resources"
@@ -226,7 +226,7 @@ export default function LearnPage() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-cream py-24 rounded-3xl mt-12">
+      <section className="bg-cream py-14 md:py-20 rounded-3xl mt-12">
         <div className="container-site">
           <SectionHeading
             eyebrow="Learn from experience"

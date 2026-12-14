@@ -250,7 +250,7 @@ export default function ContactPageClient() {
       />
 
       {/* Form + Contact Info */}
-      <section className="container-site grid gap-12 py-24 lg:grid-cols-[1fr_1.6fr]">
+      <section className="container-site grid items-start gap-10 py-14 md:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]">
         {/* Left: contact info */}
         <Reveal className="space-y-6">
           <div>
@@ -304,7 +304,7 @@ export default function ContactPageClient() {
       </section>
 
       {/* Why Work With Us */}
-      <section className="bg-cream py-20">
+      <section className="bg-cream py-12 md:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="Why Work With Us"
@@ -328,7 +328,7 @@ export default function ContactPageClient() {
       </section>
 
       {/* FAQ */}
-      <section className="container-site py-20">
+      <section className="container-site py-12 md:py-16">
         <SectionHeading
           eyebrow="FAQ"
           title="AI Fashion and Product Photography Service FAQs"

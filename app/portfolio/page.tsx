@@ -102,7 +102,7 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <section className="container-site py-14 sm:py-18">
+      <section className="container-site py-12 md:py-16">
         <SectionHeading eyebrow="Common questions" title="AI Fashion and Product Photography Portfolio FAQs" text="Answers about our photography examples, remote service for US brands, product accuracy and project enquiries." />
         <div className="mt-7"><FAQ faqs={faqs} /></div>
       </section>

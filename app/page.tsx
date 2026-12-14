@@ -196,7 +196,7 @@ export default function HomePage() {
         </p>
       </PageHero>
 
-      <section className="container-site py-10">
+      <section className="container-site py-12 md:py-16">
         <SectionHeading
           title="From Product Photos to AI Model Fashion Photography"
           text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
@@ -254,7 +254,7 @@ export default function HomePage() {
 
       <HomeServices />
 
-      <section className="container-site py-14">
+      <section className="container-site py-12 md:py-16">
         <SectionHeading
           eyebrow="Our process"
           title="Our AI Fashion & Product Photography Process"
@@ -280,7 +280,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-cream py-14 rounded-3xl">
+      <section className="bg-cream py-12 md:py-16 rounded-3xl">
         <div className="container-site">
           <SectionHeading
             eyebrow="What our clients say"
