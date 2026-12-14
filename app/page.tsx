@@ -167,6 +167,7 @@ export default function HomePage() {
         }}
       />
       <PageHero
+        homeHero
         mobileImageQuality={80}
         preserveImageQuality
         eyebrow="For US & Global Brands"
@@ -178,18 +179,18 @@ export default function HomePage() {
         animateReveal
       >
         <div className="w-full"><HomeProjectBrief /></div>
-        <Link href="/portfolio" className="btn-ghost-light">
+        <Link href="/portfolio" className="btn-ghost-light !px-5 !py-2.5">
           View Portfolio <ArrowRight size={16} />
         </Link>
         <a
           href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to book a free consultation about AI fashion photography for my brand.")}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-ghost-light"
+          className="btn-ghost-light !px-5 !py-2.5"
         >
           Message us on WhatsApp
         </a>
-        <p className="w-full text-sm text-white/50">
+        <p className="w-full text-xs leading-relaxed text-white/75">
           {studioDetails.standardDeliveryDays}-day standard delivery on eligible projects · {studioDetails.completedProjects} projects completed · {studioDetails.includedRevisions} revision included
         </p>
       </PageHero>

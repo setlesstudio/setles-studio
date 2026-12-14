@@ -3,6 +3,7 @@ import { getImageProps } from "next/image";
 import Image from "next/image";
 
 export default function PageHero({
+  homeHero = false,
   handbagPhotos = false,
   footwearPhotos = false,
   preserveImageQuality = false,
@@ -25,6 +26,7 @@ export default function PageHero({
   animateReveal = false,
   containerClassName = "",
 }: {
+  homeHero?: boolean;
   handbagPhotos?: boolean;
   footwearPhotos?: boolean;
   preserveImageQuality?: boolean;
@@ -100,6 +102,29 @@ export default function PageHero({
   };
   const desktopProps = image ? getImageProps({ ...imageOptions, src: image }).props : null;
   const mobileProps = imageMobile ? getImageProps({ ...imageOptions, src: imageMobile, quality: mobileImageQuality ?? imageOptions.quality, unoptimized: !imageMobile.startsWith("/") }).props : null;
+
+  if (homeHero && desktopProps) {
+    return (
+      <section className="relative isolate overflow-hidden bg-ink text-white lg:flex lg:min-h-[clamp(610px,88svh,760px)] lg:items-center">
+        <picture className="relative block h-[clamp(260px,45svh,430px)] w-full lg:absolute lg:inset-0 lg:h-full">
+          {mobileProps && <source media={mobileMedia} srcSet={mobileProps.srcSet ?? mobileProps.src} sizes={mobileProps.sizes} />}
+          <img {...desktopProps} className="object-cover object-top" {...{ fetchpriority: "high" }} />
+        </picture>
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/65 to-transparent" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[clamp(260px,45svh,430px)] bg-gradient-to-t from-ink via-transparent to-transparent lg:hidden" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden lg:block bg-[linear-gradient(90deg,rgba(28,24,20,0.90)_0%,rgba(28,24,20,0.75)_29%,rgba(28,24,20,0.48)_45%,rgba(28,24,20,0)_64%)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-28 hidden h-24 w-80 -rotate-12 rounded-[50%] border-t border-brand/30 lg:block" />
+        <div className="container-site relative -mt-10 pb-9 lg:mt-0 lg:pb-9 lg:pt-24">
+          <div className="w-full lg:w-[54%] xl:w-[52%]">
+            <p className="eyebrow text-brand">{eyebrow}</p>
+            <h1 className="mt-3 font-display text-[clamp(1.95rem,4.6vw,3.25rem)] font-semibold leading-[1.08] tracking-tight lg:text-[clamp(2rem,3.3vw,3.25rem)]">{title}</h1>
+            {text && <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/90 sm:text-base">{text}</p>}
+            {children && <div className="mt-5 flex flex-wrap items-center gap-3">{children}</div>}
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   if (productPhotography && desktopProps) {
     return (
