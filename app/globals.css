@@ -73,3 +73,41 @@ body {
     animation: none;
   }
 }
+
+/* Approved homepage-only text treatment: a uniform translucent brand tint.
+   No gradients, decorative overlays or changes to the hero / photo assets. */
+.home-glass-heading,
+.home-glass-caption,
+.home-glass-link {
+  background-color: rgba(242, 106, 27, 0.055);
+  border: 1px solid rgba(242, 106, 27, 0.66);
+}
+.home-glass-heading {
+  border-radius: 24px;
+  padding: clamp(18px, 2.4vw, 34px) clamp(14px, 2.5vw, 36px);
+}
+.home-glass-heading h2 {
+  margin-top: 0;
+  text-wrap: balance;
+}
+.home-glass-heading p {
+  margin-top: 14px;
+  text-wrap: pretty;
+}
+.home-glass-caption {
+  border-radius: 14px;
+  padding: 10px 9px;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.home-glass-link {
+  border-radius: 999px;
+  padding: 7px 13px;
+}
+@media (min-width: 640px) {
+  .home-glass-caption {
+    font-size: 1rem;
+    padding: 12px 10px;
+  }
+}

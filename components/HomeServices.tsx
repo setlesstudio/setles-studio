@@ -49,10 +49,12 @@ export default function HomeServices() {
   return (
     <section className="bg-cream py-14 rounded-3xl">
       <div className="container-site">
-        <SectionHeading
-          title="Explore Our Photography and Video Services"
-          text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
-        />
+        <div className="home-glass-heading">
+          <SectionHeading
+            title="Explore Our Photography and Video Services"
+            text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
+          />
+        </div>
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {items.map((service, index) => (
             <article key={service.id} className="card group relative flex h-full gap-5 p-5 transition-shadow hover:shadow-xl hover:shadow-ink/10">
@@ -77,9 +79,11 @@ export default function HomeServices() {
                   <Link href={`/services/${service.id}`} prefetch={false} className="after:absolute after:inset-0">{service.title}</Link>
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink-soft">{service.short}</p>
-                <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-bold text-ink">
-                  Learn more <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
-                </span>
+                <div className="mt-auto pt-4">
+                  <span className="home-glass-link inline-flex items-center gap-1.5 text-sm font-bold text-ink">
+                    Learn more <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+                  </span>
+                </div>
               </div>
             </article>
           ))}

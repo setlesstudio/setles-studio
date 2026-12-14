@@ -197,11 +197,12 @@ export default function HomePage() {
       </PageHero>
 
       <section className="container-site py-10">
-        <SectionHeading
-          eyebrow="Before / After"
-          title="From Product Photos to AI Model Fashion Photography"
-          text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
-        />
+        <div className="home-glass-heading">
+          <SectionHeading
+            title="From Product Photos to AI Model Fashion Photography"
+            text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
+          />
+        </div>
         <div className="mx-auto mt-7 max-w-[1160px] space-y-9">
           {homeComparisonExamples.map(({ name, photos }) => (
             <div key={name} role="group" aria-label={name} className="grid gap-4 lg:flex">
@@ -221,7 +222,7 @@ export default function HomePage() {
                       const isBefore = pairIndex === 0 && index === 0;
 
                       return (
-                        <ComparisonFigure key={src} caption={caption}>
+                        <ComparisonFigure key={src} caption={caption} captionClassName="home-glass-caption" >
                           <Reveal delay={(pairIndex * 2 + index) * 0.08} className="flex flex-col items-start gap-2">
                             <span className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider sm:px-3 sm:text-xs ${isBefore ? "bg-cream text-ink" : "bg-brand text-ink"}`}>
                               {isBefore ? "Before" : "After"}
