@@ -260,10 +260,10 @@ body {
 }
 #main-content .site-hero-video {
   max-inline-size: 900px;
-  padding: clamp(38px, 5vw, 76px) var(--site-gutter);
+  padding: clamp(112px, 8vw, 132px) var(--site-gutter) clamp(38px, 5vw, 76px);
 }
 #main-content .site-hero-video .site-hero-title {
-  font-family: inherit;
+  font-family: var(--font-display), sans-serif;
   max-inline-size: 26ch;
   margin: 0 auto;
   text-align: center;
