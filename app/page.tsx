@@ -197,12 +197,10 @@ export default function HomePage() {
       </PageHero>
 
       <section className="container-site py-10">
-        <div className="home-glass-heading">
-          <SectionHeading
-            title="From Product Photos to AI Model Fashion Photography"
-            text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
-          />
-        </div>
+        <SectionHeading
+          title="From Product Photos to AI Model Fashion Photography"
+          text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
+        />
         <div className="mx-auto mt-7 max-w-[1160px] space-y-9">
           {homeComparisonExamples.map(({ name, photos }) => (
             <div key={name} role="group" aria-label={name} className="grid gap-4 lg:flex">

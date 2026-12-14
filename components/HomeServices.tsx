@@ -49,12 +49,10 @@ export default function HomeServices() {
   return (
     <section className="bg-cream py-14 rounded-3xl">
       <div className="container-site">
-        <div className="home-glass-heading">
-          <SectionHeading
-            title="Explore Our Photography and Video Services"
-            text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
-          />
-        </div>
+        <SectionHeading
+          title="Explore Our Photography and Video Services"
+          text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
+        />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {items.map((service, index) => (
             <article key={service.id} className="card group relative flex h-full gap-5 p-5 transition-shadow hover:shadow-xl hover:shadow-ink/10">
