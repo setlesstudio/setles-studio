@@ -171,7 +171,6 @@ export default function HomePage() {
         preserveImageQuality
         eyebrow="For US & Global Brands"
         title={<HomeHeroTitle />}
-        text="Realistic AI model imagery, product photography and campaigns for fashion, beauty and ecommerce brands."
         image="/images/navy-activewear-banner.webp"
         imageMobile="/images/navy-activewear-banner-mobile.webp"
         mobileMedia="(max-width: 767px) and (max-aspect-ratio: 25/32)"

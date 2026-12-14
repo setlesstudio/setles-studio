@@ -25,9 +25,9 @@ export default function HomeProjectBrief() {
       setStatus("error");
     }
   }
-  const field = "mt-1 block w-full rounded-xl border border-white/30 bg-black/15 px-3 py-2 text-base font-normal tracking-normal text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white";
+  const field = "mt-1 block w-full rounded-xl border border-white/30 bg-black/[0.06] px-3 py-2 text-base font-normal tracking-normal text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white";
   return (
-    <form onSubmit={submit} aria-labelledby="project-brief-heading" className="w-full max-w-lg rounded-2xl border border-white/25 bg-white/[0.07] p-4 text-white shadow-[0_8px_32px_rgba(0,0,0,0.12)] backdrop-blur-sm sm:p-5">
+    <form onSubmit={submit} aria-labelledby="project-brief-heading" className="w-full max-w-lg rounded-2xl border border-white/20 bg-white/[0.035] p-4 text-white shadow-[0_4px_24px_rgba(0,0,0,0.06)] backdrop-blur-[2px] sm:p-5">
       <h2 id="project-brief-heading" className="font-display text-lg font-semibold">Tell us about your project.</h2>
       <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
         <label className="text-sm font-medium">Name<input className={field} name="name" autoComplete="name" required /></label>
