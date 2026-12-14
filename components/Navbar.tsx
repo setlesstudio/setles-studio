@@ -67,7 +67,7 @@ export default function Navbar() {
 
   const linkClass = (active: boolean) =>
     `text-sm font-semibold transition-colors hover:text-brand ${
-      active ? "text-brand" : opaque ? "text-ink/80" : "text-white/80"
+      active ? "text-brand" : "text-white/95"
     }`;
 
   return (
@@ -85,7 +85,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Main">
+        <nav className={`hidden shrink-0 items-center gap-4 whitespace-nowrap rounded-full border border-white/25 px-4 py-2.5 shadow-[inset_0_1px_1px_rgba(255,255,255,0.13),0_3px_12px_rgba(0,0,0,0.12)] backdrop-blur-[12px] lg:flex xl:gap-7 xl:px-5 ${opaque ? "bg-[#242321]/90" : "bg-[#242321]/40"}`} aria-label="Main">
           <Link href="/" className={linkClass(pathname === "/")}>Home</Link>
 
           {/* Services dropdown */}
