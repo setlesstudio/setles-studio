@@ -172,7 +172,7 @@ export default function HomePage() {
         preserveImageQuality
         eyebrow="For US & Global Brands"
         title={<HomeHeroTitle />}
-        text={<><span className="site-hero-copy-line">Professional AI fashion and product photography for clothing, beauty and</span>{" "}<span className="site-hero-copy-line">ecommerce brands across the United States. We create realistic AI model</span>{" "}<span className="site-hero-copy-line">photography, product images and commercial campaigns for growing brands.</span></>}
+        text={<><span className="lg:block">Professional AI fashion and product photography for clothing, beauty and</span>{" "}<span className="lg:block">ecommerce brands across the United States. We create realistic AI model</span>{" "}<span className="lg:block">photography, product images and commercial campaigns for growing brands.</span></>}
         image="/images/navy-activewear-banner.webp"
         imageMobile="/images/navy-activewear-banner-mobile.webp"
         mobileMedia="(max-width: 767px) and (max-aspect-ratio: 25/32)"
@@ -196,7 +196,7 @@ export default function HomePage() {
         </p>
       </PageHero>
 
-      <section className="container-site py-12 md:py-16">
+      <section className="container-site py-10">
         <SectionHeading
           title="From Product Photos to AI Model Fashion Photography"
           text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
@@ -254,7 +254,7 @@ export default function HomePage() {
 
       <HomeServices />
 
-      <section className="container-site py-12 md:py-16">
+      <section className="container-site py-14">
         <SectionHeading
           eyebrow="Our process"
           title="Our AI Fashion & Product Photography Process"
@@ -280,7 +280,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-cream py-12 md:py-16 rounded-3xl">
+      <section className="bg-cream py-14 rounded-3xl">
         <div className="container-site">
           <SectionHeading
             eyebrow="What our clients say"

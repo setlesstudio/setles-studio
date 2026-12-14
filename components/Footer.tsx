@@ -62,8 +62,8 @@ const cols = [
 
 export default function Footer() {
   return (
-    <footer className="site-footer bg-ink text-white">
-      <div className="container-site grid items-start gap-x-8 gap-y-10 py-12 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.8fr)_minmax(0,1.35fr)_minmax(0,0.8fr)] lg:gap-x-10 lg:py-16">
+    <footer className="bg-ink text-white">
+      <div className="container-site grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2">
             <Logo size={100} className="rounded-lg" />
@@ -93,7 +93,7 @@ export default function Footer() {
               Available worldwide through remote photography services.
             </p>
           </div>
-          <div className="mt-5 flex flex-wrap gap-3">
+          <div className="mt-5 flex gap-3">
             {Object.entries(site.social)
               .filter(([key, url]) => url && socialIcons[key])
               .map(([key, url]) => (
@@ -115,7 +115,7 @@ export default function Footer() {
         </div>
 
         {cols.map((col) => (
-          <nav key={col.title} aria-label={col.title} className="min-w-0">
+          <nav key={col.title} aria-label={col.title}>
             <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-white/65">
               {col.title}
             </h3>
@@ -124,7 +124,7 @@ export default function Footer() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="inline-block text-sm leading-relaxed text-white/70 transition-colors hover:text-white"
+                    className="text-sm text-white/70 transition-colors hover:text-white"
                   >
                     {l.label}
                   </Link>
@@ -136,9 +136,9 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="container-site flex flex-col items-start justify-between gap-4 py-6 text-xs leading-relaxed text-white/65 lg:flex-row lg:items-center">
+        <div className="container-site flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/65 sm:flex-row">
           <p>© {new Date().getFullYear()} SetlesStudio. All rights reserved.</p>
-          <div className="flex flex-wrap gap-x-5 gap-y-2">
+          <div className="flex flex-wrap gap-5">
             <Link href="/privacy" className="transition-colors hover:text-white">
               Privacy Policy
             </Link>

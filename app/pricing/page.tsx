@@ -66,11 +66,11 @@ export default function PricingPage() {
       <section className="relative bg-[#f7f7f7] pt-20" aria-labelledby="pricing-heading">
         <Image src="/images/ai-photography-pricing-banner.webp" alt="AI fashion model wearing a burgundy top, white pleated skirt, and matching burgundy accessories" width={2752} height={1536} priority sizes="100vw" quality={92} className="block h-auto w-full" />
         <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
-          <div className="site-hero-column site-hero-pricing max-w-xl lg:max-w-[53%]">
+          <div className="max-w-xl lg:max-w-[53%]">
             <p className="eyebrow">AI photography packages</p>
-            <h1 id="pricing-heading" className="site-hero-title font-display">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
-            <p className="site-hero-description text-ink-soft">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
-            <div className="site-hero-actions flex flex-wrap">
+            <h1 id="pricing-heading" className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl xl:text-6xl">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
+            <div className="mt-7 flex flex-wrap gap-3">
               <a href="#packages" className="btn-primary">Compare Packages</a>
               <Link href="/contact" className="inline-flex items-center justify-center rounded-full border border-ink/20 bg-white px-7 py-3 font-semibold">Help Me Choose</Link>
             </div>
@@ -143,13 +143,13 @@ export default function PricingPage() {
           title="Choose the content your next launch needs"
         />
         <p className="mx-auto mt-4 max-w-2xl text-center text-ink-soft">Compare final image counts and creative options. Choose a focused studio package, add lifestyle content, or plan a complete campaign.</p>
-        <div className="mt-10 grid items-stretch gap-7 lg:grid-cols-3">
+        <div className="mt-8 grid items-start gap-5 lg:grid-cols-3">
           {currentTiers.map((t, i) => (
-            <Reveal key={t.name} delay={i * 0.08} className="h-full min-w-0">
+            <Reveal key={t.name} delay={i * 0.08}>
               <div
                 className={`relative flex h-full flex-col rounded-4xl p-6 ${
                   t.featured
-                    ? "bg-ink text-white shadow-2xl shadow-ink/25"
+                    ? "bg-ink text-white shadow-2xl shadow-ink/25 lg:-mt-2 lg:pb-8"
                     : "card"
                 }`}
               >

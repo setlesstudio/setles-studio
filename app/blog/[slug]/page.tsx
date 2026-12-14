@@ -190,7 +190,7 @@ export default async function BlogPostPage({
         { name: "Blog", path: "/blog" },
         { name: heading, path: `/blog/${params.slug}` },
       ])} />
-      <article className="pt-28 sm:pt-32">
+      <article className="pt-36">
         <header className="container-site max-w-5xl">
           <Link
             href="/blog"
@@ -206,7 +206,7 @@ export default async function BlogPostPage({
           <h1 className="mt-4 font-display text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">
             {heading}
           </h1>
-          <p className="mt-5 max-w-[76ch] text-base leading-relaxed text-ink-soft sm:text-lg">
+          <p className="mt-5 text-lg leading-relaxed text-ink-soft">
             {post.excerpt}
           </p>
           <p className="mt-6 text-sm text-ink-soft">

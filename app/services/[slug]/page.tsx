@@ -1120,8 +1120,8 @@ export default function ServiceSlugPage({
         lifestylePhotos={lifestylePhotos}
         lightStudio={lightStudio}
         eyebrow={svc.hero.eyebrow}
-        title={handbagPhotos ? <><span className="block">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink lg:text-brand">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-ink lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
-        text={handbagPhotos ? <><span className="site-hero-bag-line">Turn your bag photos into realistic AI images.</span>{" "}<span className="site-hero-bag-line">Create studio, lifestyle, and model photography.</span>{" "}<span className="site-hero-bag-line">Made for ecommerce stores and fashion brands.</span></> : svc.hero.subtitle}
+        title={handbagPhotos ? <><span className="block lg:whitespace-nowrap">{svc.hero.titlePrefix}</span><span className="block text-ink lg:text-brand lg:whitespace-nowrap">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span><span className="block text-ink">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-ink lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
+        text={handbagPhotos ? <><span className="lg:block">Turn your bag photos into realistic AI images.</span>{" "}<span className="lg:block">Create studio, lifestyle, and model photography.</span>{" "}<span className="lg:block">Made for ecommerce stores and fashion brands.</span></> : svc.hero.subtitle}
         image={svc.hero.image}
         imageMobile={svc.hero.mobileImage}
         imageAlt={svc.hero.imageAlt}
@@ -1164,13 +1164,13 @@ export default function ServiceSlugPage({
       
       <section className="container-site py-8">
         <Reveal>
-          <div className="rounded-4xl bg-cream px-5 py-10 sm:px-10 md:py-14 lg:px-14">
+          <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
             <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
               <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">{svc.description.titleHighlight}</span>{" "}
               <span className="text-ink">{svc.description.titleSuffix}</span>
             </h2>
             {svc.description.paragraphs.map((p, i) => (
-              <p key={i} className={`site-reading-copy text-left leading-relaxed text-ink-soft ${i === 0 ? "mt-5" : "mt-4"}`}>
+              <p key={i} className={`text-justify leading-relaxed text-ink-soft ${i === 0 ? "mt-5" : "mt-4"}`}>
                 {p}
               </p>
             ))}
@@ -1224,7 +1224,7 @@ export default function ServiceSlugPage({
       {svc.details?.map((section) => (
         <section key={section.title} className="container-site py-8">
           <Reveal>
-            <div className="rounded-4xl bg-cream px-5 py-10 sm:px-10 md:py-14 lg:px-14">
+            <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
               <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">{section.title}</h2>
               {section.intro && <p className="mt-5 leading-relaxed text-ink-soft">{section.intro}</p>}
               {section.items && <ul className="mt-4 list-disc space-y-2 pl-6 text-ink-soft">{section.items.map(item => <li key={item}>{item}</li>)}</ul>}

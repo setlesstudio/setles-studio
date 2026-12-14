@@ -80,10 +80,10 @@ export default function AboutPage() {
         <Image src="/images/about-setlesstudio.webp" alt="Man in a blue polo seated in an office with plants and laptops" width={2752} height={1536} priority sizes="100vw" quality={92} className="h-auto w-full" />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-black/75 via-black/35 to-transparent lg:block" />
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 hidden h-32 bg-gradient-to-b from-black/65 to-transparent lg:block" />
-        <div className="site-hero-overlay site-hero-column site-hero-narrow relative py-10 lg:absolute lg:inset-y-0 lg:flex lg:w-[48%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
+        <div className="relative px-6 py-10 lg:absolute lg:inset-y-0 lg:left-[5%] lg:flex lg:w-[48%] lg:flex-col lg:justify-center lg:px-0 lg:pb-8 lg:pt-24">
           <p className="eyebrow text-brand">About SetlesStudio</p>
-          <h1 id="about-heading" className="site-hero-title font-display">Professional <span className="text-brand">AI Fashion & Product Photography Services</span></h1>
-          <p className="site-hero-description text-white/90">SetlesStudio is a professional photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide. Our team creates product, model, lifestyle and campaign visuals from your original product photos and creative brief.</p>
+          <h1 id="about-heading" className="mt-4 font-display text-3xl font-semibold leading-tight sm:text-4xl xl:text-5xl">Professional <span className="text-brand">AI Fashion & Product Photography Services</span></h1>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 xl:text-lg">SetlesStudio is a professional photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide. Our team creates product, model, lifestyle and campaign visuals from your original product photos and creative brief.</p>
         </div>
       </section>
 
@@ -148,11 +148,11 @@ export default function AboutPage() {
       {/* Trusted Expertise */}
       <section className="container-site py-8">
         <Reveal>
-          <div className="rounded-4xl bg-cream px-5 py-10 sm:px-10 md:py-14 lg:px-14">
+          <div className="rounded-4xl bg-cream px-10 py-12 sm:px-16 sm:py-14">
             <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
               Trusted Expertise. <span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Proven Results.</span>
             </h2>
-            <p className="mt-8 site-reading-copy text-left leading-relaxed text-ink-soft">
+            <p className="mt-8 text-justify leading-relaxed text-ink-soft">
               Our team has worked with fashion brands worldwide through
               leading freelance marketplaces and direct client partnerships.
               With years of experience in fashion content creation, apparel
@@ -160,7 +160,7 @@ export default function AboutPage() {
               brands create premium content that stands out in competitive
               markets.
             </p>
-            <p className="mt-6 site-reading-copy text-left leading-relaxed text-ink-soft">
+            <p className="mt-6 text-justify leading-relaxed text-ink-soft">
               Our Creative Director is a Top Rated Plus professional on
               Upwork with extensive experience in apparel and fashion AI
               content creation. Having successfully delivered projects for

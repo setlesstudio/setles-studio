@@ -74,11 +74,11 @@ export default function PortfolioPage() {
     <>
       <section className="bg-[#1e201b] pb-12 pt-28 text-white sm:pb-16 sm:pt-32">
         <div className="container-site">
-          <div className="site-hero-column site-hero-wide max-w-4xl">
+          <div className="max-w-4xl">
             <p className="eyebrow text-white/65">SetlesStudio Portfolio</p>
-            <h1 className="site-hero-title font-display">AI Fashion & Product <span className="text-[#d8b994]">Photography Portfolio</span></h1>
-            <p className="site-hero-description text-white/75">Explore photography examples for clothing, beauty, skincare, footwear, handbags and ecommerce brands. SetlesStudio works remotely with businesses across the United States and worldwide, creating product, model and campaign visuals from original product references.</p>
-            <div className="site-hero-actions flex flex-wrap">
+            <h1 className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">AI Fashion & Product <span className="text-[#d8b994]">Photography Portfolio</span></h1>
+            <p className="mt-5 max-w-2xl leading-relaxed text-white/75">Explore photography examples for clothing, beauty, skincare, footwear, handbags and ecommerce brands. SetlesStudio works remotely with businesses across the United States and worldwide, creating product, model and campaign visuals from original product references.</p>
+            <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/contact" className="btn-primary">Start Your Project</Link>
               <a href="#portfolio-work" className="inline-flex items-center rounded-full border border-white/30 px-5 py-3 text-sm font-semibold hover:bg-white/10">Browse Service Galleries</a>
             </div>
@@ -102,7 +102,7 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <section className="container-site py-12 md:py-16">
+      <section className="container-site py-14 sm:py-18">
         <SectionHeading eyebrow="Common questions" title="AI Fashion and Product Photography Portfolio FAQs" text="Answers about our photography examples, remote service for US brands, product accuracy and project enquiries." />
         <div className="mt-7"><FAQ faqs={faqs} /></div>
       </section>
