@@ -66,7 +66,7 @@ export default function PricingPage() {
       <section className="relative bg-[#f7f7f7] pt-20" aria-labelledby="pricing-heading">
         <Image src="/images/ai-photography-pricing-banner.webp" alt="AI fashion model wearing a burgundy top, white pleated skirt, and matching burgundy accessories" width={2752} height={1536} priority sizes="100vw" quality={92} className="block h-auto w-full" />
         <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
-          <div className="max-w-xl lg:max-w-[53%]">
+          <div className="site-hero-column site-hero-pricing max-w-xl lg:max-w-[53%]">
             <p className="eyebrow">AI photography packages</p>
             <h1 id="pricing-heading" className="site-hero-title font-display">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
             <p className="site-hero-description text-ink-soft">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>

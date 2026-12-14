@@ -172,7 +172,7 @@ export default function HomePage() {
         preserveImageQuality
         eyebrow="For US & Global Brands"
         title={<HomeHeroTitle />}
-        text={<><span className="lg:block">Professional AI fashion and product photography for clothing, beauty and</span>{" "}<span className="lg:block">ecommerce brands across the United States. We create realistic AI model</span>{" "}<span className="lg:block">photography, product images and commercial campaigns for growing brands.</span></>}
+        text={<><span className="site-hero-copy-line">Professional AI fashion and product photography for clothing, beauty and</span>{" "}<span className="site-hero-copy-line">ecommerce brands across the United States. We create realistic AI model</span>{" "}<span className="site-hero-copy-line">photography, product images and commercial campaigns for growing brands.</span></>}
         image="/images/navy-activewear-banner.webp"
         imageMobile="/images/navy-activewear-banner-mobile.webp"
         mobileMedia="(max-width: 767px) and (max-aspect-ratio: 25/32)"

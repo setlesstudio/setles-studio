@@ -1120,8 +1120,8 @@ export default function ServiceSlugPage({
         lifestylePhotos={lifestylePhotos}
         lightStudio={lightStudio}
         eyebrow={svc.hero.eyebrow}
-        title={handbagPhotos ? <><span className="block">{svc.hero.titlePrefix}</span><span className="block text-ink lg:text-brand">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span><span className="block text-ink">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-ink lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
-        text={handbagPhotos ? <><span className="lg:block">Turn your bag photos into realistic AI images.</span>{" "}<span className="lg:block">Create studio, lifestyle, and model photography.</span>{" "}<span className="lg:block">Made for ecommerce stores and fashion brands.</span></> : svc.hero.subtitle}
+        title={handbagPhotos ? <><span className="block">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink lg:text-brand">{svc.hero.titleHighlight}</span></> : footwearPhotos ? <><span className="block">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink">{svc.hero.titleHighlight}</span></> : lightStudio ? <><span className="block md:inline">{svc.hero.titlePrefix}</span>{" "}<span className="block text-ink md:inline">{svc.hero.titleHighlight}</span></> : <>{svc.hero.titlePrefix} <span className={lifestylePhotos ? "text-brand" : "text-ink lg:text-brand"}>{svc.hero.titleHighlight}</span></>}
+        text={handbagPhotos ? <><span className="site-hero-bag-line">Turn your bag photos into realistic AI images.</span>{" "}<span className="site-hero-bag-line">Create studio, lifestyle, and model photography.</span>{" "}<span className="site-hero-bag-line">Made for ecommerce stores and fashion brands.</span></> : svc.hero.subtitle}
         image={svc.hero.image}
         imageMobile={svc.hero.mobileImage}
         imageAlt={svc.hero.imageAlt}

@@ -74,7 +74,7 @@ export default function PortfolioPage() {
     <>
       <section className="bg-[#1e201b] pb-12 pt-28 text-white sm:pb-16 sm:pt-32">
         <div className="container-site">
-          <div className="max-w-4xl">
+          <div className="site-hero-column site-hero-wide max-w-4xl">
             <p className="eyebrow text-white/65">SetlesStudio Portfolio</p>
             <h1 className="site-hero-title font-display">AI Fashion & Product <span className="text-[#d8b994]">Photography Portfolio</span></h1>
             <p className="site-hero-description text-white/75">Explore photography examples for clothing, beauty, skincare, footwear, handbags and ecommerce brands. SetlesStudio works remotely with businesses across the United States and worldwide, creating product, model and campaign visuals from original product references.</p>

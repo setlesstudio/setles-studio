@@ -80,7 +80,7 @@ export default function AboutPage() {
         <Image src="/images/about-setlesstudio.webp" alt="Man in a blue polo seated in an office with plants and laptops" width={2752} height={1536} priority sizes="100vw" quality={92} className="h-auto w-full" />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-black/75 via-black/35 to-transparent lg:block" />
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 hidden h-32 bg-gradient-to-b from-black/65 to-transparent lg:block" />
-        <div className="site-hero-overlay relative py-10 lg:absolute lg:inset-y-0 lg:flex lg:w-[48%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
+        <div className="site-hero-overlay site-hero-column site-hero-narrow relative py-10 lg:absolute lg:inset-y-0 lg:flex lg:w-[48%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
           <p className="eyebrow text-brand">About SetlesStudio</p>
           <h1 id="about-heading" className="site-hero-title font-display">Professional <span className="text-brand">AI Fashion & Product Photography Services</span></h1>
           <p className="site-hero-description text-white/90">SetlesStudio is a professional photography service provider working remotely with clothing, beauty and ecommerce brands across the United States and worldwide. Our team creates product, model, lifestyle and campaign visuals from your original product photos and creative brief.</p>
