@@ -68,28 +68,28 @@ const homeComparisonExamples = [
         width: 809,
         height: 1833,
         alt: "Original product flat lay showing a navy activewear tank and matching shorts",
-        caption: "Original product photo of the navy tank and matching shorts.",
+        caption: "Real Outfit",
       },
       {
         src: "/images/navy-activewear-outdoors.webp",
         width: 1792,
         height: 2400,
         alt: "AI fashion model wearing a navy activewear tank and matching shorts while carrying a brown tote outdoors",
-        caption: "Model view of the navy set styled with a brown tote.",
+        caption: "AI Model",
       },
       {
         src: "/images/navy-activewear-reading.webp",
         width: 1792,
         height: 2400,
         alt: "AI fashion model wearing a navy activewear set while reading beside an open garden doorway",
-        caption: "Lifestyle view of the navy activewear set in a sunlit setting.",
+        caption: "AI Model",
       },
       {
         src: "/images/navy-activewear-produce-market.webp",
         width: 900,
         height: 1118,
         alt: "Rear view of an AI fashion model wearing a navy tank and shorts at an outdoor produce market",
-        caption: "Rear view showing the garment fit and seam details.",
+        caption: "AI Model",
       },
     ],
   },
@@ -101,28 +101,28 @@ const homeComparisonExamples = [
         width: 701,
         height: 1180,
         alt: "Original product photograph of a magenta dress with floral embroidery and a gold trimmed dupatta",
-        caption: "Original product photo showing the floral embroidery and dupatta.",
+        caption: "Real Outfit",
       },
       {
         src: "/images/magenta-embroidered-dress-ai-model.webp",
         width: 881,
         height: 1180,
         alt: "Full length AI fashion model wearing a magenta embroidered dress with a gold trimmed dupatta",
-        caption: "Full length model view of the embroidered dress and matching dupatta.",
+        caption: "AI Model",
       },
       {
         src: "/images/magenta-embroidered-dress-ai-model-walking.webp",
         width: 881,
         height: 1180,
         alt: "AI fashion model walking in a magenta embroidered dress and matching gold trimmed dupatta",
-        caption: "Walking pose showing how the dress and dupatta drape on the model.",
+        caption: "AI Model",
       },
       {
         src: "/images/magenta-embroidered-dress-neckline-detail.webp",
         width: 881,
         height: 1180,
         alt: "Close up of an AI fashion model wearing a magenta embroidered dress, showing the neckline and dupatta border",
-        caption: "Close up of the neckline embroidery and gold dupatta border.",
+        caption: "AI Model",
       },
     ],
   },
@@ -222,7 +222,7 @@ export default function HomePage() {
                       const isBefore = pairIndex === 0 && index === 0;
 
                       return (
-                        <ComparisonFigure key={src} caption={caption} captionClassName="home-glass-caption" >
+                        <ComparisonFigure key={src} caption={caption} captionClassName="whitespace-nowrap !text-xs sm:!text-sm font-medium" >
                           <Reveal delay={(pairIndex * 2 + index) * 0.08} className="flex flex-col items-start gap-2">
                             <span className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider sm:px-3 sm:text-xs ${isBefore ? "bg-cream text-ink" : "bg-brand text-ink"}`}>
                               {isBefore ? "Before" : "After"}
