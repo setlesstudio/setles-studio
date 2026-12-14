@@ -168,3 +168,62 @@ body {
   #main-content .site-home-title,
   #main-content .site-home-description { text-wrap: wrap; }
 }
+
+/* Single banner typography system shared by every public landing page.
+   The same viewport yields the same heading size, weight, description size and rhythm. */
+:root {
+  --hero-title-size: clamp(1.625rem, 2.25vw, 2rem);
+  --hero-copy-size: clamp(0.9375rem, 1.12vw, 1rem);
+}
+#main-content h1.site-hero-title {
+  margin-block: 12px 0;
+  max-inline-size: 680px;
+  font-size: var(--hero-title-size);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  text-align: start;
+  text-wrap: balance;
+}
+#main-content h1.site-hero-title.site-home-title {
+  margin-top: 0;
+  max-inline-size: none;
+  text-wrap: wrap;
+}
+#main-content .site-hero-description {
+  margin-block: 16px 0;
+  max-inline-size: min(100%, 680px);
+  font-size: var(--hero-copy-size);
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: start;
+  text-wrap: pretty;
+}
+#main-content .site-home-description { text-wrap: wrap; }
+#main-content .site-hero-actions {
+  margin-top: 24px;
+  gap: 12px;
+  align-items: center;
+}
+#main-content .site-hero-actions > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 11px 24px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-align: center;
+}
+#main-content .site-hero-overlay {
+  padding-inline: var(--site-gutter);
+  text-align: start;
+}
+@media (min-width: 1024px) {
+  #main-content .site-hero-overlay {
+    left: max(var(--site-gutter), calc((100% - 1440px) / 2 + var(--site-gutter)));
+    padding-inline: 0;
+    max-inline-size: 680px;
+  }
+}

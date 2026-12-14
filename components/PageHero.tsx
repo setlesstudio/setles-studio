@@ -58,11 +58,11 @@ export default function PageHero({
       <section className="bg-[#f7f7f7] pt-[72px] text-ink lg:pt-0">
         <div className="relative">
           <Image priority sizes="100vw" quality={92} src={image} alt={imageAlt} width={2752} height={1536} className="block h-auto w-full" />
-          <div className="relative px-6 py-8 lg:absolute lg:inset-y-0 lg:left-[5%] lg:flex lg:w-[42%] lg:flex-col lg:justify-center lg:px-0 lg:py-6">
+          <div className="site-hero-overlay relative py-8 lg:absolute lg:inset-y-0 lg:flex lg:w-[42%] lg:flex-col lg:justify-center lg:pb-6 lg:pt-20">
             <p className="eyebrow">{eyebrow}</p>
-            <h1 className="site-compact-title mt-3 font-display text-[clamp(1.3rem,5.5vw,2rem)] font-semibold leading-tight lg:text-[3.2vw]">{title}</h1>
-            {text && <p className="mt-5 text-sm leading-relaxed text-ink-soft lg:text-[1.1vw]">{text}</p>}
-            {children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}
+            <h1 className="site-hero-title font-display">{title}</h1>
+            {text && <p className="site-hero-description text-ink-soft">{text}</p>}
+            {children && <div className="site-hero-actions flex flex-wrap">{children}</div>}
           </div>
         </div>
       </section>
@@ -138,8 +138,8 @@ export default function PageHero({
           <div className="w-full lg:w-[54%] xl:w-[53%]">
             <p className="sr-only">{eyebrow}</p>
             <div aria-hidden="true" className="mb-3 h-[3px] w-8 rounded-full bg-brand" />
-            <h1 className="site-home-title font-display text-[clamp(1.9rem,5vw,3rem)] font-semibold leading-[1.12] tracking-tight lg:text-[clamp(1.8rem,2.65vw,2.8rem)]">{title}</h1>
-            {text && <p className="site-home-description mt-3 max-w-[520px] text-sm leading-[1.5] text-white/90 sm:text-base lg:max-w-none lg:text-[clamp(0.8125rem,1.05vw,1rem)]">{text}</p>}
+            <h1 className="site-hero-title font-display site-home-title">{title}</h1>
+            {text && <p className="site-hero-description site-home-description text-white/90">{text}</p>}
             {children && <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
           </div>
         </div>
@@ -154,11 +154,11 @@ export default function PageHero({
           <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] xl:gap-12">
             <div className="max-w-2xl">
               <p className="eyebrow">{eyebrow}</p>
-              <h1 className="mt-3 font-display text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl xl:text-[3.5rem]">
+              <h1 className="site-hero-title font-display">
                 {title}
               </h1>
-              {text && <p className="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">{text}</p>}
-              {children && <div className="mt-8 flex flex-wrap gap-3">{children}</div>}
+              {text && <p className="site-hero-description text-ink-soft">{text}</p>}
+              {children && <div className="site-hero-actions flex flex-wrap">{children}</div>}
             </div>
             <div className="relative overflow-hidden rounded-3xl bg-white ring-1 ring-ink/10 shadow-[0_12px_40px_rgba(25,25,25,0.07)]">
               <picture className="relative mx-auto block aspect-[4/5] w-full sm:aspect-[16/11] lg:aspect-[4/5] xl:aspect-[16/11]">
@@ -179,11 +179,11 @@ export default function PageHero({
           <Image priority sizes="100vw" quality={imageQuality ?? 92} src={image} alt={imageAlt} width={handbagPhotos ? 2752 : 2912} height={handbagPhotos ? 1536 : 1440} className="block h-auto w-full" />
           <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-black/65 via-black/15 to-transparent lg:block" />
           <div className="pointer-events-none absolute inset-x-0 top-0 hidden h-28 bg-gradient-to-b from-black/50 to-transparent lg:block" />
-          <div className="relative px-6 py-8 lg:absolute lg:inset-y-0 lg:left-[5%] lg:flex lg:w-[44%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
+          <div className="site-hero-overlay relative py-8 lg:absolute lg:inset-y-0 lg:flex lg:w-[44%] lg:flex-col lg:justify-center lg:pb-8 lg:pt-24">
             <p className="eyebrow lg:text-brand">{eyebrow}</p>
-            <h1 className={handbagPhotos ? "site-compact-title mt-3 font-display text-3xl font-semibold leading-tight lg:text-[3.2vw]" : "site-compact-title mt-3 font-display text-3xl font-semibold leading-tight xl:text-5xl"}>{title}</h1>
-            {text && <p className={handbagPhotos ? "mt-4 text-sm leading-relaxed text-ink-soft lg:text-[1.15vw] lg:text-white/90" : "mt-4 text-sm leading-relaxed text-ink-soft lg:text-white/90 xl:text-lg"}>{text}</p>}
-            {children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}
+            <h1 className={handbagPhotos ? "site-hero-title font-display" : "site-hero-title font-display"}>{title}</h1>
+            {text && <p className={handbagPhotos ? "site-hero-description text-ink-soft lg:text-white/90" : "site-hero-description text-ink-soft lg:text-white/90"}>{text}</p>}
+            {children && <div className="site-hero-actions flex flex-wrap">{children}</div>}
           </div>
         </div>
       </section>
@@ -198,12 +198,12 @@ export default function PageHero({
             {mobileProps && <source media={mobileMedia} srcSet={mobileProps.srcSet ?? mobileProps.src} />}
             <img {...desktopProps} {...{ fetchpriority: "high" }} />
           </picture>
-          <div className="relative px-6 pb-10 pt-8 md:absolute md:inset-0 md:flex md:items-center md:p-0">
-            <div className="md:ml-[10%] md:w-[58%] md:-translate-y-6 lg:-translate-y-24">
+          <div className="site-hero-overlay relative pb-10 pt-8 lg:absolute lg:inset-y-0 lg:flex lg:w-[56%] lg:items-center lg:py-0">
+            <div className="w-full min-w-0">
               <p className={lifestylePhotos ? "eyebrow text-brand" : "eyebrow"}>{eyebrow}</p>
-              <h1 className={lifestylePhotos ? "site-compact-title mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[2.6vw]" : "site-compact-title mt-3 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-[3.15vw]"}>{title}</h1>
-              {text && <p className={`mt-5 text-base leading-relaxed lg:text-lg ${lifestylePhotos ? "text-white/90" : "text-ink-soft"}`}>{text}</p>}
-              {children && <div className="mt-8 flex flex-wrap gap-4">{children}</div>}
+              <h1 className={lifestylePhotos ? "site-hero-title font-display" : "site-hero-title font-display"}>{title}</h1>
+              {text && <p className={`site-hero-description ${lifestylePhotos ? "text-white/90" : "text-ink-soft"}`}>{text}</p>}
+              {children && <div className="site-hero-actions flex flex-wrap">{children}</div>}
             </div>
           </div>
         </div>
@@ -234,17 +234,17 @@ export default function PageHero({
         aria-hidden
       />}
       <div className="container-site relative">
-          <div className={lightStudio ? "md:ml-[10%] md:max-w-[58%]" : undefined}>
+          <div className={lightStudio ? "md:max-w-[58%]" : undefined}>
             <p className="eyebrow text-brand">{eyebrow}</p>
-            <h1 className="mt-2 sm:mt-4 max-w-3xl font-display text-3xl font-semibold leading-[1.1] tracking-tight sm:text-5xl">
+            <h1 className="site-hero-title font-display">
               {title}
             </h1>
             {text && (
-              <p className={`mt-5 max-w-2xl text-sm sm:text-lg leading-relaxed ${lightStudio ? "text-ink-soft" : "text-white/65"}`}>
+              <p className={`site-hero-description ${lightStudio ? "text-ink-soft" : "text-white/65"}`}>
                 {text}
               </p>
             )}
-            {children && <div className="mt-8 flex flex-wrap gap-4">{children}</div>}
+            {children && <div className="site-hero-actions flex flex-wrap">{children}</div>}
           </div>
       </div>
     </section>

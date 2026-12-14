@@ -68,9 +68,9 @@ export default function PricingPage() {
         <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
           <div className="max-w-xl lg:max-w-[53%]">
             <p className="eyebrow">AI photography packages</p>
-            <h1 id="pricing-heading" className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl xl:text-6xl">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <h1 id="pricing-heading" className="site-hero-title font-display">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
+            <p className="site-hero-description text-ink-soft">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
+            <div className="site-hero-actions flex flex-wrap">
               <a href="#packages" className="btn-primary">Compare Packages</a>
               <Link href="/contact" className="inline-flex items-center justify-center rounded-full border border-ink/20 bg-white px-7 py-3 font-semibold">Help Me Choose</Link>
             </div>
