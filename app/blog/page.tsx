@@ -60,7 +60,7 @@ function formatDate(d: string) {
   }
 }
 
-const priorityGuides = [
+const priorityGuides = [\n  {\n    href: "/blog/ai-fashion-photography-quality-control-garment-accuracy",\n    title: "AI Fashion Photography Quality Control",\n    text: "Use a practical checklist to review garment colour, fabric, seams, branding and fit before publishing.",\n  },
   {
     href: "/blog/ai-fashion-product-photography-studio-or-lifestyle",
     title: "Studio or Lifestyle Photography: Which Comes First?",
