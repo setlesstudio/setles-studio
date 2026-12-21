@@ -17,7 +17,7 @@ export const revalidate = 60;
 const portraitCaseStudySlug = "ai-fashion-photography-case-study-us-fashion-brands";
 const comparisonSlug = "ai-fashion-photography-vs-traditional-photoshoot-which-one-actually-fits-your-brand";
 
-const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
+const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {\n  "ai-fashion-photography-quality-control-garment-accuracy": [\n    { slug: "ai-fashion-fabric-texture-fix-guide", title: "How to improve fabric texture in AI fashion images" },\n    { slug: "clothing-photography-guide-shoot-like-a-pro-studio", title: "Prepare clothing references for product photography" },\n  ],
   "ai-fashion-campaign-photography-guide": [
     { slug: "flat-lay-to-ai-model-photography", title: "Turn clothing references into AI model studio images" },
     { slug: "ai-fashion-fabric-texture-fix-guide", title: "Check garment texture and construction" },
