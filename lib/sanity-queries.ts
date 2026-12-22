@@ -36,8 +36,11 @@ export async function getAllBlogs() {
     { next: { revalidate: 60 } }
   );
   const publishedSlugs = new Set(posts.map((post: { slug?: { current?: string } }) => post.slug?.current));
-  const additional = studioGuides.filter(guide => !publishedSlugs.has(guide.slug.current));
-  const revisedPosts = posts.map((post: typeof posts[number]) => revisedComparison(post) ? { ...post, title: comparison.title, excerpt: comparison.excerpt, image: comparison.image, metaTitle: comparison.metaTitle, metaDescription: comparison.metaDescription } : post);
+  const revisedPosts = posts.map((post: typeof posts[number]) => {
+    if (post.slug?.current === skincareGuide.slug.current) return { ...post, ...skincareGuide };
+    return revisedComparison(post) ? { ...post, title: comparison.title, excerpt: comparison.excerpt, image: comparison.image, metaTitle: comparison.metaTitle, metaDescription: comparison.metaDescription } : post;
+  });
+  const additional = studioGuides.filter(guide => !publishedSlugs.has(guide.slug.current) && guide.slug.current !== skincareGuide.slug.current);
   return [...revisedPosts, ...additional].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 }
 
@@ -50,6 +53,7 @@ export async function getBlogBySlug(slug: string) {
     { next: { revalidate: 60 } }
   );
   const post = await fetchPost(slug);
+  if (slug === skincareGuide.slug.current) return skincareGuide;
   if (revisedComparison(post)) return { ...post, ...comparison };
   if (slug === "ai-fashion-photography-for-clothing-brands-2026-guide" && post?.body?.includes("(Note: swap the placeholder paths above")) {
     const body = post.body.replace(
