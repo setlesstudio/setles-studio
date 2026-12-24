@@ -434,11 +434,11 @@ export function saveServices(items: ServiceTile[]) {
 }
 
 const pricingVersionKey = "setles_pricing_version";
-const pricingVersion = "3";
-const previousDefaultPrices: Record<string, string> = {
-  Starter: "$299",
-  Growth: "$799",
-  Premium: "$1,999+",
+const pricingVersion = "4";
+const previousDefaultPrices: Record<string, string[]> = {
+  Starter: ["$199", "$299"],
+  Growth: ["$499", "$799"],
+  Premium: ["$1,799", "$1,999+"],
 };
 
 export function getStoredPricing(): PricingTile[] {
@@ -452,7 +452,7 @@ export function getStoredPricing(): PricingTile[] {
     const saved: PricingTile[] = JSON.parse(data);
     const hasLegacyPrices = localStorage.getItem(pricingVersionKey) !== pricingVersion;
     const migrated = saved.map(tier => {
-      const currentDefault = hasLegacyPrices && tier.price === previousDefaultPrices[tier.name]
+      const currentDefault = hasLegacyPrices && previousDefaultPrices[tier.name]?.includes(tier.price)
         ? pricingTiers.find(current => current.name === tier.name)
         : undefined;
       const features = tier.features
@@ -463,9 +463,8 @@ export function getStoredPricing(): PricingTile[] {
           if (hasLegacyPrices && feature === "Fast Turnaround") return "Agreed Campaign Timeline";
           return feature;
         });
-      return {
+      return currentDefault ? { ...currentDefault } : {
         ...tier,
-        price: currentDefault?.price ?? tier.price,
         features,
       };
     });
