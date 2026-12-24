@@ -56,6 +56,10 @@ export default function PricingPage() {
   {
     "q": "How are revisions and delivery dates agreed?",
     "a": standardProjectAnswer
+  },
+  {
+    "q": "Can I review a paid sample before booking a full package?",
+    "a": "Yes. You can begin with a paid sample to review the visual direction and product accuracy. If you proceed with the full project, the sample payment is deducted from your project total."
   }
 ];
 
@@ -223,7 +227,7 @@ export default function PricingPage() {
         <div className="rounded-3xl border border-ink/10 bg-white p-6 sm:p-8">
           <h2 id="package-scope-heading" className="font-display text-2xl font-semibold">What your package includes</h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
-            Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
+            Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule. You can also request a paid sample before committing to a full package; the sample fee is deducted from the full project total.
           </p>
         </div>
       </section>
@@ -242,19 +246,21 @@ export default function PricingPage() {
                 visual references, and launch date. We will help you define the deliverables before you book.
               </p>
               <a
-                href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in a custom AI fashion photography package for my brand. Can we discuss my requirements?")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary mt-8"
-              >
-                Request Custom Quote
-              </a>
-            </div>
-            <div className="px-10 pb-10 sm:px-14 sm:pb-14 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-ink">
-              <Link href="/services/realistic-ai-studio-photography">AI fashion photography</Link>
-              <Link href="/services/lifestyle-realistic-ai-photography">AI lifestyle photography</Link>
-              <Link href="/services/ai-beauty-skincare-photography">AI beauty product photography</Link>
-              <Link href="/services/luxury-fashion-ai-campaign">AI fashion campaign photography</Link>
+             <div className="px-10 pb-10 sm:px-14 sm:pb-14 flex flex-wrap gap-3">
+              {[
+                { href: "/services/realistic-ai-studio-photography", label: "AI Fashion" },
+                { href: "/services/lifestyle-realistic-ai-photography", label: "Lifestyle" },
+                { href: "/services/ai-beauty-skincare-photography", label: "Beauty Product" },
+                { href: "/services/luxury-fashion-ai-campaign", label: "Fashion Campaign" },
+                { href: "/services/realistic-ai-video-ads-ugc", label: "Video Ads" },
+                { href: "/services/footwear-realistic-ai-photography", label: "Footwear" },
+                { href: "/services/bags-accessories-realistic-ai-photography", label: "Handbag" },
+              ].map((service) => (
+                <Link key={service.href} href={service.href} className="rounded-full border border-brand/25 bg-white px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white">
+                  {service.label}
+                </Link>
+              ))}
+            </div> <Link href="/services/luxury-fashion-ai-campaign">AI fashion campaign photography</Link>
               <Link href="/services/realistic-ai-video-ads-ugc">AI video ads</Link>
               <Link href="/services/footwear-realistic-ai-photography">AI footwear photography</Link>
               <Link href="/services/bags-accessories-realistic-ai-photography">AI handbag photography</Link>
