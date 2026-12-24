@@ -32,13 +32,8 @@ npm run build    # production build
 
 While the default fallback mock data resides in `lib/data.ts`, administrators can edit all site content visually using the built-in **CMS Admin Dashboard**!
 
-### Accessing the CMS Dashboard:
-1. Visit `/login` directly in your browser's address bar (this route is not linked on the public website to keep it hidden).
-2. Authenticate using the pre-seeded credentials:
-   * **Email:** `admin@setlesstudio.com`
-   * **Password:** `admin@&1122`
-   *(Only these credentials or those customized in Settings are authorized).*
-3. You will be redirected to the control portal at `/dashboard`.
+### Dashboard status and access:
+The current dashboard is a browser-side editing sandbox, not a production CMS. Its login check and content storage run in the visitor's browser, and edits are saved to that browser's `localStorage`; they do not publish content for other visitors. Do not rely on this dashboard to protect confidential information or to publish production changes. A secure server-side authentication and shared content-storage integration are required before using it as a production CMS. No default login credentials are documented in this repository.
 
 ### Dashboard Functionality:
 * **Overview & SEO Audit**: Review counts of active pages and articles. A real-time audit score calculates overall metadata optimization status.
@@ -50,9 +45,9 @@ While the default fallback mock data resides in `lib/data.ts`, administrators ca
 
 ## Data Persistence & Hydration
 
-All dashboard content modifications are committed instantly inside the browser's `localStorage` database layer ([lib/dashboard-store.ts](file:///e:/setles-studio/setles-studio/lib/dashboard-store.ts)). 
+Dashboard edits are stored only inside the current browser's `localStorage` ([lib/dashboard-store.ts](file:///e:/setles-studio/setles-studio/lib/dashboard-store.ts)). 
 
-The public website pages are hydrated dynamically using React hooks to query these storage keys in real-time, allowing updates to reflect instantly on the public website pages inside the active browser session!
+The current browser can preview its local edits, but those changes are not shared with other visitors and are not deployed to the production website.
 
 ## Adding Images
 
