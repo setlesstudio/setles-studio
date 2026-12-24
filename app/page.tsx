@@ -20,7 +20,7 @@ import HomeFAQs from "@/components/HomeFAQs";
 import StructuredData from "@/components/StructuredData";
 import { process, site, studioDetails } from "@/lib/data";
 const homeMetaTitle = "AI Fashion & Product Photography Services for US Brands | SetlesStudio";
-const homeMetaDescription = "Create AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Request a free sample from SetlesStudio.";
+const homeMetaDescription = "Create realistic AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Explore our packages or request a paid sample from SetlesStudio.";
 
 export const metadata: Metadata = {
   title: homeMetaTitle,
@@ -184,7 +184,7 @@ export default function HomePage() {
           View Portfolio <ArrowRight size={16} />
         </Link>
         <a
-          href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to book a free consultation about AI fashion photography for my brand.")}`}
+          href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to book a consultation about AI fashion photography for my brand.")}`}
           target="_blank"
           rel="noopener noreferrer"
           className="btn-ghost-light !px-4 !py-1.5 !text-xs"
