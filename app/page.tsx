@@ -289,6 +289,10 @@ export default function HomePage() {
           <div className="mt-12">
             <Testimonials />
           </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-5 text-sm font-semibold">
+            <a href={studioDetails.reviews.upwork} target="_blank" rel="noopener noreferrer" className="underline decoration-brand underline-offset-4">Read more feedback on Upwork</a>
+            <a href={studioDetails.reviews.fiverr} target="_blank" rel="noopener noreferrer" className="underline decoration-brand underline-offset-4">View our Fiverr profile</a>
+          </div>
         </div>
       </section>
       <HomeFAQs />
