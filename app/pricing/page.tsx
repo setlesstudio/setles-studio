@@ -246,24 +246,30 @@ export default function PricingPage() {
                 visual references, and launch date. We will help you define the deliverables before you book.
               </p>
               <a
-             <div className="px-10 pb-10 sm:px-14 sm:pb-14 flex flex-wrap gap-3">
-              {[
-                { href: "/services/realistic-ai-studio-photography", label: "AI Fashion" },
-                { href: "/services/lifestyle-realistic-ai-photography", label: "Lifestyle" },
-                { href: "/services/ai-beauty-skincare-photography", label: "Beauty Product" },
-                { href: "/services/luxury-fashion-ai-campaign", label: "Fashion Campaign" },
-                { href: "/services/realistic-ai-video-ads-ugc", label: "Video Ads" },
-                { href: "/services/footwear-realistic-ai-photography", label: "Footwear" },
-                { href: "/services/bags-accessories-realistic-ai-photography", label: "Handbag" },
-              ].map((service) => (
-                <Link key={service.href} href={service.href} className="rounded-full border border-brand/25 bg-white px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white">
-                  {service.label}
-                </Link>
-              ))}
-            </div> <Link href="/services/luxury-fashion-ai-campaign">AI fashion campaign photography</Link>
-              <Link href="/services/realistic-ai-video-ads-ugc">AI video ads</Link>
-              <Link href="/services/footwear-realistic-ai-photography">AI footwear photography</Link>
-              <Link href="/services/bags-accessories-realistic-ai-photography">AI handbag photography</Link>
+                href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in a custom AI fashion photography package for my brand. Can we discuss my requirements?")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary mt-8"
+              >
+                Request Custom Quote
+              </a>
+            </div>
+            <div className="px-6 pb-10 sm:px-14 sm:pb-14">
+              <nav aria-label="Photography services" className="mx-auto flex w-fit max-w-full flex-wrap items-center justify-center gap-1.5 rounded-full border border-white/70 bg-white/45 p-2 shadow-[0_8px_32px_rgba(25,35,55,0.10)] backdrop-blur-2xl supports-[backdrop-filter]:bg-white/30">
+                {[
+                  { href: "/services/realistic-ai-studio-photography", label: "AI fashion photography" },
+                  { href: "/services/lifestyle-realistic-ai-photography", label: "AI lifestyle photography" },
+                  { href: "/services/ai-beauty-skincare-photography", label: "AI beauty product photography" },
+                  { href: "/services/luxury-fashion-ai-campaign", label: "AI fashion campaign photography" },
+                  { href: "/services/realistic-ai-video-ads-ugc", label: "AI video ads" },
+                  { href: "/services/footwear-realistic-ai-photography", label: "AI footwear photography" },
+                  { href: "/services/bags-accessories-realistic-ai-photography", label: "AI handbag photography" },
+                ].map((service) => (
+                  <Link key={service.href} href={service.href} className="rounded-full border border-transparent px-3.5 py-2 text-xs font-semibold text-ink/80 transition-all duration-200 hover:border-white/80 hover:bg-white/65 hover:text-brand hover:shadow-sm sm:px-4 sm:text-sm">
+                    {service.label}
+                  </Link>
+                ))}
+              </nav>
             </div>
           </div>
         </Reveal>
