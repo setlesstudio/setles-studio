@@ -18,7 +18,7 @@ export const site = {
 export const studioDetails = {
   teamSize: 4,
   completedProjects: 250,
-  standardDeliveryDays: 3,
+  standardDeliveryDays: "3–5",
   includedRevisions: 1,
   reviews: {
     upwork: "https://www.upwork.com/freelancers/muhammads2556",
@@ -58,7 +58,7 @@ export const services: Service[] = [
 export const stats = [
   { value: String(studioDetails.completedProjects), label: "Projects Completed" },
   { value: String(studioDetails.teamSize), label: "Team Members" },
-  { value: `${studioDetails.standardDeliveryDays} days`, label: "Standard Delivery" },
+  { value: `${studioDetails.standardDeliveryDays} business days`, label: "Standard Delivery" },
   { value: String(studioDetails.includedRevisions), label: "Included Revision" },
 ];
 
