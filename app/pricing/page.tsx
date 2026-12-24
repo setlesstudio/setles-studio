@@ -217,7 +217,7 @@ export default function PricingPage() {
             Package quantities refer to finished images, not the number of products. One product may use several images for different poses, angles or settings, so the number of products covered depends on the image plan. Before payment, your written quote will confirm the products, final image allocation, image formats, revision allowance and delivery schedule.
           </p>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
-            Starter projects are normally scheduled for 3–5 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. See our <Link href="/terms" className="underline decoration-brand underline-offset-4">project terms</Link> for payment, revisions and usage details.
+            Eligible Starter projects are normally scheduled for 3 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. See our <Link href="/terms" className="underline decoration-brand underline-offset-4">project terms</Link> for payment, revisions and usage details.
           </p>
         </div>
       </section>
