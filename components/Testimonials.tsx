@@ -52,7 +52,7 @@ export default function Testimonials() {
         const normalized = source.map((item: TestimonialTile) => ({
           ...item,
           quote: item.quote
-            .replace(/Muhammad and his team/gi, "the SetlesStudio team")
+            .replace(/Muhammad and his team/gi, (match, offset, whole) => offset === 0 || /[.!?]\\s*$/.test(whole.slice(0, offset)) ? "The SetlesStudio team" : "the SetlesStudio team")
             .replace(/Muhammad's team/gi, "the SetlesStudio team")
             .replace(/He is patient with revisions/gi, "The team is patient with revisions")
             .replace(/I highly recommend him, and will work with him again/gi, "I highly recommend them, and will work with them again")
