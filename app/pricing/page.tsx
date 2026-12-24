@@ -219,48 +219,62 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="container-site pb-10" aria-labelledby="package-scope-heading">
-        <div className="rounded-3xl border border-ink/10 bg-white p-6 sm:p-8">
-          <h2 id="package-scope-heading" className="font-display text-2xl font-semibold">What your package includes</h2>
-          <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
-            Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
-          </p>
-          <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
-            Eligible Starter projects are normally scheduled for 3 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. See our <Link href="/terms" className="underline decoration-brand underline-offset-4">project terms</Link> for payment, revisions and usage details.
-          </p>
+      <section className="container-site pb-8" aria-labelledby="package-scope-heading">
+        <div className="rounded-3xl border border-ink/10 bg-white p-6 sm:p-9">
+          <div className="max-w-5xl">
+            <p className="eyebrow">Clear scope before production</p>
+            <h2 id="package-scope-heading" className="mt-2 font-display text-2xl font-semibold sm:text-3xl">What your package includes</h2>
+            <div className="mt-6 grid gap-5 lg:grid-cols-2">
+              <div className="rounded-2xl bg-cream p-5 sm:p-6">
+                <h3 className="font-semibold text-ink">Your deliverables</h3>
+                <p className="mt-2 text-sm leading-7 text-ink-soft">
+                  Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance and video scope.
+                </p>
+              </div>
+              <div className="rounded-2xl bg-cream p-5 sm:p-6">
+                <h3 className="font-semibold text-ink">Timeline and project terms</h3>
+                <p className="mt-2 text-sm leading-7 text-ink-soft">
+                  Eligible Starter projects are normally scheduled for 3 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. Review our <Link href="/terms" className="font-semibold text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand">project terms</Link> for payment, revisions and usage details.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Custom quote */}
       <section className="container-site pb-24">
         <Reveal>
-          <div className="overflow-hidden rounded-4xl bg-cream">
-            <div className="p-10 sm:p-14">
+          <div className="overflow-hidden rounded-4xl border border-brand/15 bg-cream p-6 sm:p-10 lg:p-12">
+            <div className="max-w-3xl">
               <p className="eyebrow">Need something custom?</p>
               <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">
                 Build a package around your collection
               </h2>
-              <p className="mt-4 max-w-lg text-ink-soft">
-                Need a different image count or a mix of services? Send your product list,
-                visual references, and launch date. We will help you define the deliverables before you book.
+              <p className="mt-4 max-w-2xl leading-7 text-ink-soft">
+                Need a different image count or a mix of services? Send your product list, visual references and launch date. We will help you define the deliverables before you book.
               </p>
               <a
                 href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in a custom AI fashion photography package for my brand. Can we discuss my requirements?")}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary mt-8"
+                className="btn-primary mt-6 inline-flex"
               >
                 Request Custom Quote
               </a>
             </div>
-            <div className="px-10 pb-10 sm:px-14 sm:pb-14 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-ink">
-              <Link href="/services/realistic-ai-studio-photography">AI fashion photography</Link>
-              <Link href="/services/lifestyle-realistic-ai-photography">AI lifestyle photography</Link>
-              <Link href="/services/ai-beauty-skincare-photography">AI beauty product photography</Link>
-              <Link href="/services/luxury-fashion-ai-campaign">AI fashion campaign photography</Link>
-              <Link href="/services/realistic-ai-video-ads-ugc">AI video ads</Link>
-              <Link href="/services/footwear-realistic-ai-photography">AI footwear photography</Link>
-              <Link href="/services/bags-accessories-realistic-ai-photography">AI handbag photography</Link>
+
+            <div className="mt-8 border-t border-brand/15 pt-6">
+              <p className="text-sm font-semibold text-ink">Explore our services</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Link href="/services/realistic-ai-studio-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI fashion photography</Link>
+                <Link href="/services/lifestyle-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI lifestyle photography</Link>
+                <Link href="/services/ai-beauty-skincare-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI beauty product photography</Link>
+                <Link href="/services/luxury-fashion-ai-campaign" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI fashion campaign photography</Link>
+                <Link href="/services/realistic-ai-video-ads-ugc" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI video ads</Link>
+                <Link href="/services/footwear-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI footwear photography</Link>
+                <Link href="/services/bags-accessories-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI handbag photography</Link>
+              </div>
             </div>
           </div>
         </Reveal>
