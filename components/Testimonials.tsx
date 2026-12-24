@@ -48,7 +48,15 @@ export default function Testimonials() {
     const readTestimonials = () => {
       try {
         const saved = JSON.parse(localStorage.getItem("setles_testimonials") || "null");
-        setList(Array.isArray(saved) && saved.length ? saved : defaultTestimonials);
+        const source = Array.isArray(saved) && saved.length ? saved : defaultTestimonials;
+        const seen = new Set<string>();
+        const unique = source.filter((item: TestimonialTile) => {
+          const key = item.quote.trim().toLowerCase();
+          if (!key || seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
+        setList(unique);
       } catch {
         setList(defaultTestimonials);
       }
@@ -58,34 +66,11 @@ export default function Testimonials() {
     return () => window.removeEventListener("setles_db_update", readTestimonials);
   }, []);
 
-  const items = list.length > 0 ? list : defaultTestimonials;
-  const split = Math.ceil(items.length / 2);
-  const first = items.slice(0, split);
-  const second = items.length > 1 ? items.slice(split).reverse() : first;
-  const row1 = [...first, ...first];
-  const row2 = [...second, ...second];
-
   return (
-    <div className="space-y-4">
-      <div className="relative overflow-hidden">
-        <div className="flex w-max animate-marquee [animation-duration:60s] gap-4 pr-4">
-          {row1.map((t, i) => (
-            <TestimonialCard key={`r1-${i}`} t={t} />
-          ))}
-        </div>
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-cream to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-cream to-transparent" />
-      </div>
-
-      <div className="relative overflow-hidden">
-        <div className="flex w-max animate-marquee [animation-direction:reverse] [animation-duration:65s] gap-4 pr-4">
-          {row2.map((t, i) => (
-            <TestimonialCard key={`r2-${i}`} t={t} />
-          ))}
-        </div>
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-cream to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-cream to-transparent" />
-      </div>
+    <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      {list.map((t, i) => (
+        <TestimonialCard key={t.name + "-" + i} t={t} />
+      ))}
     </div>
   );
 }
