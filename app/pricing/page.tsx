@@ -255,7 +255,7 @@ export default function PricingPage() {
               </a>
             </div>
             <div className="px-6 pb-10 sm:px-14 sm:pb-14">
-              <nav aria-label="Photography services" className="mx-auto grid max-w-4xl grid-cols-1 gap-3 sm:grid-cols-2">
+              <nav aria-label="Photography services" className="mx-auto grid max-w-6xl grid-cols-2 gap-2 sm:grid-cols-4">
                 {[
                   { href: "/services/realistic-ai-studio-photography", label: "AI fashion photography" },
                   { href: "/services/lifestyle-realistic-ai-photography", label: "AI lifestyle photography" },
@@ -265,7 +265,7 @@ export default function PricingPage() {
                   { href: "/services/footwear-realistic-ai-photography", label: "AI footwear photography" },
                   { href: "/services/bags-accessories-realistic-ai-photography", label: "AI handbag photography" },
                 ].map((service) => (
-                  <Link key={service.href} href={service.href} className="group flex min-h-[58px] w-full items-center justify-between rounded-2xl border border-white/80 bg-white/30 px-5 py-4 text-left text-sm font-semibold text-ink shadow-[0_5px_22px_rgba(25,35,55,0.07)] backdrop-blur-2xl transition-all duration-300 supports-[backdrop-filter]:bg-white/20 hover:-translate-y-0.5 hover:border-white hover:bg-white/55 hover:text-brand hover:shadow-[0_10px_30px_rgba(25,35,55,0.12)]">
+                  <Link key={service.href} href={service.href} className="group flex min-h-[50px] w-full items-center justify-between rounded-2xl border border-white/80 bg-white/30 px-3 py-3 text-left text-xs font-semibold sm:px-4 sm:text-sm text-ink shadow-[0_5px_22px_rgba(25,35,55,0.07)] backdrop-blur-2xl transition-all duration-300 supports-[backdrop-filter]:bg-white/20 hover:-translate-y-0.5 hover:border-white hover:bg-white/55 hover:text-brand hover:shadow-[0_10px_30px_rgba(25,35,55,0.12)]">
                     <span>{service.label}</span>
                     <span aria-hidden="true" className="ml-4 text-lg font-light text-brand/70 transition-transform duration-300 group-hover:translate-x-1">↗</span>
                   </Link>
