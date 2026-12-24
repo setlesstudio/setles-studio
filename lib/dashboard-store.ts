@@ -434,7 +434,7 @@ export function saveServices(items: ServiceTile[]) {
 }
 
 const pricingVersionKey = "setles_pricing_version";
-const pricingVersion = "4";
+const pricingVersion = "5";
 const previousDefaultPrices: Record<string, string[]> = {
   Starter: ["$199", "$299"],
   Growth: ["$499", "$799"],
@@ -452,8 +452,11 @@ export function getStoredPricing(): PricingTile[] {
     const saved: PricingTile[] = JSON.parse(data);
     const hasLegacyPrices = localStorage.getItem(pricingVersionKey) !== pricingVersion;
     const migrated = saved.map(tier => {
-      const currentDefault = hasLegacyPrices && previousDefaultPrices[tier.name]?.includes(tier.price)
-        ? pricingTiers.find(current => current.name === tier.name)
+      const defaultTier = pricingTiers.find(current => current.name === tier.name);
+      const isPreviousDefault = previousDefaultPrices[tier.name]?.includes(tier.price) ?? false;
+      const isCurrentDefault = Boolean(defaultTier && tier.price === defaultTier.price);
+      const currentDefault = hasLegacyPrices && (isPreviousDefault || isCurrentDefault)
+        ? defaultTier
         : undefined;
       const features = tier.features
         .map(feature => {
