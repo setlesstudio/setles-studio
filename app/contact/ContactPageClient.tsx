@@ -179,6 +179,17 @@ function ProjectForm() {
         />
       </Field>
 
+      <Field label="Your Name" required htmlFor="name">
+        <input
+          id="name"
+          name="name"
+          autoComplete="name"
+          required
+          placeholder="Your full name"
+          className={inputCls}
+        />
+      </Field>
+
       <Field label="Email or WhatsApp Number" required htmlFor="contact">
         <input
           id="contact"
@@ -259,7 +270,7 @@ function ProjectForm() {
       </button>
 
       <p className="text-center text-xs text-ink-soft">
-        We reply within 24 hours. No spam, ever.
+        We reply within 24 hours. We use your details to respond to this enquiry. See our <a href="/privacy" className="underline underline-offset-2">Privacy Policy</a>.
       </p>
     </form>
   );
