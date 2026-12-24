@@ -49,8 +49,17 @@ export default function Testimonials() {
       try {
         const saved = JSON.parse(localStorage.getItem("setles_testimonials") || "null");
         const source = Array.isArray(saved) && saved.length ? saved : defaultTestimonials;
+        const normalized = source.map((item: TestimonialTile) => ({
+          ...item,
+          quote: item.quote
+            .replace(/Muhammad and his team/gi, "the SetlesStudio team")
+            .replace(/Muhammad's team/gi, "the SetlesStudio team")
+            .replace(/He is patient with revisions/gi, "The team is patient with revisions")
+            .replace(/I highly recommend him, and will work with him again/gi, "I highly recommend them, and will work with them again")
+            .replace(/He definitely exceeded my expectations\. I would highly recommend him/gi, "They definitely exceeded my expectations. I would highly recommend them"),
+        }));
         const seen = new Set<string>();
-        const unique = source.filter((item: TestimonialTile) => {
+        const unique = normalized.filter((item: TestimonialTile) => {
           const key = item.quote.trim().toLowerCase();
           if (!key || seen.has(key)) return false;
           seen.add(key);
