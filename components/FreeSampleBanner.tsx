@@ -20,7 +20,7 @@ export default function FreeSampleBanner() {
           See our quality before you invest
         </h2>
         <p className="mx-auto mt-4 max-w-5xl text-ink-soft">
-          Share a product photo and short creative brief to request a free sample. See how our team approaches styling, realistic model imagery and product details before you commission a larger project. US and international clients can share their references online.
+          Request one sample image for one product. Share a clear product photo and a short creative brief; we will review your request and confirm the scope and expected turnaround before starting. Use the sample to assess the visual direction and visible product details before deciding on a larger project.
         </p>
         <div className="mt-5">
           <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-primary">
