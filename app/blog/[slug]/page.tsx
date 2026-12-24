@@ -273,6 +273,36 @@ export default async function BlogPostPage({
             )}
           </div>
 
+
+          {params.slug === "clothing-photography-guide-shoot-like-a-pro-studio" && (
+            <section className="prose prose-lg mt-10 max-w-none prose-headings:font-display prose-headings:text-ink prose-p:text-ink-soft prose-a:text-ink prose-a:decoration-brand prose-strong:text-ink">
+              <h2>Quick clothing photography checklist for ecommerce</h2>
+              <p>Before photographing a clothing product, check the garment itself rather than relying on editing to hide problems. Steam or press it, remove loose threads, and make sure the front, back and important construction details are visible.</p>
+              <ul>
+                <li><strong>Prepare the garment:</strong> remove unwanted tags, smooth wrinkles, and arrange sleeves, hems and collars consistently.</li>
+                <li><strong>Set repeatable lighting:</strong> use soft, diffused light and keep the colour temperature consistent across the collection.</li>
+                <li><strong>Keep the camera fixed:</strong> repeat the camera height, distance and crop for every SKU.</li>
+                <li><strong>Photograph useful views:</strong> capture the front, back and close-ups of fabric, labels, closures, pockets or distinctive stitching.</li>
+                <li><strong>Check colour and fit:</strong> compare the final image with the physical garment and avoid edits that change its colour or silhouette.</li>
+                <li><strong>Export consistently:</strong> use the same background, aspect ratio, file format and naming system across the product range.</li>
+              </ul>
+              <h2>Clothing photography questions</h2>
+              <h3>How do I photograph clothes for an online store?</h3>
+              <p>Start with a clean, wrinkle-free garment, a simple background and soft, even lighting. Photograph the front and back, then add close-ups of details shoppers need to inspect. Keep framing and colour consistent across products so customers can compare items easily.</p>
+              <h3>What lighting is best for clothing photography?</h3>
+              <p>Soft, diffused light is a reliable starting point because it reveals garment shape without creating harsh shadows. Use the same light setup and white balance for each product. Reflectors can lift deep shadows, while a neutral colour reference helps with colour checks.</p>
+              <h3>What is the difference between flat lay, ghost mannequin and on-model clothing photography?</h3>
+              <p>Flat lay shows the garment arranged on a surface, ghost mannequin photography gives a hollow, three-dimensional product shape, and on-model photography shows how the garment sits on a person. Lifestyle images add a setting and mood. Choose the format based on what shoppers need to understand and how the images will be used.</p>
+              <h3>How many photos should a clothing product listing have?</h3>
+              <p>There is no single number for every garment. At minimum, plan clear front and back views. Add detail images for fabric, closures, pockets, prints or construction, and include on-model views when fit and styling are important to the purchase decision.</p>
+              <h3>How can I keep clothing colours accurate in product photos?</h3>
+              <p>Use neutral, consistent lighting, set a fixed white balance and avoid mixing daylight with differently coloured artificial lights. Compare the edited image with the actual garment under neutral light before publishing. Do not use heavy colour grading on product-detail images.</p>
+              <h3>Can AI fashion photography be used for clothing ecommerce?</h3>
+              <p>It can help create on-model and campaign variations from clear garment references, but the finished images still need a product-accuracy review. Check the fabric, colour, logo, seams, pockets, length and fit against the real item. Keep straightforward reference photography wherever customers need an exact view of the product.</p>
+              <p>For brands that want model-led images without organising a traditional shoot for every variation, see <a href="/services/realistic-ai-studio-photography">AI fashion photography for clothing brands</a>. For a closer look at garment checks, read the <a href="/blog/ai-fashion-photography-quality-control-garment-accuracy">AI fashion photography quality-control checklist</a>.</p>
+            </section>
+          )}
+
           <hr className="my-14 border-ink/10" />
 
           {readingLinks.map(({ href, title }) => (
