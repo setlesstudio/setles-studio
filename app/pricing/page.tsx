@@ -65,19 +65,18 @@ export default function PricingPage() {
     <>
       <section className="relative bg-[#f7f7f7] pt-20" aria-labelledby="pricing-heading">
         <Image src="/images/ai-photography-pricing-banner.webp" alt="AI fashion model wearing a burgundy top, white pleated skirt, and matching burgundy accessories" width={2752} height={1536} priority sizes="100vw" quality={92} className="block h-auto w-full" />
-        <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
-          <div className="max-w-xl text-left lg:max-w-[50%] lg:pl-2">
+        <div className="container-site pb-8 pt-5 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
+          <div className="max-w-2xl text-left lg:max-w-[62%] lg:pl-2">
             <p className="eyebrow">AI photography packages</p>
-            <h1 id="pricing-heading" className="mt-4 font-display font-semibold leading-[1.06] tracking-tight">
-              <span className="block text-[clamp(1.85rem,3.1vw,2.2rem)]">AI Fashion &amp; Product Photography</span>
-              <span className="mt-1 block text-[clamp(2.35rem,4.1vw,3.15rem)] text-brand">Pricing &amp; Packages</span>
+            <h1 id="pricing-heading" className="mt-3 font-display text-[clamp(2.15rem,3.2vw,2.65rem)] font-bold leading-[1.04] tracking-tight text-brand">
+              <span className="block">AI Fashion &amp; Product Photography</span>
+              <span className="mt-1 block">Pricing &amp; Packages</span>
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-              <span className="block">Packages for clothing, beauty and ecommerce brands.</span>
-              <span className="block">Choose the image quantity and creative direction</span>
-              <span className="block">for your launch, or request a custom quote.</span>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
+              <span className="block">Photography packages for clothing, beauty and ecommerce brands.</span>
+              <span className="block">Choose your image quantity and creative direction, or request a custom quote.</span>
             </p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-5 flex flex-wrap gap-3">
               <a href="#packages" className="btn-primary">Compare Packages</a>
               <Link href="/contact" className="inline-flex items-center justify-center rounded-full border border-ink/20 bg-white px-7 py-3 font-semibold">Help Me Choose</Link>
             </div>
