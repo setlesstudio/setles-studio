@@ -10,30 +10,30 @@ type TestimonialTile = { quote: string; name: string; role: string; image: strin
 
 function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
-    <figure className="card flex h-full min-h-[176px] w-full min-w-0 flex-col p-3 text-left">
-      <span className="font-display text-3xl leading-none text-brand">&ldquo;</span>
-      <blockquote className="mt-0.5 flex-1 text-[13px] leading-snug text-ink-soft">
+    <figure className="card flex h-full min-h-[144px] w-full min-w-0 flex-col p-2.5 text-left">
+      <span className="font-display text-2xl leading-none text-brand">&ldquo;</span>
+      <blockquote className="mt-0 flex-1 text-xs leading-tight text-ink-soft">
         {t.quote}
       </blockquote>
-      <figcaption className="mt-2 flex items-center justify-between gap-2">
+      <figcaption className="mt-1.5 flex items-center justify-between gap-2">
         <div className="flex min-w-0 items-center gap-1.5">
           {t.image ? (
-            <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-full">
-              <Image src={t.image} alt="" unoptimized={!t.image.startsWith("/images/")} width={28} height={28} className="h-7 w-7 object-cover rounded-full" />
+            <div className="relative h-6 w-6 shrink-0 overflow-hidden rounded-full">
+              <Image src={t.image} alt="" unoptimized={!t.image.startsWith("/images/")} width={24} height={24} className="h-6 w-6 object-cover rounded-full" />
             </div>
           ) : (
-            <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-soft font-display font-semibold text-brand text-xs">
+            <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-soft font-display font-semibold text-brand text-[10px]">
               {t.name.charAt(0)}
             </span>
           )}
           <div>
-            <p className="text-[11px] font-bold leading-snug text-ink">{t.name}</p>
-            <p className="text-[9px] leading-snug text-ink-soft/70">{t.role}</p>
+            <p className="text-[10px] font-bold leading-snug text-ink">{t.name}</p>
+            <p className="text-[8px] leading-snug text-ink-soft/70">{t.role}</p>
           </div>
         </div>
         <div className="flex shrink-0 gap-0.5 text-brand" role="img" aria-label="5 out of 5 stars">
           {Array.from({ length: 5 }).map((_, i) => (
-            <Star key={i} size={10} fill="currentColor" strokeWidth={0} aria-hidden="true" />
+            <Star key={i} size={9 fill="currentColor" strokeWidth={0} aria-hidden="true" />
           ))}
         </div>
       </figcaption>
@@ -76,7 +76,7 @@ export default function Testimonials() {
   }, []);
 
   return (
-    <div className="grid auto-rows-fr gap-4 sm:grid-cols-2 xl:grid-cols-3">
+    <div className="grid auto-rows-fr gap-3 sm:grid-cols-2 xl:grid-cols-3">
       {list.slice(0, 9).map((t, i) => (
         <TestimonialCard key={t.name + "-" + i} t={t} />
       ))}
