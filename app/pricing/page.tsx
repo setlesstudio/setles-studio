@@ -224,17 +224,11 @@ export default function PricingPage() {
           <div className="max-w-5xl">
             <p className="eyebrow">Clear scope before production</p>
             <h2 id="package-scope-heading" className="mt-2 font-display text-2xl font-semibold sm:text-3xl">What your package includes</h2>
-            <div className="mt-6 grid gap-5 lg:grid-cols-2">
+            <div className="mt-6 max-w-4xl">
               <div className="rounded-2xl bg-cream p-5 sm:p-6">
                 <h3 className="font-semibold text-ink">Your deliverables</h3>
                 <p className="mt-2 text-sm leading-7 text-ink-soft">
                   Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
-                </p>
-              </div>
-              <div className="rounded-2xl bg-cream p-5 sm:p-6">
-                <h3 className="font-semibold text-ink">Timeline and project terms</h3>
-                <p className="mt-2 text-sm leading-7 text-ink-soft">
-                  Eligible Starter projects are normally scheduled for 3 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. Review our <Link href="/terms" className="font-semibold text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand">project terms</Link> for payment, revisions and usage details.
                 </p>
               </div>
             </div>
