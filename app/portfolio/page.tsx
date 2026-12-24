@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import CTABand from "@/components/CTABand";
 import SectionHeading from "@/components/SectionHeading";
 import PortfolioGallery from "@/components/PortfolioGallery";
@@ -94,6 +95,43 @@ export default function PortfolioPage() {
             <p className="mt-4 text-ink-soft">Compare a <Link className="underline" href="/blog/how-to-photograph-clothing-for-an-ai-model-shoot">plum outfit with its original flat lay</Link>, or see <Link className="underline" href="/blog/ai-fashion-product-photography-studio-or-lifestyle">one burgundy look in eight product and campaign images</Link>. The service galleries below show more examples.</p>
           </div>
           <div className="mt-8 sm:mt-10"><PortfolioGallery /></div>
+          <section className="mt-14" aria-labelledby="project-snapshots-heading">
+            <div className="mx-auto max-w-3xl text-center">
+              <p className="eyebrow">How the work comes together</p>
+              <h2 id="project-snapshots-heading" className="mt-3 font-display text-3xl font-semibold sm:text-4xl">From product reference to finished visuals</h2>
+              <p className="mt-4 text-ink-soft">A few examples from our existing galleries. Each starts with a product reference and develops into a coordinated set of model or campaign images.</p>
+            </div>
+            <div className="mt-8 grid gap-6 lg:grid-cols-3">
+              <article className="overflow-hidden rounded-3xl border border-ink/10 bg-white p-4">
+                <h3 className="font-semibold">Apparel · plum activewear</h3>
+                <div className="mt-3 grid grid-cols-2 gap-2">
+                  <Image src="/images/portfolio-plum-studio-01.webp" alt="Original plum activewear top and leggings product reference" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                  <Image src="/images/portfolio-plum-studio-02.webp" alt="Model wearing the plum activewear set in a studio image" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft">The product reference guides the model styling. Review points include the plum colour, scalloped neckline, garment shape and overall fit.</p>
+                <Link href="/services/realistic-ai-studio-photography" className="mt-3 inline-block text-sm font-semibold underline decoration-brand underline-offset-4">Explore clothing photography</Link>
+              </article>
+              <article className="overflow-hidden rounded-3xl border border-ink/10 bg-white p-4">
+                <h3 className="font-semibold">Skincare · sunscreen</h3>
+                <div className="mt-3 grid grid-cols-2 gap-2">
+                  <Image src="/images/portfolio-solaris-sunscreen-01.webp" alt="Original Solaris sunscreen product reference" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                  <Image src="/images/portfolio-solaris-sunscreen-02.webp" alt="Model presenting the sunscreen in a tropical campaign image" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft">The product stays central while the scene adds a model-led campaign context. Review points include package shape, label visibility and product presentation.</p>
+                <Link href="/services/ai-beauty-skincare-photography" className="mt-3 inline-block text-sm font-semibold underline decoration-brand underline-offset-4">Explore skincare photography</Link>
+              </article>
+              <article className="overflow-hidden rounded-3xl border border-ink/10 bg-white p-4">
+                <h3 className="font-semibold">Footwear · lime heels</h3>
+                <div className="mt-3 grid grid-cols-2 gap-2">
+                  <Image src="/images/portfolio-lime-heels-01.webp" alt="Original lime green pointed heel product reference" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                  <Image src="/images/portfolio-lime-heels-02.webp" alt="Model wearing lime green heels in a studio setting" width={700} height={900} className="h-full w-full rounded-xl object-cover" />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft">The finished image shows the shoe on a model. Review points include the heel silhouette, colour, visible straps and how the shoe sits on the foot.</p>
+                <Link href="/services/footwear-realistic-ai-photography" className="mt-3 inline-block text-sm font-semibold underline decoration-brand underline-offset-4">Explore footwear photography</Link>
+              </article>
+            </div>
+          </section>
+
           <div className="mt-10 grid gap-3 rounded-3xl border border-ink/10 bg-white p-5 sm:grid-cols-3 sm:p-7">
             <div><p className="text-sm font-semibold">01 · Share your product</p><p className="mt-1 text-sm leading-relaxed text-ink-soft">Send a clear product photo and the details that matter to your brand.</p></div>
             <div><p className="text-sm font-semibold">02 · Choose the visual direction</p><p className="mt-1 text-sm leading-relaxed text-ink-soft">Select studio, model or lifestyle imagery that suits your audience.</p></div>
