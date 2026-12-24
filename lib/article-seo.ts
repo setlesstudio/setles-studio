@@ -41,12 +41,12 @@ export const articleSeo: Record<string, {title: string; description: string; old
     "oldDescription": "Complete guide to AI fashion photography for clothing brands — workflow, garment accuracy checklist, AI vs traditional comparison, and how to know if it fits your catalog."
   },
   "clothing-photography-guide-shoot-like-a-pro-studio": {
-    "heading": "Clothing Photography: Preparation, Lighting and Formats",
-    "oldHeading": "Clothing Photography Guide: Shoot Like a Pro Studio",
-    "title": "Clothing Photography Guide | SetlesStudio",
-    "description": "Learn how to prepare clothing for photography, compare flat lay, mannequin, and model formats, and plan lighting and image requirements for ecommerce.",
-    "oldTitle": "Clothing Photography Guide: Shoot Like a Pro Studi",
-    "oldDescription": "Learn professional clothing photography — equipment, flat lay vs ghost mannequin vs model shots, lighting setup, workflow, and ecommerce image requirements"
+    "heading": "Clothing Photography: How to Photograph Clothes for Ecommerce",
+    "oldHeading": "Clothing Photography: Preparation, Lighting and Formats",
+    "title": "Clothing Photography Guide: How to Photograph Clothes",
+    "description": "Learn how to photograph clothing for an online store. Compare flat lay, ghost mannequin and model photos, plus lighting, styling and image checks.",
+    "oldTitle": "Clothing Photography Guide | SetlesStudio",
+    "oldDescription": "Learn how to prepare clothing for photography, compare flat lay, mannequin, and model formats, and plan lighting and image requirements for ecommerce."
   },
   "apparel-photography-stop-losing-sales-to-bad-photos": {
     "heading": "Apparel Product Photography: A Catalog Quality Guide",
