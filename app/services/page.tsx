@@ -89,7 +89,7 @@ export default function ServicesPage() {
             <span className="text-brand">Services</span>
           </>
         }
-        text="SetlesStudio provides professional AI fashion and product photography services for clothing, beauty, footwear, handbags and ecommerce brands across the United States and worldwide. Our team plans, creates and reviews product, model, lifestyle and campaign visuals from your original product photos and creative brief."
+        text="Clothing and apparel photography is our core service. We create realistic model, studio and lifestyle images from your original garment photos, reviewing visible fabric, colour, fit and construction details. We also provide product photography for skincare, beauty, footwear and handbags, alongside campaign and video content for ecommerce brands across the United States and worldwide."
         image="/images/service-page-banner.jpeg"
         imageMobile="/images/service-page-banner-mobile.jpeg"
         imageAlt="Seated model in a fashion shoot"
