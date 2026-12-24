@@ -57,23 +57,23 @@ export const metadata: Metadata = {
 const promises = [
   {
     icon: Download,
-    title: "Instant Download",
-    text: "Access your files immediately after purchase, no waiting.",
+    title: "Resources in Development",
+    text: "The first guides and prompt collections are being prepared for release.",
   },
   {
     icon: InfinityIcon,
-    title: "Lifetime Access",
-    text: "Pay once and own the product forever, with free future updates.",
+    title: "Release Updates",
+    text: "Ask our team about upcoming guides and planned release dates.",
   },
   {
     icon: TrendingUp,
-    title: "Beginner to Advanced",
-    text: "Curriculum designed to guide you from foundational concepts to complex skills.",
+    title: "Practical Topics",
+    text: "Planned lessons cover model consistency, garment detail and product visuals.",
   },
   {
     icon: Wrench,
-    title: "Practical & Actionable",
-    text: "Step by step tutorials and templates you can implement instantly.",
+    title: "Production Focused",
+    text: "Resources are being designed around real fashion content workflows.",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function LearnPage() {
             <span className="text-brand">Photography</span>
           </>
         }
-        text="Access the same workflows, practice files, prompt collections, and creative techniques used to create realistic fashion content for brands worldwide."
+        text="We are preparing practical guides and workflow resources for realistic AI fashion and product photography. The resources below are marked as coming soon; contact us if you would like release updates."
         image="/images/learn-page-banner.jpeg"
         // image="https://res.cloudinary.com/dlfb8yn1x/image/upload/q_auto/f_auto/v1781979297/learn-page-banner_v2ajyu.jpg"
         imageMobile="/images/learn-page-banner-mobile.jpeg"
@@ -136,9 +136,9 @@ export default function LearnPage() {
       <section id="resources" className="scroll-mt-24 py-14">
         <div className="container-site">
           <SectionHeading
-            eyebrow="Featured resources"
-            title="Premium resources to elevate your content creation"
-            text="Step by step guides, prompt packs, and practice files used by professionals to create realistic and high quality fashion content."
+            eyebrow="In development"
+            title="Resources we are preparing"
+            text="Planned guides, prompt packs and practice materials for realistic model creation, apparel details and product photography. These resources are not available to purchase yet."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {learnProducts.map((p, i) => (
@@ -200,7 +200,7 @@ export default function LearnPage() {
             {/* Heading */}
             <div className="flex items-center lg:shrink-0 lg:border-r lg:border-white/25 lg:pr-10">
               <h2 className="font-display text-4xl font-extrabold uppercase leading-none tracking-tight lg:text-5xl">
-                What&apos;s<br className="hidden lg:block" /> Included
+                What&apos;s<br className="hidden lg:block" /> Planned
               </h2>
             </div>
             {/* Items */}
@@ -229,9 +229,9 @@ export default function LearnPage() {
       <section className="bg-cream py-24 rounded-3xl mt-12">
         <div className="container-site">
           <SectionHeading
-            eyebrow="Learn from experience"
-            title="Trusted by creators and brands worldwide"
-            text="Practical resources used by photographers, designers, content creators, and fashion brands to improve their content quality."
+            eyebrow="Production experience"
+            title="Built around real fashion content work"
+            text="Our team applies fashion and product photography experience to the topics planned for these upcoming learning resources."
           />
           <div className="mt-12">
             <Testimonials />
@@ -288,14 +288,16 @@ export default function LearnPage() {
                   Start Learning.<br />Start Creating.
                 </h2>
                 <p className="mt-5 max-w-sm leading-relaxed text-white/80">
-                  Access premium resources that help you create realistic,
+                  Explore upcoming guides and ask our team about release updates for fashion photography resources.
                   high quality fashion content and grow your creative business.
                 </p>
                 <a
-                  href="#resources"
+                  href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, please let me know when the SetlesStudio learning resources are available.")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn mt-8 bg-gold text-sm font-bold uppercase tracking-widest text-ink hover:brightness-110"
                 >
-                  Browse All Resources
+                  Ask for Release Updates
                 </a>
               </div>
             </div>
