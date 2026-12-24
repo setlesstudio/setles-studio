@@ -140,14 +140,14 @@ export const testimonials = [
   },
   {
     quote:
-      "Muhammad and his team is a pleasure to work with. His work is brilliant, clear, and prompt with communications. He is patient with revisions and keeps me updated every step of the way. I highly recommend him, and will work with him again.",
+      "The SetlesStudio team is a pleasure to work with. The work is brilliant, clear, and prompt with communications. The team is patient with revisions and keeps me updated every step of the way. I highly recommend them, and will work with them again.",
     name: "Priya Sharma",
     role: "India",
     image: "/images/clients/client-priya-sharma.jpg",
   },
   {
     quote:
-      "We used Muhammad's team for AI footwear visuals, and the results were outstanding. The shoes looked realistic and professionally photographed. Highly recommended for eCommerce brands.",
+      "We used the SetlesStudio team for AI footwear visuals, and the results were outstanding. The shoes looked realistic and professionally photographed. Highly recommended for eCommerce brands.",
     name: "Jean-Pierre Moreau",
     role: "Paris, France",
     image: "",
@@ -161,21 +161,21 @@ export const testimonials = [
   },
   {
     quote:
-      "Great experience working with Muhammad's team. The AI generated fashion and apparel images were realistic, consistent, and high quality.",
+      "Great experience working with the SetlesStudio team. The AI generated fashion and apparel images were realistic, consistent, and high quality.",
     name: "Chloe Davies",
     role: "Denmark",
     image: "/images/clients/client-chloe-davies.jpg",
   },
   {
     quote:
-      "Muhammad and his team created highly realistic AI fashion images with excellent outfit accuracy. The results looked like a professional fashion photoshoot.",
+      "The SetlesStudio team created highly realistic AI fashion images with excellent outfit accuracy. The results looked like a professional fashion photoshoot.",
     name: "Lily Davies",
     role: "UK",
     image: "/images/clients/client-lily-davies.jpg",
   },
   {
     quote:
-      "Muhammad and his team were amazing to work with. He definitely exceeded my expectations. I would highly recommend him!",
+      "The SetlesStudio team was amazing to work with. They definitely exceeded my expectations. I would highly recommend them!",
     name: "Sarah Johnson",
     role: "UK",
     image: "/images/clients/client-sarah-johnson.jpg",
