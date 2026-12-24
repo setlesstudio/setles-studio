@@ -277,6 +277,7 @@ export default async function BlogPostPage({
           {params.slug === "clothing-photography-guide-shoot-like-a-pro-studio" && (
             <section className="prose prose-lg mt-10 max-w-none prose-headings:font-display prose-headings:text-ink prose-p:text-ink-soft prose-a:text-ink prose-a:decoration-brand prose-strong:text-ink">
               <h2>Quick clothing photography checklist for ecommerce</h2>
+              <p>Good <strong>clothing photography</strong> helps shoppers understand a garment before they buy. Whether you are planning a studio shoot, comparing <strong>apparel photography</strong> options, or learning how to photograph clothing for an online store, the same basics matter: accurate colour, clear garment details, consistent framing and a fit that looks true to the real product. This guide covers practical clothing product photography for ecommerce, from preparation to final image checks.</p>
               <p>Before photographing a clothing product, check the garment itself rather than relying on editing to hide problems. Steam or press it, remove loose threads, and make sure the front, back and important construction details are visible.</p>
               <ul>
                 <li><strong>Prepare the garment:</strong> remove unwanted tags, smooth wrinkles, and arrange sleeves, hems and collars consistently.</li>
