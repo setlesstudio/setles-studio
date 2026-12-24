@@ -192,7 +192,7 @@ export default function HomePage() {
           Message us on WhatsApp
         </a>
         <p className="w-full text-xs leading-relaxed text-white/75">
-          {studioDetails.standardDeliveryDays}-day standard delivery on eligible projects · {studioDetails.completedProjects} projects completed · {studioDetails.includedRevisions} revision included
+          Delivery from {studioDetails.standardDeliveryDays} business days on eligible projects · {studioDetails.completedProjects} projects completed · {studioDetails.includedRevisions} revision included
         </p>
       </PageHero>
 
