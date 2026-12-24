@@ -143,9 +143,9 @@ export default function PricingPage() {
           title="Choose the content your next launch needs"
         />
         <p className="mx-auto mt-4 max-w-2xl text-center text-ink-soft">Compare final image counts and creative options. Choose a focused studio package, add lifestyle content, or plan a complete campaign.</p>
-        <div className="mt-8 grid items-start gap-5 lg:grid-cols-3">
+        <div className="mt-8 grid items-stretch gap-5 lg:grid-cols-3">
           {currentTiers.map((t, i) => (
-            <Reveal key={t.name} delay={i * 0.08}>
+            <Reveal key={t.name} delay={i * 0.08} className="h-full">
               <div
                 className={`relative flex h-full flex-col rounded-4xl p-6 ${
                   t.featured
@@ -158,15 +158,15 @@ export default function PricingPage() {
                     {t.badge === "Most Popular" ? "Most Popular" : t.badge}
                   </span>
                 )}
-                <h3 className={`font-display text-lg font-semibold ${t.featured ? "text-brand" : "text-ink"}`}>
-                  {t.name}
+                <h3 className={`font-display text-base font-semibold leading-snug sm:text-lg ${t.featured ? "text-brand" : "text-ink"}`}>
+                  {t.name === "Starter" ? "Starter — Brand Launch" : t.name === "Growth" ? "Growth — Brand Builder" : t.name === "Premium" ? "Premium — Complete Brand Campaign" : t.name}
                 </h3>
                 <p
                   className={`mt-1 text-sm ${
                     t.featured ? "text-white/60" : "text-ink-soft"
                   }`}
                 >
-                  {t.name === "Starter" ? "Launch a smaller collection with studio and model images." : t.name === "Growth" ? "Build a versatile image collection for your store and social channels." : t.name === "Premium" ? "Bring fashion, footwear, and video together for a larger campaign." : t.description}
+                  {t.description}
                 </p>
                 <p className="mt-4">
                   <span className="font-display text-4xl font-semibold tracking-tight">
