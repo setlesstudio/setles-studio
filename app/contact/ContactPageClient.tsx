@@ -338,7 +338,7 @@ export default function ContactPageClient() {
             <ol className="mt-3 list-decimal space-y-2 pl-4">
               <li>We review your products and goals.</li>
               <li>You get a tailored proposal and timeline.</li>
-              <li>We start with a sample so you can judge the quality first.</li>
+              <li>If a sample is suitable for your brief, we confirm its scope and timing before production.</li>
             </ol>
           </div>
         </Reveal>
