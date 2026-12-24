@@ -20,7 +20,7 @@ import HomeFAQs from "@/components/HomeFAQs";
 import StructuredData from "@/components/StructuredData";
 import { process, site, studioDetails } from "@/lib/data";
 const homeMetaTitle = "AI Fashion & Product Photography Services for US Brands | SetlesStudio";
-const homeMetaDescription = "Create realistic AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Explore our packages or request a paid sample from SetlesStudio.";
+const homeMetaDescription = "Create realistic AI model photos, product images and campaign visuals for US clothing, beauty and ecommerce brands. Explore our packages or request a sample from SetlesStudio.";
 
 export const metadata: Metadata = {
   title: homeMetaTitle,
