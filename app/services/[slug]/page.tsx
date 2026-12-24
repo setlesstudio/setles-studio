@@ -127,7 +127,7 @@ const services: Record<string, ServiceData> = {
         { number: "03", icon: Lightbulb,    title: "Professional Lighting",  description: "Studio-quality lighting setups for premium fashion presentation." },
         { number: "04", icon: Rocket,       title: "Fast Turnaround",        description: "Get your images delivered quickly and launch your products faster." },
         { number: "05", icon: Coins,        title: "Product Photo Input",         description: "Start with a flat lay, mannequin photo, or product shot of the garment you want shown on a model." },
-        { number: "06", icon: MonitorCheck, title: "High Resolution",        description: "High resolution images perfect for web, print, and advertising." },
+        { number: "06", icon: MonitorCheck, title: "High Resolution",        description: "High-resolution files prepared for your agreed ecommerce, web and campaign placements." },
       ],
     },
     ctaBanner: {
@@ -571,10 +571,10 @@ const services: Record<string, ServiceData> = {
       subheading: "Product videos, campaign films and UGC style creative",
       items: [
         { number: "01", icon: Play,       title: "Realistic AI Video Production", description: "Create natural looking AI videos that showcase your products with professional quality and authentic movement." },
-        { number: "02", icon: Users,      title: "High Converting AI UGC Ads", description: "Generate user generated content style videos that build trust and increase sales." },
+        { number: "02", icon: Users,      title: "UGC-Style Product Ads", description: "Create presenter-led and product-focused videos that explain product features and support paid-social creative testing." },
         { number: "03", icon: Globe,      title: "Premium AI Product Videos",     description: "Turn product photos into engaging marketing videos for your website and social media." },
-        { number: "04", icon: TrendingUp, title: "Optimized for paid Advertising", description: "Perfect for facebook Ads, Instagram Reels, Tiktok Ads, Youtube Shorts, Pinterest, and Google Ads." },
-        { number: "05", icon: Camera,     title: "Fast and Cost Effective", description: "Launch Professional advertising campaigns without hiring influencers, videographers or production crews." },
+        { number: "04", icon: TrendingUp, title: "Social and Paid Media Formats", description: "Plan video versions for platforms such as Instagram Reels, TikTok, YouTube Shorts, Pinterest and paid social campaigns." },
+        { number: "05", icon: Camera,     title: "Flexible Creative Production", description: "Develop campaign concepts and product-led creative without coordinating a traditional on-location production crew." },
         { number: "06", icon: Zap,        title: "Commercial Ready", description: "Videos are optimized for websites, product launches, paid advertising, email marketing and social media." },
       ],
     },
