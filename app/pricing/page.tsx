@@ -31,15 +31,15 @@ export default function PricingPage() {
   const faqs = [
   {
     "q": "How much do AI fashion and product photography services cost?",
-    "a": "The cost depends on the number of products and final images, model requirements, scene complexity, creative direction and agreed deliverables. Current package prices are shown above, and custom projects can be quoted from your brief."
+    "a": "Our packages start at $249 for 5 products and 20 premium images. Growth is $599 for 12 products and 50 images, while Premium is $1,499 for 25 products and 125 images. Each package lists its included creative services and campaign bonuses. Custom scopes can be quoted from your brief."
   },
   {
     "q": "Are package quantities based on products or final images?",
-    "a": "Packages are based on the number of final images, not simply the number of products. Multiple poses, angles or backgrounds for one product can require multiple final images. Confirm the image allocation before production begins."
+    "a": "Each package has a defined product count and final image quantity: Starter includes 5 products and 20 images, Growth includes 12 products and 50 images, and Premium includes 25 products and 125 images. We confirm the image allocation for your products in writing before production begins. Bonus campaign images are additional to the listed package image count."
   },
   {
     "q": "Which photography package should I choose?",
-    "a": "Compare the services and image quantities listed in each package. Consider whether you need studio images, model photography, lifestyle visuals, campaign content or video. Contact us if your project needs a combination that is not listed."
+    "a": "Choose Starter for a smaller product launch, Growth for a coordinated studio, model and lifestyle collection, or Premium for a larger studio and outdoor campaign with more images and promotional videos. Contact us if you need a different mix."
   },
   {
     "q": "Can US brands order AI fashion and product photography remotely?",
@@ -66,7 +66,7 @@ export default function PricingPage() {
       <section className="relative bg-[#f7f7f7] pt-20" aria-labelledby="pricing-heading">
         <Image src="/images/ai-photography-pricing-banner.webp" alt="AI fashion model wearing a burgundy top, white pleated skirt, and matching burgundy accessories" width={2752} height={1536} priority sizes="100vw" quality={92} className="block h-auto w-full" />
         <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
-          <div className="max-w-xl lg:max-w-[53%]">
+          <div className="max-w-xl text-left lg:max-w-[50%] lg:pl-2">
             <p className="eyebrow">AI photography packages</p>
             <h1 id="pricing-heading" className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl xl:text-6xl">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
@@ -155,7 +155,7 @@ export default function PricingPage() {
               >
                 {t.badge && (
                   <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-ink">
-                    {t.badge === "Most Popular" ? "Studio + Lifestyle" : t.badge}
+                    {t.badge === "Most Popular" ? "Most Popular" : t.badge}
                   </span>
                 )}
                 <h3 className={`font-display text-lg font-semibold ${t.featured ? "text-brand" : "text-ink"}`}>
@@ -214,7 +214,7 @@ export default function PricingPage() {
         <div className="rounded-3xl border border-ink/10 bg-white p-6 sm:p-8">
           <h2 id="package-scope-heading" className="font-display text-2xl font-semibold">What your package includes</h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
-            Package quantities refer to finished images, not the number of products. One product may use several images for different poses, angles or settings, so the number of products covered depends on the image plan. Before payment, your written quote will confirm the products, final image allocation, image formats, revision allowance and delivery schedule.
+            Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
           </p>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-soft">
             Eligible Starter projects are normally scheduled for 3 business days and Growth projects for 5–7 business days after the required references and brief are approved. Premium and custom timelines are agreed in writing. See our <Link href="/terms" className="underline decoration-brand underline-offset-4">project terms</Link> for payment, revisions and usage details.
