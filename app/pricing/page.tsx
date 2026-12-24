@@ -224,10 +224,13 @@ export default function PricingPage() {
       </section>
 
       <section className="container-site pb-10" aria-labelledby="package-scope-heading">
-        <div className="rounded-3xl border border-ink/10 bg-white p-6 text-center sm:p-8">
-          <h2 id="package-scope-heading" className="font-display text-2xl font-semibold text-brand sm:whitespace-nowrap">What your package includes</h2>
-          <p className="mx-auto mt-3 max-w-4xl text-center leading-relaxed text-ink-soft">
-            Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule. You can also request a paid sample before committing to a full package; the sample fee is deducted from the full project total.
+        <div className="mx-auto max-w-5xl rounded-3xl border border-brand/15 bg-white px-6 py-8 text-center shadow-[0_12px_36px_rgba(25,35,55,0.05)] sm:px-10 sm:py-10">
+          <h2 id="package-scope-heading" className="font-display text-2xl font-semibold tracking-tight text-brand sm:text-[1.75rem]">What your package includes</h2>
+          <div aria-hidden="true" className="mx-auto mt-4 h-1 w-12 rounded-full bg-brand/70" />
+          <p className="mx-auto mt-5 max-w-4xl space-y-2 text-center text-sm leading-7 text-ink-soft sm:text-base">
+            <span className="block">Each package includes the product quantity and core image count shown on its card; campaign images and videos are additional deliverables.</span>
+            <span className="block">Before payment, your written quote confirms the product list, image allocation, formats, revision allowance, video scope and delivery schedule.</span>
+            <span className="block">You can request a paid sample before booking; its fee is deducted from your full project total if you proceed.</span>
           </p>
         </div>
       </section>
