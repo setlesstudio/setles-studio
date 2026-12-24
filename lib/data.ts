@@ -367,12 +367,12 @@ export const learnProducts: LearnProduct[] = [
 ];
 
 export const learnIncluded = [
-  { title: "Practice Files", text: "Work with real project files and examples." },
-  { title: "Prompt Collections", text: "Production tested prompts for all scenarios." },
-  { title: "Workflow Guides", text: "Step by step production workflows." },
-  { title: "PDF Training Materials", text: "Detailed guides and explained processes." },
-  { title: "Real Project Examples", text: "See behind the scenes client projects." },
-  { title: "Lifetime Access", text: "Access anytime, learn at your pace." },
+  { title: "Model Consistency", text: "Planned guidance for maintaining a consistent model look." },
+  { title: "Garment Accuracy", text: "Planned lessons on fabric, fit and construction details." },
+  { title: "Prompt Workflows", text: "Prompt collections are being prepared." },
+  { title: "Studio Visuals", text: "Planned examples for ecommerce-ready product images." },
+  { title: "Campaign Planning", text: "Guidance for coordinated lifestyle and campaign content." },
+  { title: "Release Updates", text: "Contact us to ask about upcoming resources." },
 ];
 
 export const team = [
