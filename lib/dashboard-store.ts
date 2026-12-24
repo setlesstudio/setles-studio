@@ -434,7 +434,7 @@ export function saveServices(items: ServiceTile[]) {
 }
 
 const pricingVersionKey = "setles_pricing_version";
-const pricingVersion = "2";
+const pricingVersion = "3";
 const previousDefaultPrices: Record<string, string> = {
   Starter: "$299",
   Growth: "$799",
@@ -451,17 +451,26 @@ export function getStoredPricing(): PricingTile[] {
   try {
     const saved: PricingTile[] = JSON.parse(data);
     const hasLegacyPrices = localStorage.getItem(pricingVersionKey) !== pricingVersion;
-    return saved.map(tier => {
+    const migrated = saved.map(tier => {
       const currentDefault = hasLegacyPrices && tier.price === previousDefaultPrices[tier.name]
         ? pricingTiers.find(current => current.name === tier.name)
         : undefined;
+      const features = tier.features
+        .map(feature => {
+          if (feature === "AI Video & Advertising") return "AI Fashion Ads and UGC Videos";
+          if (hasLegacyPrices && feature === "3-Day Standard Delivery") return "3–5 Business Days Delivery";
+          if (hasLegacyPrices && feature === "Priority Delivery") return "5–7 Business Days Delivery";
+          if (hasLegacyPrices && feature === "Fast Turnaround") return "Agreed Campaign Timeline";
+          return feature;
+        });
       return {
         ...tier,
         price: currentDefault?.price ?? tier.price,
-        features: tier.features.map(feature =>
-          feature === "AI Video & Advertising" ? "AI Fashion Ads and UGC Videos" : feature),
+        features,
       };
     });
+    if (hasLegacyPrices) localStorage.setItem(pricingVersionKey, pricingVersion);
+    return migrated;
   } catch (e) {
     return pricingTiers as PricingTile[];
   }
