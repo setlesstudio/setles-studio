@@ -27,7 +27,7 @@ const homeFaqs = [
   },
   {
     question: "Can you create AI model photography using our actual clothing products?",
-    answer: "Yes. We use your actual garment photographs and references to create AI model photography. We review visible details such as garment shape, colour, print, fabric texture, stitching and fit. Accuracy depends on the quality and detail of the product references supplied.",
+    answer: "Yes. We use your garment photos and references to guide the model imagery, then review visible details such as shape, colour, print, fabric texture, stitching and fit. Accuracy depends on the references supplied, and AI generation can introduce differences. We flag issues we can identify and recommend checking the sample before approving a full set.",
   },
   {
     question: "What product categories can SetlesStudio create photography for?",
@@ -43,11 +43,11 @@ const homeFaqs = [
   },
   {
     question: "How do you maintain product accuracy and brand consistency?",
-    answer: "We use your product photographs, logos, colours, packaging and creative references throughout production. Our team reviews the finished images against the supplied materials and refines visible product details where needed. The final result depends on the quality of the original references.",
+    answer: "We compare finished images with your supplied product photos, artwork and brand references, then refine visible details where needed. Clear, high-resolution references improve the result, but AI generation can still introduce differences. We do not promise pixel-perfect reproduction; important details should be checked before approval.",
   },
   {
     question: "How much do AI fashion and product photography services cost, and can I request a sample?",
-    answer: "Pricing depends on the number of images, product category, model and scene requirements, creative complexity and delivery schedule. You can contact SetlesStudio with a product photo and brief to request a sample and discuss the right package for your project.",
+    answer: "You can request one sample image for one product. Share a clear product photo and a short creative brief; we will review the request and confirm the sample scope and expected turnaround before starting. There is no charge for the agreed sample.",
   },
 ];
 
