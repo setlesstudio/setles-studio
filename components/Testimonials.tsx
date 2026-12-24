@@ -33,7 +33,7 @@ function TestimonialCard({ t }: { t: TestimonialTile }) {
         </div>
         <div className="flex shrink-0 gap-0.5 text-brand" role="img" aria-label="5 out of 5 stars">
           {Array.from({ length: 5 }).map((_, i) => (
-            <Star key={i} size={9 fill="currentColor" strokeWidth={0} aria-hidden="true" />
+            <Star key={i} size={9} fill="currentColor" strokeWidth={0} aria-hidden="true" />
           ))}
         </div>
       </figcaption>
