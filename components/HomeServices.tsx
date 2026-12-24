@@ -51,7 +51,7 @@ export default function HomeServices() {
       <div className="container-site">
         <SectionHeading
           title="Explore Our Photography and Video Services"
-          text="SetlesStudio is a professional AI fashion and product photography service provider for clothing, beauty, footwear and ecommerce brands across the United States and worldwide. Our team creates realistic AI model photography, product images and commercial campaign visuals for ecommerce stores, launches and advertising."
+          text="Clothing and apparel photography is our core service. We create realistic model, studio and lifestyle images from your original garment photos, with careful review of visible fabric, colour, fit and construction details. We also produce product visuals for skincare, beauty, footwear and handbags, plus campaign and video content for ecommerce brands."
         />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {items.map((service, index) => (
