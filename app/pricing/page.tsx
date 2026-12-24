@@ -227,10 +227,8 @@ export default function PricingPage() {
         <div className="mx-auto max-w-5xl rounded-3xl border border-brand/15 bg-white px-6 py-8 text-center shadow-[0_12px_36px_rgba(25,35,55,0.05)] sm:px-10 sm:py-10">
           <h2 id="package-scope-heading" className="font-display text-2xl font-semibold tracking-tight text-brand sm:text-[1.75rem]">What your package includes</h2>
           <div aria-hidden="true" className="mx-auto mt-4 h-1 w-12 rounded-full bg-brand/70" />
-          <p className="mx-auto mt-5 max-w-4xl space-y-2 text-center text-sm leading-7 text-ink-soft sm:text-base">
-            <span className="block">Each package includes the product quantity and core image count shown on its card; campaign images and videos are additional deliverables.</span>
-            <span className="block">Before payment, your written quote confirms the product list, image allocation, formats, revision allowance, video scope and delivery schedule.</span>
-            <span className="block">You can request a paid sample before booking; its fee is deducted from your full project total if you proceed.</span>
+          <p className="mx-auto mt-5 max-w-4xl text-center text-sm leading-7 text-ink-soft sm:text-base">
+            Each package clearly defines the product quantity and final image count included in your selected plan. Starter includes 5 products and 20 premium images, Growth includes 12 products and 50 premium images, and Premium includes 25 products and 125 premium images. Additional campaign images and promotional videos are provided as package bonuses. Before payment, we confirm all deliverables, formats, revisions and timelines in writing. You can also request a paid sample, with its fee deducted from your full project total if you proceed.
           </p>
         </div>
       </section>
