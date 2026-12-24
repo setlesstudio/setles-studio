@@ -73,6 +73,11 @@ const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
 function articleDescription(slug: string, post: { metaDescription?: string; excerpt?: string }) {
   const approved = articleSeo[slug];
   const current = post.metaDescription?.trim();
+  // This article's live CMS metadata contains legacy copy that no longer matches
+  // the approved search snippet, so use the approved metadata for this slug.
+  if (slug === "clothing-photography-guide-shoot-like-a-pro-studio" && approved) {
+    return approved.description;
+  }
   return approved && (!current || current === approved.oldDescription)
     ? approved.description
     : current || post.excerpt;
@@ -94,7 +99,11 @@ export async function generateMetadata({
   const canonicalUrl = `https://www.setlesstudio.com/blog/${params.slug}`;
   const blogImage = post.image || "https://www.setlesstudio.com/images/portfolio-page-banner.jpeg";
   const approved = articleSeo[params.slug];
-  const title = approved && (!post.metaTitle || post.metaTitle.trim() === approved.oldTitle) ? approved.title : blogTitle(post.title, post.metaTitle);
+  const title = params.slug === "clothing-photography-guide-shoot-like-a-pro-studio" && approved
+    ? approved.title
+    : approved && (!post.metaTitle || post.metaTitle.trim() === approved.oldTitle)
+      ? approved.title
+      : blogTitle(post.title, post.metaTitle);
   const description = articleDescription(params.slug, post);
 
   return {
