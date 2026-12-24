@@ -10,12 +10,12 @@ type TestimonialTile = { quote: string; name: string; role: string; image: strin
 
 function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
-    <figure className="card w-full min-w-0 p-6 text-left">
-      <span className="font-display text-5xl leading-none text-brand">&ldquo;</span>
-      <blockquote className="mt-1 text-[15px] leading-relaxed text-ink-soft">
+    <figure className="card flex h-full w-full min-w-0 flex-col p-5 text-left">
+      <span className="font-display text-4xl leading-none text-brand">&ldquo;</span>
+      <blockquote className="mt-1 flex-1 text-sm leading-relaxed text-ink-soft">
         {t.quote}
       </blockquote>
-      <figcaption className="mt-5 flex items-center justify-between gap-3">
+      <figcaption className="mt-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           {t.image ? (
             <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full">
@@ -27,8 +27,8 @@ function TestimonialCard({ t }: { t: TestimonialTile }) {
             </span>
           )}
           <div>
-            <p className="text-sm font-bold text-ink">{t.name}</p>
-            <p className="text-xs text-ink-soft/70">{t.role}</p>
+            <p className="text-[13px] font-bold leading-snug text-ink">{t.name}</p>
+            <p className="text-[11px] leading-snug text-ink-soft/70">{t.role}</p>
           </div>
         </div>
         <div className="flex shrink-0 gap-0.5 text-brand" role="img" aria-label="5 out of 5 stars">
