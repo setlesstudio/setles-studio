@@ -228,7 +228,7 @@ export default function PricingPage() {
               <div className="rounded-2xl bg-cream p-5 sm:p-6">
                 <h3 className="font-semibold text-ink">Your deliverables</h3>
                 <p className="mt-2 text-sm leading-7 text-ink-soft">
-                  Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance and video scope.
+                  Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
                 </p>
               </div>
               <div className="rounded-2xl bg-cream p-5 sm:p-6">
