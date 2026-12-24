@@ -284,7 +284,7 @@ export const faqs = [
   },
   {
     q: "Can people tell that the images are AI generated?",
-    a: "AI-assisted images can sometimes contain visual inconsistencies, so we do not promise that every viewer will mistake them for traditional photographs. Our aim is a natural, photographic finish. Review the sample and check the product details before approving a larger order.",
+    a: "AI-assisted images can sometimes contain visual inconsistencies, so we do not promise that every viewer will mistake them for traditional photographs. Our aim is a natural, photographic finish. You can begin with a paid sample; its fee can be credited toward an approved full project.",
   },
   {
     q: "Do you use ready made AI tools with one click results?",
@@ -300,7 +300,7 @@ export const faqs = [
   },
   {
     q: "How many products can I submit?",
-    a: "Each package covers a set number of final images, not products. The Starter plan typically covers 20 images, Growth covers 50 images, and Premium covers 180 images. If you're unsure, send us your catalog and we'll recommend the right fit.",
+    a: "Starter includes 5 products and 20 premium images for $249. Growth includes 12 products and 50 images for $599. Premium includes 25 products and 125 images for $1,499. Bonus campaign images are additional to the listed core image count. Share your catalog if you need help choosing.",
   },
   {
     q: "How long does delivery take?",
@@ -316,7 +316,7 @@ export const faqs = [
   },
   {
     q: "Do you create videos?",
-    a: "Yes, short form video ads, product motion clips, and website banner loops are part of our AI Fashion Ads and UGC Videos service, included in the Premium plan or available as an add-on.",
+    a: "Yes. Growth includes one short promotional video and Premium includes two. Starter does not include video. Additional video work can be quoted separately.",
   },
 ];
 
