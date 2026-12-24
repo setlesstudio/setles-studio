@@ -18,7 +18,7 @@ export const site = {
 export const studioDetails = {
   teamSize: 4,
   completedProjects: 250,
-  standardDeliveryDays: "3–5",
+  standardDeliveryDays: "3",
   includedRevisions: 1,
   reviews: {
     upwork: "https://www.upwork.com/freelancers/muhammads2556",
@@ -26,7 +26,7 @@ export const studioDetails = {
   },
 };
 
-export const standardProjectAnswer = `Starter projects usually take 3–5 business days and Growth projects 5–7 business days after we receive and approve the required product references and brief. Premium and custom timelines are confirmed in writing before work starts. One revision is included unless your written quote states otherwise.`;
+export const standardProjectAnswer = `Eligible Starter projects are normally delivered in 3 business days and Growth projects in 5–7 business days after we receive and approve the required product references and brief. Premium and custom timelines are confirmed in writing before work starts. The revision allowance is confirmed in your written quote.`;
 
 export const legal = {
   effectiveDate: "June 21, 2026",
@@ -227,7 +227,7 @@ export const pricingTiers: Tier[] = [
       "Model Photography",
       "Ecommerce Ready",
       "High Resolution Files",
-      `3–5 Business Days Delivery`,
+      `3 Business Days Delivery`,
     ],
     cta: "Get Started",
     href: `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in the Starter plan. Can we get started?")}`,
