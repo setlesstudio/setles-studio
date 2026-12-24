@@ -191,13 +191,48 @@ function ProjectForm() {
         />
       </Field>
 
+      <div className="grid gap-5 sm:grid-cols-2">
+        <Field label="Product Category" htmlFor="service">
+          <select id="service" name="service" defaultValue="" className={inputCls}>
+            <option value="">Choose a category</option>
+            <option value="Clothing and apparel">Clothing and apparel</option>
+            <option value="Skincare and beauty">Skincare and beauty</option>
+            <option value="Footwear">Footwear</option>
+            <option value="Handbags and accessories">Handbags and accessories</option>
+            <option value="Other ecommerce products">Other ecommerce products</option>
+          </select>
+        </Field>
+        <Field label="Number of Final Images" htmlFor="images">
+          <select id="images" name="images" defaultValue="" className={inputCls}>
+            <option value="">Not decided yet</option>
+            <option value="1–10">1–10</option>
+            <option value="11–20">11–20</option>
+            <option value="21–50">21–50</option>
+            <option value="51–100">51–100</option>
+            <option value="100+">100+</option>
+          </select>
+        </Field>
+        <Field label="Target Launch Date" htmlFor="deadline">
+          <input id="deadline" name="deadline" type="date" className={inputCls} />
+        </Field>
+        <Field label="Estimated Budget (USD)" htmlFor="budget">
+          <select id="budget" name="budget" defaultValue="" className={inputCls}>
+            <option value="">Prefer to discuss</option>
+            <option value="Under $300">Under $300</option>
+            <option value="$300–$799">$300–$799</option>
+            <option value="$800–$1,999">$800–$1,999</option>
+            <option value="$2,000+">$2,000+</option>
+          </select>
+        </Field>
+      </div>
+
       <Field label="Project Details" required htmlFor="message">
         <textarea
           id="message"
           name="message"
           rows={5}
           required
-          placeholder="Tell us what you need. You can include a product photo link for a sample."
+          placeholder="How many products or SKUs do you have? What image styles do you need (studio, model, lifestyle or campaign)? Include a product photo or reference link if available."
           className={inputCls}
         />
       </Field>
