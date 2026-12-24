@@ -66,11 +66,11 @@ export default function PricingPage() {
       <section className="relative bg-[#f7f7f7] pt-20" aria-labelledby="pricing-heading">
         <Image src="/images/ai-photography-pricing-banner.webp" alt="AI fashion model wearing a burgundy top, white pleated skirt, and matching burgundy accessories" width={2752} height={1536} priority sizes="100vw" quality={92} className="block h-auto w-full" />
         <div className="container-site pb-8 pt-5 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
-          <div className="max-w-2xl text-left lg:max-w-[62%] lg:pl-2">
+          <div className="max-w-2xl rounded-[28px] border border-white/80 bg-white/90 p-6 text-left shadow-[0_22px_70px_-32px_rgba(28,24,20,0.32)] backdrop-blur-md sm:p-8 lg:max-w-[58%] lg:p-10">
             <p className="eyebrow">AI photography packages</p>
-            <h1 id="pricing-heading" className="mt-3 font-display text-[clamp(2.15rem,3.2vw,2.65rem)] font-bold leading-[1.04] tracking-tight text-brand">
+            <h1 id="pricing-heading" className="mt-3 font-display text-[clamp(2.15rem,3.2vw,2.9rem)] font-bold leading-[1.04] tracking-tight text-ink">
               <span className="block">AI Fashion &amp; Product Photography</span>
-              <span className="mt-1 block">Pricing &amp; Packages</span>
+              <span className="mt-1 block text-brand">Pricing &amp; Packages</span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
               <span className="block">Photography packages for clothing, beauty and ecommerce brands.</span>
@@ -85,17 +85,19 @@ export default function PricingPage() {
       </section>
 
       {/* Value strip */}
-      <section className="bg-white mt-6">
+      <section className="bg-white py-6 sm:py-8">
         <div className="container-site">
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-brand">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {valueProps.map((v, i) => {
               const Icon = valueIcons[i % valueIcons.length];
               return (
-                <div key={v.title} className="flex items-center gap-4 px-6 py-8">
-                  <Icon size={40} strokeWidth={1.5} className="shrink-0 text-brand" />
+                <div key={v.title} className="flex items-center gap-4 rounded-2xl border border-ink/10 bg-[#fcfaf8] px-4 py-5 sm:px-5">
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand/10">
+                    <Icon size={25} strokeWidth={1.7} className="text-brand" />
+                  </span>
                   <div>
-                    <p className="font-bold text-sm">{v.title}</p>
-                    <p className="mt-0.5 text-xs leading-relaxed text-ink-soft">{v.text}</p>
+                    <p className="font-semibold text-sm text-ink">{v.title}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-ink-soft">{v.text}</p>
                   </div>
                 </div>
               );
@@ -142,96 +144,103 @@ export default function PricingPage() {
         </Reveal>
       </section>
 
-      {/* Tiers */}
-      <section id="packages" className="container-site scroll-mt-24 py-8">
-        <SectionHeading
-          eyebrow="Choose your package"
-          title="Choose the content your next launch needs"
-        />
-        <p className="mx-auto mt-4 max-w-2xl text-center text-ink-soft">Compare final image counts and creative options. Choose a focused studio package, add lifestyle content, or plan a complete campaign.</p>
-        <div className="mt-8 grid items-stretch gap-5 lg:grid-cols-3">
-          {currentTiers.map((t, i) => (
-            <Reveal key={t.name} delay={i * 0.08} className="h-full">
-              <div
-                className={`relative flex h-full flex-col rounded-4xl p-6 ${
-                  t.featured
-                    ? "bg-ink text-white shadow-2xl shadow-ink/25 lg:-mt-2 lg:pb-8"
-                    : "card"
-                }`}
-              >
-                {t.badge && (
-                  <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-ink">
-                    {t.badge === "Most Popular" ? "Most Popular" : t.badge}
-                  </span>
-                )}
-                <h3 className={`font-display leading-tight ${t.featured ? "text-brand" : "text-ink"}`}>
-                  <span className="block text-xs font-bold uppercase tracking-[0.16em] opacity-70">{t.name}</span>
-                  <span className="mt-1 block text-lg font-semibold sm:text-xl">
-                    {t.name === "Starter" ? "Brand Launch" : t.name === "Growth" ? "Brand Builder" : t.name === "Premium" ? "Complete Brand Campaign" : ""}
-                  </span>
-                </h3>
-                <p
-                  className={`mt-1 text-sm ${
-                    t.featured ? "text-white/60" : "text-ink-soft"
+      {/* Packages */}
+      <section id="packages" className="scroll-mt-24 bg-[#faf7f3] py-16 sm:py-20">
+        <div className="container-site">
+          <SectionHeading
+            eyebrow="Transparent project packages"
+            title="A clear plan for your next collection"
+            text="Choose the image volume and creative direction that match your launch. Every package shows its included deliverables before you book."
+          />
+          <div className="mt-10 grid items-stretch gap-6 lg:grid-cols-3 lg:gap-5">
+            {currentTiers.map((t, i) => (
+              <Reveal key={t.name} delay={i * 0.08} className="h-full">
+                <div
+                  className={`relative flex h-full flex-col rounded-[28px] border p-7 shadow-[0_18px_55px_-34px_rgba(28,24,20,0.22)] transition-transform duration-300 hover:-translate-y-1 sm:p-8 ${
+                    t.featured
+                      ? "border-brand bg-ink text-white shadow-[0_24px_70px_-32px_rgba(242,106,27,0.28)] lg:-mt-3 lg:mb-3"
+                      : "border-ink/10 bg-white text-ink"
                   }`}
                 >
-                  {t.description}
-                </p>
-                <p className="mt-4">
-                  <span className="font-display text-4xl font-semibold tracking-tight">
-                    {t.price}
-                  </span>
-                  <span
-                    className={`ml-1 text-sm ${
-                      t.featured ? "text-white/60" : "text-ink-soft"
-                    }`}
-                  >
-                    {t.unit}
-                  </span>
-                </p>
-                <ul className="mt-5 flex-1 space-y-2.5">
-                  {t.features.map((f) => (
-                    <li key={f} className="flex items-start gap-3 text-sm">
-                      <span
-                        className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full ${
-                          t.featured
-                            ? "bg-brand text-white"
-                            : "bg-brand-soft text-ink"
+                  <span className={`absolute inset-x-0 top-0 h-1.5 ${t.featured ? "bg-brand" : "bg-ink/10"}`} />
+                  <div className="flex min-h-7 items-center justify-between gap-3">
+                    <p className={`text-[11px] font-bold uppercase tracking-[0.18em] ${t.featured ? "text-brand" : "text-ink-soft"}`}>
+                      {t.name} package
+                    </p>
+                    {t.badge && (
+                      <span className="rounded-full bg-brand px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
+                        {t.badge}
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-3 font-display text-2xl font-semibold leading-tight sm:text-[1.7rem]">
+                    {t.name === "Starter" ? "Brand Launch" : t.name === "Growth" ? "Brand Builder" : t.name === "Premium" ? "Complete Brand Campaign" : ""}
+                  </h3>
+                  <p className={`mt-3 min-h-[3.5rem] text-sm leading-6 ${t.featured ? "text-white/65" : "text-ink-soft"}`}>
+                    {t.description}
+                  </p>
+
+                  <div className="mt-6 flex items-baseline gap-2">
+                    <span className="font-display text-5xl font-semibold tracking-tight">{t.price}</span>
+                    <span className={`text-sm ${t.featured ? "text-white/60" : "text-ink-soft"}`}>{t.unit}</span>
+                  </div>
+
+                  <div className={`mt-5 rounded-2xl border px-4 py-3.5 ${t.featured ? "border-white/10 bg-white/[0.06]" : "border-brand/15 bg-brand/[0.06]"}`}>
+                    <p className={`text-[10px] font-bold uppercase tracking-[0.16em] ${t.featured ? "text-brand" : "text-ink-soft"}`}>Package volume</p>
+                    <p className="mt-1.5 text-sm font-semibold">{t.features[0]}</p>
+                  </div>
+
+                  <ul className="mt-6 flex-1 space-y-3">
+                    {t.features.slice(1).map((f) => (
+                      <li
+                        key={f}
+                        className={`flex items-start gap-3 text-sm leading-6 ${
+                          f.startsWith("BONUS:")
+                            ? t.featured ? "font-semibold text-brand" : "font-semibold text-ink"
+                            : t.featured ? "text-white/80" : "text-ink-soft"
                         }`}
                       >
-                        <Check size={12} strokeWidth={3} />
-                      </span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <a
-                  href={t.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`${t.featured ? "btn-primary" : "btn-dark"} mt-6 w-full text-center py-3.5 rounded-full text-xs font-bold uppercase tracking-wider`}
-                >
-                  {t.name === "Starter" ? "Start My Collection" : t.name === "Growth" ? "Plan My Content" : t.name === "Premium" ? "Discuss My Campaign" : t.cta}
-                </a>
-              </div>
-            </Reveal>
-          ))}
+                        <span
+                          className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full ${
+                            t.featured ? "bg-brand text-ink" : "bg-brand/10 text-brand"
+                          }`}
+                        >
+                          <Check size={12} strokeWidth={3} />
+                        </span>
+                        {f}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href={t.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${t.featured ? "btn-primary" : "btn-dark"} mt-8 w-full justify-center py-4 text-center text-xs font-bold uppercase tracking-[0.12em]`}
+                  >
+                    {t.name === "Starter" ? "Start My Collection" : t.name === "Growth" ? "Plan My Content" : t.name === "Premium" ? "Discuss My Campaign" : t.cta}
+                  </a>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+          <p className="mt-7 text-center text-xs leading-relaxed text-ink-soft">
+            Need a different product count or deliverable mix? Request a custom quote below.
+          </p>
         </div>
       </section>
 
-      <section className="container-site pb-8" aria-labelledby="package-scope-heading">
-        <div className="rounded-3xl border border-ink/10 bg-white p-6 sm:p-9">
-          <div className="max-w-5xl">
-            <p className="eyebrow">Clear scope before production</p>
-            <h2 id="package-scope-heading" className="mt-2 font-display text-2xl font-semibold sm:text-3xl">What your package includes</h2>
-            <div className="mt-6 max-w-4xl">
-              <div className="rounded-2xl bg-cream p-5 sm:p-6">
-                <h3 className="font-semibold text-ink">Your deliverables</h3>
-                <p className="mt-2 text-sm leading-7 text-ink-soft">
-                  Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
-                </p>
-              </div>
-            </div>
+      <section className="container-site pb-10" aria-labelledby="package-scope-heading">
+        <div className="grid items-center gap-6 rounded-[28px] border border-ink/10 bg-white p-6 shadow-[0_16px_50px_-36px_rgba(28,24,20,0.24)] sm:p-9 lg:grid-cols-[0.8fr_1.6fr] lg:gap-10">
+          <div>
+            <p className="eyebrow text-brand">Clear scope before production</p>
+            <h2 id="package-scope-heading" className="mt-3 font-display text-2xl font-semibold leading-tight sm:text-3xl">What your package includes</h2>
+          </div>
+          <div className="rounded-2xl bg-cream p-5 sm:p-7">
+            <h3 className="font-semibold text-ink">Your deliverables</h3>
+            <p className="mt-2 text-sm leading-7 text-ink-soft">
+              Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule.
+            </p>
           </div>
         </div>
       </section>
@@ -239,13 +248,13 @@ export default function PricingPage() {
       {/* Custom quote */}
       <section className="container-site pb-24">
         <Reveal>
-          <div className="overflow-hidden rounded-4xl border border-brand/15 bg-cream p-6 sm:p-10 lg:p-12">
+          <div className="overflow-hidden rounded-[32px] border border-white/10 bg-[radial-gradient(ellipse_at_top_right,rgba(242,106,27,0.22),transparent_42%),#211f1d] p-7 text-white sm:p-10 lg:p-12">
             <div className="max-w-3xl">
-              <p className="eyebrow">Need something custom?</p>
-              <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">
+              <p className="eyebrow text-brand">Need something custom?</p>
+              <h2 className="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">
                 Build a package around your collection
               </h2>
-              <p className="mt-4 max-w-2xl leading-7 text-ink-soft">
+              <p className="mt-4 max-w-2xl leading-7 text-white/70">
                 Need a different image count or a mix of services? Send your product list, visual references and launch date. We will help you define the deliverables before you book.
               </p>
               <a
@@ -258,16 +267,16 @@ export default function PricingPage() {
               </a>
             </div>
 
-            <div className="mt-8 border-t border-brand/15 pt-6">
-              <p className="text-sm font-semibold text-ink">Explore our services</p>
+            <div className="mt-8 border-t border-white/15 pt-6">
+              <p className="text-sm font-semibold text-white">Explore our services</p>
               <div className="mt-4 flex flex-wrap gap-3">
-                <Link href="/services/realistic-ai-studio-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI fashion photography</Link>
-                <Link href="/services/lifestyle-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI lifestyle photography</Link>
-                <Link href="/services/ai-beauty-skincare-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI beauty product photography</Link>
-                <Link href="/services/luxury-fashion-ai-campaign" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI fashion campaign photography</Link>
-                <Link href="/services/realistic-ai-video-ads-ugc" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI video ads</Link>
-                <Link href="/services/footwear-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI footwear photography</Link>
-                <Link href="/services/bags-accessories-realistic-ai-photography" className="inline-flex items-center rounded-full border border-brand/25 bg-brand/10 px-4 py-2.5 text-sm font-semibold text-brand shadow-sm transition-colors hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2">AI handbag photography</Link>
+                <Link href="/services/realistic-ai-studio-photography" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI fashion photography</Link>
+                <Link href="/services/lifestyle-realistic-ai-photography" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI lifestyle photography</Link>
+                <Link href="/services/ai-beauty-skincare-photography" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI beauty product photography</Link>
+                <Link href="/services/luxury-fashion-ai-campaign" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI fashion campaign photography</Link>
+                <Link href="/services/realistic-ai-video-ads-ugc" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI video ads</Link>
+                <Link href="/services/footwear-realistic-ai-photography" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI footwear photography</Link>
+                <Link href="/services/bags-accessories-realistic-ai-photography" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:border-brand hover:bg-brand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink">AI handbag photography</Link>
               </div>
             </div>
           </div>
