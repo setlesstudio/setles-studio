@@ -1,7 +1,7 @@
 import { BadgeCheck } from "lucide-react";
 import { site } from "@/lib/data";
 
-const waText = "Hi, I'd like to discuss a paid sample for my product. Please share the sample fee and how it can be credited toward a full project.";
+const waText = "Hi, I'd like to request 2–3 free sample images for one product. I can share product photos and a short creative brief.";
 
 export default function FreeSampleBanner() {
   const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(waText)}`;
@@ -15,18 +15,18 @@ export default function FreeSampleBanner() {
             <BadgeCheck size={30} />
           </span>
         </div>
-        <p className="eyebrow mt-7">Paid sample available</p>
+        <p className="eyebrow mt-7">Free sample available</p>
         <h2 className="mt-2 font-display text-3xl font-semibold sm:text-4xl">
-          Review the quality before a full project
+          See our quality before you invest
         </h2>
         <p className="mx-auto mt-4 max-w-5xl text-ink-soft">
-          Start with a paid sample image for one selected product. We will confirm the sample fee and scope before production. If you proceed with a full package, the sample fee can be credited toward your project total.
+          Share clear product photos and a short creative brief to request 2–3 free sample images for one selected product. Review our styling, natural model imagery and attention to product details before deciding on a larger project.
         </p>
         <div className="mt-5">
           <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-primary">
-            Discuss a Paid Sample
+            Request Free Sample
           </a>
-          <p className="mt-2 text-xs text-ink-soft">Sample fee confirmed before work begins · Credited toward an approved full project</p>
+          <p className="mt-2 text-xs text-ink-soft">No payment required to request a sample</p>
         </div>
       </div>
     </section>
