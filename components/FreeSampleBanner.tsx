@@ -1,7 +1,7 @@
-import { Gift } from "lucide-react";
+import { BadgeCheck } from "lucide-react";
 import { site } from "@/lib/data";
 
-const waText = "Hi, I'd like to request a free sample of your AI fashion photography.";
+const waText = "Hi, I'd like to discuss a paid sample for my product. Please share the sample fee and how it can be credited toward a full project.";
 
 export default function FreeSampleBanner() {
   const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(waText)}`;
@@ -12,21 +12,21 @@ export default function FreeSampleBanner() {
         <div className="relative mx-auto w-fit">
           <span className="pointer-events-none absolute -inset-3 rounded-3xl border border-dashed border-brand/35" />
           <span className="relative mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-brand text-white">
-            <Gift size={30} />
+            <BadgeCheck size={30} />
           </span>
         </div>
-        <p className="eyebrow mt-7">Free sample available</p>
+        <p className="eyebrow mt-7">Paid sample available</p>
         <h2 className="mt-2 font-display text-3xl font-semibold sm:text-4xl">
-          See our quality before you invest
+          Review the quality before a full project
         </h2>
         <p className="mx-auto mt-4 max-w-5xl text-ink-soft">
-          Request one sample image for one product. Share a clear product photo and a short creative brief; we will review your request and confirm the scope and expected turnaround before starting. Use the sample to assess the visual direction and visible product details before deciding on a larger project.
+          Start with a paid sample image for one selected product. We will confirm the sample fee and scope before production. If you proceed with a full package, the sample fee can be credited toward your project total.
         </p>
         <div className="mt-5">
           <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-primary">
-            Request Free Sample
+            Discuss a Paid Sample
           </a>
-          <p className="mt-2 text-xs text-ink-soft">No credit card required</p>
+          <p className="mt-2 text-xs text-ink-soft">Sample fee confirmed before work begins · Credited toward an approved full project</p>
         </div>
       </div>
     </section>
