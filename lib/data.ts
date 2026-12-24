@@ -26,7 +26,7 @@ export const studioDetails = {
   },
 };
 
-export const standardProjectAnswer = `Standard delivery is ${studioDetails.standardDeliveryDays} days and includes ${studioDetails.includedRevisions} revision. We confirm the schedule and scope for your project in your quote.`;
+export const standardProjectAnswer = `Starter projects usually take 3–5 business days and Growth projects 5–7 business days after we receive and approve the required product references and brief. Premium and custom timelines are confirmed in writing before work starts. One revision is included unless your written quote states otherwise.`;
 
 export const legal = {
   effectiveDate: "June 21, 2026",
@@ -227,7 +227,7 @@ export const pricingTiers: Tier[] = [
       "Model Photography",
       "Ecommerce Ready",
       "High Resolution Files",
-      `${studioDetails.standardDeliveryDays}-Day Standard Delivery`,
+      `3–5 Business Days Delivery`,
     ],
     cta: "Get Started",
     href: `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in the Starter plan. Can we get started?")}`,
@@ -244,7 +244,7 @@ export const pricingTiers: Tier[] = [
       "Lifestyle Photography",
       "Multiple Models",
       "Social Media Content",
-      "Priority Delivery",
+      "5–7 Business Days Delivery",
     ],
     cta: "Get Started",
     href: `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'm interested in the Growth plan. Can we get started?")}`,
@@ -262,7 +262,7 @@ export const pricingTiers: Tier[] = [
       "Footwear Photography",
       "AI Fashion Ads and UGC Videos",
       "Dedicated Project Manager",
-      "Fast Turnaround",
+      "Agreed Campaign Timeline",
       "Priority Support",
     ],
     cta: "Contact Us",
@@ -277,7 +277,7 @@ export const faqs = [
   },
   {
     q: "Can people tell that the images are AI generated?",
-    a: "In most cases, no. Our goal is to create images that are virtually indistinguishable from traditional photoshoots. Many clients and viewers cannot tell the difference without being informed beforehand.",
+    a: "AI-assisted images can sometimes contain visual inconsistencies, so we do not promise that every viewer will mistake them for traditional photographs. Our aim is a natural, photographic finish. Review the sample and check the product details before approving a larger order.",
   },
   {
     q: "Do you use ready made AI tools with one click results?",
@@ -285,11 +285,11 @@ export const faqs = [
   },
   {
     q: "Can you add my brand logo and clothing details accurately?",
-    a: "Yes. I can accurately place logos, labels, embroidery, prints, and other brand elements on garments. I pay close attention to product details to ensure the final image matches your clothing as closely as possible.",
+    a: "We use the logo or artwork files and product references you provide, then review visible placement and appearance. Fine text, small logos and complex embroidery may need manual retouching. Exact reproduction cannot be guaranteed from unclear or low-resolution references, so we flag details that need your approval.",
   },
   {
     q: "How realistic are your final results?",
-    a: "Our focus is on creating high end, commercial quality visuals that look like they came from a professional photoshoot. I encourage clients to review our samples and judge the quality themselves, the realism speaks for itself.",
+    a: "We aim for commercial-quality lighting, natural-looking skin and poses, and a photographic finish. Results vary by product, source-image quality and scene complexity. We recommend reviewing a sample before approving a larger image set.",
   },
   {
     q: "How many products can I submit?",
@@ -305,7 +305,7 @@ export const faqs = [
   },
   {
     q: "Do you provide raw files?",
-    a: "We deliver final, high resolution retouched files in the formats you need (JPG, PNG, TIFF). Source and layered files are available on Premium and custom plans.",
+    a: "We deliver final high-resolution image files in the formats agreed for your project, typically JPG or PNG. Layered Photoshop files or other working files are not included unless they are specifically listed in your written quote.",
   },
   {
     q: "Do you create videos?",
