@@ -68,8 +68,15 @@ export default function PricingPage() {
         <div className="container-site pb-12 pt-8 lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 lg:py-0">
           <div className="max-w-xl text-left lg:max-w-[50%] lg:pl-2">
             <p className="eyebrow">AI photography packages</p>
-            <h1 id="pricing-heading" className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl xl:text-6xl">AI Fashion &amp; Product Photography<br /><span className="text-ink underline decoration-brand decoration-2 underline-offset-4">Pricing &amp; Packages</span></h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">Compare photography packages for clothing, beauty and ecommerce brands across the United States and worldwide. Choose the image quantity and creative direction that fit your project, or request a custom quote.</p>
+            <h1 id="pricing-heading" className="mt-4 font-display font-semibold leading-[1.06] tracking-tight">
+              <span className="block text-[clamp(1.85rem,3.1vw,2.2rem)]">AI Fashion &amp; Product Photography</span>
+              <span className="mt-1 block text-[clamp(2.35rem,4.1vw,3.15rem)] text-brand">Pricing &amp; Packages</span>
+            </h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
+              <span className="block">Packages for clothing, beauty and ecommerce brands.</span>
+              <span className="block">Choose the image quantity and creative direction</span>
+              <span className="block">for your launch, or request a custom quote.</span>
+            </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a href="#packages" className="btn-primary">Compare Packages</a>
               <Link href="/contact" className="inline-flex items-center justify-center rounded-full border border-ink/20 bg-white px-7 py-3 font-semibold">Help Me Choose</Link>
