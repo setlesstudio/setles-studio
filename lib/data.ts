@@ -284,7 +284,7 @@ export const faqs = [
   },
   {
     q: "Can people tell that the images are AI generated?",
-    a: "AI-assisted images can sometimes contain visual inconsistencies, so we do not promise that every viewer will mistake them for traditional photographs. Our aim is a natural, photographic finish. You can begin with a paid sample; its fee can be credited toward an approved full project.",
+    a: "AI-assisted images can sometimes contain visual inconsistencies, so we do not promise that every viewer will mistake them for traditional photographs. Our aim is a natural, photographic finish. You can request 2–3 free sample images for one selected product to review the visual direction and product detail before deciding on a larger project.",
   },
   {
     q: "Do you use ready made AI tools with one click results?",
