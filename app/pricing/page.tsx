@@ -85,14 +85,14 @@ export default function PricingPage() {
       </section>
 
       {/* Value strip */}
-      <section className="bg-white py-6 sm:py-8">
+      <section className="border-y border-ink/5 bg-[#fbf8f4] py-7 sm:py-10">
         <div className="container-site">
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {valueProps.map((v, i) => {
               const Icon = valueIcons[i % valueIcons.length];
               return (
-                <div key={v.title} className="flex items-center gap-4 rounded-2xl border border-ink/10 bg-[#fcfaf8] px-4 py-5 sm:px-5">
-                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand/10">
+                <div key={v.title} className="group flex items-center gap-4 rounded-2xl border border-ink/8 bg-white px-4 py-5 shadow-[0_10px_30px_-26px_rgba(28,24,20,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/25 hover:shadow-[0_18px_35px_-25px_rgba(28,24,20,0.28)] sm:px-5">
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl border border-brand/10 bg-brand/[0.07] transition-colors group-hover:bg-brand/15">
                     <Icon size={25} strokeWidth={1.7} className="text-brand" />
                   </span>
                   <div>
@@ -107,9 +107,9 @@ export default function PricingPage() {
       </section>
 
       {/* Our Work Speaks */}
-      <section className="container-site mt-10">
+      <section className="container-site mt-12 sm:mt-16">
         <Reveal>
-          <div className="overflow-hidden rounded-4xl bg-cream px-8 py-10 sm:px-12 sm:py-12 lg:flex lg:items-center lg:gap-12">
+          <div className="overflow-hidden rounded-[32px] border border-ink/5 bg-[linear-gradient(135deg,#f7f1e9_0%,#fbf9f6_58%,#f2e9df_100%)] px-6 py-8 shadow-[0_24px_70px_-52px_rgba(28,24,20,0.35)] sm:px-10 sm:py-11 lg:flex lg:items-center lg:gap-12 lg:px-12">
             {/* Text */}
             <div className="shrink-0 lg:max-w-md">
               <p className="eyebrow">Our Work Speaks</p>
@@ -145,7 +145,7 @@ export default function PricingPage() {
       </section>
 
       {/* Packages */}
-      <section id="packages" className="scroll-mt-24 bg-[#faf7f3] py-16 sm:py-20">
+      <section id="packages" className="scroll-mt-24 border-y border-ink/5 bg-[linear-gradient(180deg,#f8f4ef_0%,#fdfcfb_48%,#f8f4ef_100%)] py-16 sm:py-24">
         <div className="container-site">
           <SectionHeading
             eyebrow="Transparent project packages"
@@ -156,9 +156,9 @@ export default function PricingPage() {
             {currentTiers.map((t, i) => (
               <Reveal key={t.name} delay={i * 0.08} className="h-full">
                 <div
-                  className={`relative flex h-full flex-col rounded-[28px] border p-7 shadow-[0_18px_55px_-34px_rgba(28,24,20,0.22)] transition-transform duration-300 hover:-translate-y-1 sm:p-8 ${
+                  className={`relative flex h-full flex-col rounded-[30px] border p-7 shadow-[0_22px_60px_-38px_rgba(28,24,20,0.3)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_30px_70px_-38px_rgba(28,24,20,0.34)] sm:p-8 ${
                     t.featured
-                      ? "border-brand bg-ink text-white shadow-[0_24px_70px_-32px_rgba(242,106,27,0.28)] lg:-mt-3 lg:mb-3"
+                      ? "border-brand/80 bg-[linear-gradient(155deg,#292623_0%,#171615_100%)] text-white shadow-[0_28px_80px_-34px_rgba(242,106,27,0.38)] ring-1 ring-brand/20 lg:-mt-3 lg:mb-3"
                       : "border-ink/10 bg-white text-ink"
                   }`}
                 >
@@ -185,7 +185,7 @@ export default function PricingPage() {
                     <span className={`text-sm ${t.featured ? "text-white/60" : "text-ink-soft"}`}>{t.unit}</span>
                   </div>
 
-                  <div className={`mt-5 rounded-2xl border px-4 py-3.5 ${t.featured ? "border-white/10 bg-white/[0.06]" : "border-brand/15 bg-brand/[0.06]"}`}>
+                  <div className={`mt-5 rounded-2xl border px-4 py-4 ${t.featured ? "border-white/10 bg-white/[0.06]" : "border-brand/15 bg-brand/[0.06]"}`}>
                     <p className={`text-[10px] font-bold uppercase tracking-[0.16em] ${t.featured ? "text-brand" : "text-ink-soft"}`}>Package volume</p>
                     <p className="mt-1.5 text-sm font-semibold">{t.features[0]}</p>
                   </div>
@@ -230,8 +230,8 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="container-site pb-10" aria-labelledby="package-scope-heading">
-        <div className="grid items-center gap-6 rounded-[28px] border border-ink/10 bg-white p-6 shadow-[0_16px_50px_-36px_rgba(28,24,20,0.24)] sm:p-9 lg:grid-cols-[0.8fr_1.6fr] lg:gap-10">
+      <section className="container-site pb-12 pt-4 sm:pb-16" aria-labelledby="package-scope-heading">
+        <div className="grid items-center gap-6 rounded-[30px] border border-ink/8 bg-[linear-gradient(135deg,#fff_0%,#fcfaf7_100%)] p-6 shadow-[0_22px_60px_-42px_rgba(28,24,20,0.3)] sm:p-9 lg:grid-cols-[0.8fr_1.6fr] lg:gap-10 lg:p-10">
           <div>
             <p className="eyebrow text-brand">Clear scope before production</p>
             <h2 id="package-scope-heading" className="mt-3 font-display text-2xl font-semibold leading-tight sm:text-3xl">What your package includes</h2>
@@ -246,7 +246,7 @@ export default function PricingPage() {
       </section>
 
       {/* Custom quote */}
-      <section className="container-site pb-24">
+      <section className="container-site pb-20 sm:pb-24">
         <Reveal>
           <div className="overflow-hidden rounded-[32px] border border-white/10 bg-[radial-gradient(ellipse_at_top_right,rgba(242,106,27,0.22),transparent_42%),#211f1d] p-7 text-white sm:p-10 lg:p-12">
             <div className="max-w-3xl">
@@ -284,7 +284,7 @@ export default function PricingPage() {
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="scroll-mt-24 bg-cream py-14 rounded-3xl">
+      <section id="faq" className="scroll-mt-24 rounded-[32px] border-y border-ink/5 bg-[linear-gradient(180deg,#f7f1e9_0%,#fbf8f4_100%)] py-16 sm:py-20">
         <div className="container-site">
           <SectionHeading eyebrow="FAQ" title="AI Fashion and Product Photography Pricing FAQs" />
           <div className="mt-12">
@@ -293,11 +293,14 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="container-site py-16 text-center">
-        <h2 className="font-display text-3xl font-semibold sm:text-4xl">Your next collection starts with a clear brief</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-ink-soft">Tell us what you sell, how many images you need, and the look you want. We will help you choose a package with a scope you can review before starting.</p>
-        <Link href="/contact" className="btn-primary mt-7">Let’s Plan Your Images</Link>
-        <p className="mt-5 text-sm text-ink-soft">Review our <Link href="/terms" className="underline">terms</Link> and <Link href="/terms#refund" className="underline">refund policy</Link> before booking.</p>
+      <section className="container-site py-16 sm:py-20">
+        <div className="relative overflow-hidden rounded-[32px] border border-brand/15 bg-[radial-gradient(ellipse_at_top_right,rgba(242,106,27,0.16),transparent_42%),linear-gradient(135deg,#f7f1e9_0%,#fff_58%,#f8f3ed_100%)] px-6 py-10 text-center shadow-[0_24px_70px_-54px_rgba(28,24,20,0.35)] sm:px-12 sm:py-14">
+          <p className="eyebrow text-brand">Let’s create something considered</p>
+          <h2 className="mx-auto mt-3 max-w-3xl font-display text-3xl font-semibold leading-tight sm:text-4xl">Your next collection starts with a clear brief</h2>
+          <p className="mx-auto mt-4 max-w-2xl leading-7 text-ink-soft">Tell us what you sell, how many images you need, and the look you want. We will help you choose a package with a scope you can review before starting.</p>
+          <Link href="/contact" className="btn-primary mt-7">Let’s Plan Your Images <ArrowRight size={16} className="ml-2" /></Link>
+          <p className="mt-6 text-sm text-ink-soft">Review our <Link href="/terms" className="font-semibold text-ink underline underline-offset-4">terms</Link> and <Link href="/terms#refund" className="font-semibold text-ink underline underline-offset-4">refund policy</Link> before booking.</p>
+        </div>
       </section>
     </>
   );
