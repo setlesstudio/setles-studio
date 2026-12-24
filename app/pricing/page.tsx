@@ -164,8 +164,11 @@ export default function PricingPage() {
                     {t.badge === "Most Popular" ? "Most Popular" : t.badge}
                   </span>
                 )}
-                <h3 className={`font-display text-base font-semibold leading-snug sm:text-lg ${t.featured ? "text-brand" : "text-ink"}`}>
-                  {t.name === "Starter" ? "Starter — Brand Launch" : t.name === "Growth" ? "Growth — Brand Builder" : t.name === "Premium" ? "Premium — Complete Brand Campaign" : t.name}
+                <h3 className={`font-display leading-tight ${t.featured ? "text-brand" : "text-ink"}`}>
+                  <span className="block text-xs font-bold uppercase tracking-[0.16em] opacity-70">{t.name}</span>
+                  <span className="mt-1 block text-lg font-semibold sm:text-xl">
+                    {t.name === "Starter" ? "Brand Launch" : t.name === "Growth" ? "Brand Builder" : t.name === "Premium" ? "Complete Brand Campaign" : ""}
+                  </span>
                 </h3>
                 <p
                   className={`mt-1 text-sm ${
