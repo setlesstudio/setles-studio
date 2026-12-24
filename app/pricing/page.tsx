@@ -226,7 +226,7 @@ export default function PricingPage() {
       <section className="container-site pb-10" aria-labelledby="package-scope-heading">
         <div className="rounded-3xl border border-ink/10 bg-white p-6 text-center sm:p-8">
           <h2 id="package-scope-heading" className="font-display text-2xl font-semibold text-brand sm:whitespace-nowrap">What your package includes</h2>
-          <p className="mx-auto mt-3 max-w-5xl leading-relaxed text-ink-soft">
+          <p className="mx-auto mt-3 max-w-4xl text-center leading-relaxed text-ink-soft">
             Each package includes the product quantity and final image count shown on its card. Bonus campaign images and promotional videos are additional deliverables, not part of the listed core image count. Before payment, your written quote will confirm the product list, image allocation, formats, revision allowance, video scope and delivery schedule. You can also request a paid sample before committing to a full package; the sample fee is deducted from the full project total.
           </p>
         </div>
