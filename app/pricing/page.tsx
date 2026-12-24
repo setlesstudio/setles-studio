@@ -255,7 +255,7 @@ export default function PricingPage() {
               </a>
             </div>
             <div className="px-6 pb-10 sm:px-14 sm:pb-14">
-              <nav aria-label="Photography services" className="mx-auto flex w-fit max-w-full flex-wrap items-center justify-center gap-1.5 rounded-full border border-white/70 bg-white/45 p-2 shadow-[0_8px_32px_rgba(25,35,55,0.10)] backdrop-blur-2xl supports-[backdrop-filter]:bg-white/30">
+              <nav aria-label="Photography services" className="mx-auto flex max-w-5xl flex-wrap items-center justify-center gap-3">
                 {[
                   { href: "/services/realistic-ai-studio-photography", label: "AI fashion photography" },
                   { href: "/services/lifestyle-realistic-ai-photography", label: "AI lifestyle photography" },
@@ -265,7 +265,7 @@ export default function PricingPage() {
                   { href: "/services/footwear-realistic-ai-photography", label: "AI footwear photography" },
                   { href: "/services/bags-accessories-realistic-ai-photography", label: "AI handbag photography" },
                 ].map((service) => (
-                  <Link key={service.href} href={service.href} className="rounded-full border border-transparent px-3.5 py-2 text-xs font-semibold text-ink/80 transition-all duration-200 hover:border-white/80 hover:bg-white/65 hover:text-brand hover:shadow-sm sm:px-4 sm:text-sm">
+                  <Link key={service.href} href={service.href} className="rounded-2xl border border-white/80 bg-white/35 px-4 py-3 text-center text-xs font-semibold text-ink shadow-[0_4px_18px_rgba(25,35,55,0.08)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-white hover:bg-white/65 hover:text-brand hover:shadow-[0_10px_28px_rgba(25,35,55,0.13)] supports-[backdrop-filter]:bg-white/25 sm:px-5 sm:py-3.5 sm:text-sm">
                     {service.label}
                   </Link>
                 ))}
