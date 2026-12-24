@@ -10,7 +10,7 @@ type TestimonialTile = { quote: string; name: string; role: string; image: strin
 
 function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
-    <figure className="card flex h-full w-full min-w-0 flex-col p-5 text-left">
+    <figure className="card flex h-full min-h-[324px] w-full min-w-0 flex-col p-6 text-left">
       <span className="font-display text-4xl leading-none text-brand">&ldquo;</span>
       <blockquote className="mt-1 flex-1 text-sm leading-relaxed text-ink-soft">
         {t.quote}
@@ -76,7 +76,7 @@ export default function Testimonials() {
   }, []);
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+    <div className="grid auto-rows-fr gap-5 sm:grid-cols-2 xl:grid-cols-4">
       {list.map((t, i) => (
         <TestimonialCard key={t.name + "-" + i} t={t} />
       ))}
