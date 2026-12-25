@@ -197,10 +197,18 @@ export default function HomePage() {
       </PageHero>
 
       <section className="container-site py-10">
-        <SectionHeading
-          title="From Product Photos to AI Model Fashion Photography"
-          text="See how our photography team turns product references into realistic model focused visuals for fashion and ecommerce brands. Compare the original garments with finished images that show fit, fabric, embroidery and styling."
-        />
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="eyebrow text-brand">Our Work Speaks</p>
+          <h2 className="mt-2 font-display text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl">
+            <span className="text-brand">One collection.</span> More ways to show it.
+          </h2>
+          <p className="mx-auto mt-3 max-w-3xl text-base leading-relaxed text-ink-soft sm:text-lg">
+            See how a coordinated outfit can work across different poses and lifestyle settings. Explore our portfolio to find a direction for your own collection.
+          </p>
+          <Link href="/portfolio" className="btn-primary mt-5 inline-flex">
+            View Portfolio <ArrowRight size={16} />
+          </Link>
+        </div>
         <div className="mx-auto mt-7 max-w-[1160px] space-y-9">
           {homeComparisonExamples.map(({ name, photos }) => (
             <div key={name} role="group" aria-label={name} className="grid gap-4 lg:flex">
