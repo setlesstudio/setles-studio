@@ -12,7 +12,7 @@ function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
     <figure className="card flex h-[300px] w-[350px] min-w-0 flex-col p-3 text-left">
       <span className="font-display text-2xl leading-none text-brand">&ldquo;</span>
-      <blockquote className="mt-1 min-h-0 flex-1 text-[12px] leading-[1.45] text-ink-soft">
+      <blockquote className="mt-1 flex min-h-0 flex-1 items-center text-[14px] leading-[1.55] text-ink-soft">
         {t.quote}
       </blockquote>
       <figcaption className="mt-2 flex items-center justify-between gap-1.5">
