@@ -10,7 +10,7 @@ type TestimonialTile = { quote: string; name: string; role: string; image: strin
 
 function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
-    <figure className="card flex h-[300px] w-[350px] min-w-0 flex-col p-3 text-left">
+    <figure className="card flex h-[250px] w-[350px] min-w-0 flex-col p-3 text-left">
       <span className="font-display text-2xl leading-none text-brand">&ldquo;</span>
       <blockquote className="mt-1 flex min-h-0 flex-1 items-center text-[14px] leading-[1.55] text-ink-soft">
         {t.quote}
@@ -56,7 +56,7 @@ export default function Testimonials() {
             .replace(/Muhammad's team/gi, "the SetlesStudio team")
             .replace(/He is patient with revisions/gi, "The team is patient with revisions")
             .replace(/I highly recommend him, and will work with him again/gi, "I highly recommend them, and will work with them again")
-            .replace(/He definitely exceeded my expectations\. I would highly recommend him/gi, "They definitely exceeded my expectations. I would highly recommend them"),
+            .replace(/He definitely exceeded my expectations\\. I would highly recommend him/gi, "They definitely exceeded my expectations. I would highly recommend them"),
         }));
         const seen = new Set<string>();
         const unique = normalized.filter((item: TestimonialTile) => {
