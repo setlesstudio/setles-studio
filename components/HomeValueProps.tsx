@@ -26,15 +26,15 @@ export default function HomeValueProps() {
           return (
             <div
               key={item.title}
-              className="card flex h-[180px] min-h-0 flex-col overflow-hidden p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 sm:p-4 lg:p-5"
+              className="card flex h-[190px] min-h-0 flex-col overflow-hidden p-3 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 sm:p-3 lg:p-3"
             >
-              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand">
-                <Icon size={22} strokeWidth={1.9} />
+              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-brand-soft text-brand">
+                <Icon size={19} strokeWidth={1.9} />
               </span>
-              <h3 className="mt-3 text-base font-semibold leading-tight">
+              <h3 className="mt-2 text-sm font-semibold leading-tight">
                 {item.title}
               </h3>
-              <p className="mt-1 text-sm leading-snug text-ink-soft">
+              <p className="mt-1 text-xs leading-snug text-ink-soft">
                 {item.text}
               </p>
             </div>
