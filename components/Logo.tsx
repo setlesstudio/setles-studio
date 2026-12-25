@@ -14,7 +14,6 @@ export default function Logo({
       width={size}
       height={size}
       className={className}
-      style={{ filter: "brightness(0) saturate(100%) invert(47%) sepia(88%) saturate(1800%) hue-rotate(347deg) brightness(98%) contrast(96%)" }}
       priority
     />
   );
