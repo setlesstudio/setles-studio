@@ -26,7 +26,7 @@ export default function HomeValueProps() {
           return (
             <div
               key={item.title}
-              className="card flex h-full min-h-[260px] flex-col p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 sm:p-8 lg:min-h-[324px] lg:p-9"
+              className="card flex h-[180px] min-h-0 flex-col p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 sm:p-8 lg:p-9"
             >
               <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-brand-soft text-brand">
                 <Icon size={22} strokeWidth={1.9} />
