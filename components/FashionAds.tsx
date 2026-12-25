@@ -27,7 +27,7 @@ export default function FashionAds({quote, send}: {quote: string; send: string})
     <StructuredData data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:questions.map(([name,text])=>({"@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}}))}} />
     <section className={styles.hero}>
       <div className={styles.heroCopy}>
-        <h1>AI Video Ads <br/><em>&amp; UGC Style Videos for Fashion Brands</em></h1>
+        <h1><span>AI Video Ads &amp; UGC Style</span><span>Videos for Fashion Brands</span></h1>
         <p className={styles.intro}>Professional AI video production services for fashion and ecommerce brands across the United States and worldwide. Our team turns product photos and creative briefs into product videos, campaign films and UGC style ads for social media and ecommerce.</p>
         <div className={styles.actions}><a className={styles.primary} href={quote}>Get a video quote</a><a className={styles.watch} href="#video-examples">Watch the four films</a></div>
       </div>
