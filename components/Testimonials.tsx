@@ -11,8 +11,8 @@ type TestimonialTile = { quote: string; name: string; role: string; image: strin
 function TestimonialCard({ t }: { t: TestimonialTile }) {
   return (
     <figure className="card flex h-[300px] w-[350px] min-w-0 flex-col p-3 text-left">
-      <span className="font-display text-xl leading-none text-brand">&ldquo;</span>
-      <blockquote className="mt-1 min-h-0 flex-1 text-[10px] leading-[1.35] text-ink-soft">
+      <span className="font-display text-2xl leading-none text-brand">&ldquo;</span>
+      <blockquote className="mt-1 min-h-0 flex-1 text-[12px] leading-[1.45] text-ink-soft">
         {t.quote}
       </blockquote>
       <figcaption className="mt-2 flex items-center justify-between gap-1.5">
@@ -27,13 +27,13 @@ function TestimonialCard({ t }: { t: TestimonialTile }) {
             </span>
           )}
           <div>
-            <p className="text-[9px] font-bold leading-tight text-ink">{t.name}</p>
-            <p className="text-[8px] leading-tight text-ink-soft/70">{t.role}</p>
+            <p className="text-[10px] font-bold leading-tight text-ink">{t.name}</p>
+            <p className="text-[9px] leading-tight text-ink-soft/70">{t.role}</p>
           </div>
         </div>
         <div className="flex shrink-0 gap-0.5 text-brand" role="img" aria-label="5 out of 5 stars">
           {Array.from({ length: 5 }).map((_, i) => (
-            <Star key={i} size={8} fill="currentColor" strokeWidth={0} aria-hidden="true" />
+            <Star key={i} size={9} fill="currentColor" strokeWidth={0} aria-hidden="true" />
           ))}
         </div>
       </figcaption>
