@@ -4,13 +4,13 @@
 .page h1,.page h2,.film h3,.services h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.055em}
 .page h2{font-size:clamp(2.6rem,5vw,5rem);line-height:1.01}
 .hero{background:var(--brand,#f26a1b);color:#20160e;text-align:center}
-.heroCopy{max-width:1050px;margin:auto;padding:clamp(38px,4.8vw,76px) 20px}
+.heroCopy{max-width:1250px;margin:auto;padding:clamp(38px,4.8vw,76px) 20px}
 .kicker,.label{font-size:.69rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.6}
 .kicker{color:#ffba90}.label{color:#974316}
-.hero h1{font-size:clamp(3.4rem,6.6vw,6.6rem);line-height:.93;margin:0}
-.hero em{font-weight:400}
+.hero h1{font-family:inherit;font-size:clamp(2.6rem,4.2vw,5rem);font-weight:700;letter-spacing:-.045em;line-height:1.04;margin:0}
+.hero h1 span{display:block}
 .intro,.head>p,.film figcaption p,.services article p,.brief dd,.faq details p,.end p{line-height:1.57}
-.hero .intro{max-width:620px;margin:22px auto 0;color:#302014;font-size:clamp(1rem,1.4vw,1.18rem)}
+.hero .intro{max-width:900px;margin:22px auto 0;color:#302014;font-size:clamp(1rem,1.35vw,1.2rem)}
 .actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px;margin-top:22px}
 .primary,.watch{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:650;font-size:.92rem}
 .primary{background:var(--brand,#f26a1b);color:#211509;padding:13px 22px;border-radius:100px}
