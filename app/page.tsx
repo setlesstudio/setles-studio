@@ -228,7 +228,7 @@ export default function HomePage() {
                       const isBefore = pairIndex === 0 && index === 0;
 
                       return (
-                        <ComparisonFigure key={src} caption={caption} captionClassName="whitespace-nowrap !text-xs sm:!text-sm font-medium" >
+                        <ComparisonFigure key={src} caption={caption} className="h-[340px] w-[300px] shrink-0" captionClassName="whitespace-nowrap !text-xs sm:!text-sm font-medium" >
                           <Reveal delay={(pairIndex * 2 + index) * 0.08} className="flex flex-col items-start gap-2">
                             <span className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider sm:px-3 sm:text-xs ${isBefore ? "bg-cream text-ink" : "bg-brand text-ink"}`}>
                               {isBefore ? "Before" : "After"}
@@ -240,7 +240,7 @@ export default function HomePage() {
                               alt={alt}
                               sizes={`(min-width: 1280px) 340px, (min-width: 1024px) 30vw, ${Math.ceil(ratios[index] / ratios.reduce((sum, ratio) => sum + ratio, 0) * 100)}vw`}
                               loading="lazy"
-                              className="block h-auto w-full rounded-md bg-white ring-1 ring-ink/10"
+                              className="block !h-[290px] !w-full rounded-md bg-white object-contain ring-1 ring-ink/10"
                             />
                           </Reveal>
                         </ComparisonFigure>
