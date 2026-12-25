@@ -67,15 +67,15 @@ export default function Navbar() {
 
   const linkClass = (active: boolean) =>
     `text-sm font-semibold transition-colors hover:text-brand ${
-      active ? "text-brand" : "text-ink/85"
+      active ? "text-brand" : "text-white/95"
     }`;
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b border-white/30 transition-all duration-300 backdrop-blur-xl ${
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         opaque && !(pathname === "/services/footwear-realistic-ai-photography" && !scrolled && !open)
-          ? "bg-white/55 shadow-[0_1px_0_rgba(28,24,20,0.04)]"
-          : "bg-white/25"
+          ? "bg-white/90 shadow-[0_1px_0_rgba(28,24,20,0.06)] backdrop-blur-md"
+          : "bg-transparent"
       }`}
     >
       <div className="container-site flex h-[72px] items-center justify-between">
@@ -85,7 +85,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className={`hidden shrink-0 items-center gap-4 whitespace-nowrap rounded-full border border-white/65 bg-white/55 px-4 py-2.5 shadow-[0_4px_24px_rgba(28,24,20,0.08),inset_0_1px_0_rgba(255,255,255,0.8)] backdrop-blur-2xl lg:flex xl:gap-7 xl:px-5`} aria-label="Main">
+        <nav className={`hidden shrink-0 items-center gap-4 whitespace-nowrap rounded-full border border-white/25 px-4 py-2.5 shadow-[inset_0_1px_1px_rgba(255,255,255,0.13),0_3px_12px_rgba(0,0,0,0.12)] backdrop-blur-[12px] lg:flex xl:gap-7 xl:px-5 ${opaque ? "bg-[#242321]/90" : "bg-[#242321]/40"}`} aria-label="Main">
           <Link href="/" className={linkClass(pathname === "/")}>Home</Link>
 
           {/* Services dropdown */}
