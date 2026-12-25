@@ -35,6 +35,7 @@ export default function HomeHeroTitle() {
           "[AI Fashion & Product Photography] for Ecommerce Brands",
           "Realistic [AI Fashion] Photography \n for Ecommerce Brands",
           "[AI Fashion & Product Photography]",
+          "AI Fashion & Product Photography for Global E-commerce Brands",
         ];
         setTitle(legacy.includes(value) ? defaultHeroTitle : value);
       } catch {
