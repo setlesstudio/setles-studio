@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const defaultHeroTitle = "AI Fashion & Product [Photography]\nfor\nGlobal E-commerce Brands";
+const defaultHeroTitle = "AI Fashion & Product [Photography Services]\nfor Ecommerce Brands in the United States";
 
 function formatTitle(value: string) {
   return value.split(/(\[[^\]]+\])/g).map((part, index) => {
@@ -35,7 +35,6 @@ export default function HomeHeroTitle() {
           "[AI Fashion & Product Photography] for Ecommerce Brands",
           "Realistic [AI Fashion] Photography \n for Ecommerce Brands",
           "[AI Fashion & Product Photography]",
-          "AI Fashion & Product Photography for Global E-commerce Brands",
         ];
         setTitle(legacy.includes(value) ? defaultHeroTitle : value);
       } catch {
@@ -51,9 +50,8 @@ export default function HomeHeroTitle() {
   if (title === defaultHeroTitle) {
     return (
       <span className="block text-[clamp(1.5rem,4.7vw,2.3rem)] lg:text-[clamp(1.35rem,2.25vw,2.3rem)]">
-        <span className="block">AI Fashion &amp; Product</span>
-        <span className="mt-1 block"><span className="text-brand">Photography</span> for</span>
-        <span className="mt-1 block">Global E-commerce Brands</span>
+        <span className="block">AI Fashion &amp; Product <span className="text-brand">Photography Services</span></span>{" "}
+        <span className="mt-1 block">for Ecommerce Brands in the United States</span>
       </span>
     );
   }
