@@ -15,7 +15,6 @@ import {
   TrendingUp,
   Plus,
 } from "lucide-react";
-import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 import CTABand from "@/components/CTABand";
@@ -167,18 +166,7 @@ function ProjectForm() {
   }
 
   return (
-    <form className="card grid gap-5 p-8 sm:p-10" onSubmit={handleSubmit}>
-      <Field label="Brand Name or Website URL" required htmlFor="brand">
-        <input
-          id="brand"
-          name="brand"
-          autoComplete="organization"
-          required
-          placeholder="Your brand name or yourbrand.com"
-          className={inputCls}
-        />
-      </Field>
-
+    <form className="card grid gap-4 p-6 sm:p-8" onSubmit={handleSubmit}>
       <Field label="Your Name" required htmlFor="name">
         <input
           id="name"
@@ -202,7 +190,7 @@ function ProjectForm() {
         />
       </Field>
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div>
         <Field label="Product Category" htmlFor="service">
           <select id="service" name="service" defaultValue="" className={inputCls}>
             <option value="">Choose a category</option>
@@ -213,35 +201,13 @@ function ProjectForm() {
             <option value="Other ecommerce products">Other ecommerce products</option>
           </select>
         </Field>
-        <Field label="Number of Final Images" htmlFor="images">
-          <select id="images" name="images" defaultValue="" className={inputCls}>
-            <option value="">Not decided yet</option>
-            <option value="1–10">1–10</option>
-            <option value="11–20">11–20</option>
-            <option value="21–50">21–50</option>
-            <option value="51–100">51–100</option>
-            <option value="100+">100+</option>
-          </select>
-        </Field>
-        <Field label="Target Launch Date" htmlFor="deadline">
-          <input id="deadline" name="deadline" type="date" className={inputCls} />
-        </Field>
-        <Field label="Estimated Budget (USD)" htmlFor="budget">
-          <select id="budget" name="budget" defaultValue="" className={inputCls}>
-            <option value="">Prefer to discuss</option>
-            <option value="Under $300">Under $300</option>
-            <option value="$300–$799">$300–$799</option>
-            <option value="$800–$1,999">$800–$1,999</option>
-            <option value="$2,000+">$2,000+</option>
-          </select>
-        </Field>
       </div>
 
       <Field label="Project Details" required htmlFor="message">
         <textarea
           id="message"
           name="message"
-          rows={5}
+          rows={4}
           required
           placeholder="How many products or SKUs do you have? What image styles do you need (studio, model, lifestyle or campaign)? Include a product photo or reference link if available."
           className={inputCls}
@@ -281,22 +247,20 @@ export default function ContactPageClient() {
   return (
     <>
 
-      <PageHero
-        eyebrow="Contact Us"
-        title={
-          <>
-            Start Your AI Fashion &amp; Product{" "}
-            <span className="text-brand">Photography Project</span>
-          </>
-        }
-        text="Share your product photos and creative brief to discuss a photography sample or project quote. We work remotely with brands across the United States and worldwide."
-        image="/images/project_image.jpeg"
-        imageMobile="/images/project_image.jpeg"
-        animateReveal
-      />
+      <section className="container-site pb-2 pt-24 sm:pt-28">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="eyebrow">Contact Us</p>
+          <h1 className="mt-3 font-display text-3xl font-semibold leading-tight sm:text-4xl">
+            Let&apos;s Discuss Your <span className="text-brand">Project</span>
+          </h1>
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
+            Tell us what you need. We&apos;ll review your enquiry and get back to you within 24 hours.
+          </p>
+        </div>
+      </section>
 
       {/* Form + Contact Info */}
-      <section className="container-site grid gap-12 py-24 lg:grid-cols-[1fr_1.6fr]">
+      <section className="container-site grid gap-8 pb-14 pt-6 lg:grid-cols-[0.85fr_1.5fr] lg:gap-10">
         {/* Left: contact info */}
         <Reveal className="space-y-6">
           <div>
@@ -349,51 +313,6 @@ export default function ContactPageClient() {
         </Reveal>
       </section>
 
-      {/* Why Work With Us */}
-      <section className="bg-cream py-20">
-        <div className="container-site">
-          <SectionHeading
-            eyebrow="Why Work With Us"
-            title="Professional Photography Services for Your Brand"
-            text="Our team combines creative direction, AI image production and careful review to create product and fashion visuals based on your brand references."
-          />
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {WHY_ITEMS.map((item, i) => (
-              <Reveal key={item.title} delay={i * 0.07}>
-                <div className="card h-full p-6">
-                  <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-soft text-brand">
-                    <item.icon size={20} />
-                  </span>
-                  <h3 className="mt-4 font-semibold">{item.title}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">{item.text}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="container-site py-20">
-        <SectionHeading
-          eyebrow="FAQ"
-          title="AI Fashion and Product Photography Service FAQs"
-          text="Answers about remote projects, product references, quotes, revisions and working with SetlesStudio."
-        />
-        <div className="mt-12">
-          <ContactFAQ />
-        </div>
-      </section>
-
-      <CTABand
-        title="Ready to Discuss Your Photography Project?"
-        text="Tell us what you sell, the images you need and where you plan to use them. Our team will help you plan the next step."
-        primary={{
-          href: `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi, I'd like to book a free consultation about AI fashion photography for my brand.")}`,
-          label: "Book a Free Consultation",
-        }}
-        image="/images/contact-page-last-section.jpeg"
-      />
     </>
   );
 }
