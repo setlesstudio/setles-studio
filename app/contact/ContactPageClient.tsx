@@ -1,66 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Mail,
-  Clock,
-  Globe,
-  CheckCircle2,
-  Send,
-  ImageIcon,
-  ShieldCheck,
-  Zap,
-  Repeat2,
-  DollarSign,
-  TrendingUp,
-  Plus,
-} from "lucide-react";
-import SectionHeading from "@/components/SectionHeading";
-import Reveal from "@/components/Reveal";
-import CTABand from "@/components/CTABand";
+import { CheckCircle2, Send, Mail, Clock } from "lucide-react";
 import { site } from "@/lib/data";
 
-// ─── Constants ────────────────────────────────────────────────────────────────
-
-const WHY_ITEMS = [
-  { icon: ImageIcon, title: "Product Detail Review", text: "We review finished images against the product photos and detail references you provide." },
-  { icon: ShieldCheck, title: "Creative Direction", text: "Model styling, backgrounds and compositions are planned around your brand brief." },
-  { icon: Zap, title: "Clear Project Schedule", text: "Image quantities, review stages and delivery dates are discussed before production." },
-  { icon: Repeat2, title: "Consistent Visual Style", text: "Shared model references, lighting and styling help connect images across a collection." },
-  { icon: DollarSign, title: "Custom Project Scope", text: "Choose the image quantity and creative direction that fit your products and campaign." },
-  { icon: TrendingUp, title: "Remote Collaboration", text: "Work with our team remotely from the United States and worldwide." },
-];
-
-const CONTACT_FAQS = [
-  {
-    "q": "How do I start an AI fashion or product photography project?",
-    "a": "Share your brand name, product photos, image quantity, preferred visual style and intended use through the contact form or WhatsApp. Our team will review the brief and discuss the next steps."
-  },
-  {
-    "q": "Do you provide AI photography services for US brands remotely?",
-    "a": "Yes. SetlesStudio works remotely with clothing, beauty and ecommerce brands across the United States and worldwide. You can share product images and creative references online."
-  },
-  {
-    "q": "What information should I include in my enquiry?",
-    "a": "Include your product category, clear product photos, the number of images you need, important details to preserve, preferred model or background references and your target launch date."
-  },
-  {
-    "q": "Can you handle larger ecommerce catalog projects?",
-    "a": "We can review larger product catalogs and plan the work in agreed stages. Share the number of products, image requirements and deadline so we can assess the scope and schedule."
-  },
-  {
-    "q": "Can you sign a non disclosure agreement?",
-    "a": "If your project requires an NDA, mention it in your enquiry. We can discuss the document and confidentiality requirements before reviewing sensitive project materials."
-  },
-  {
-    "q": "How are revisions, pricing and delivery dates confirmed?",
-    "a": "The quote sets out the agreed deliverables, revision scope and schedule before production begins. These details depend on the number of images, product complexity and creative requirements."
-  }
-];
-
-// ─── Input styles (matching existing ContactForm) ─────────────────────────────
 const inputCls =
-  "w-full rounded-2xl border border-ink/15 bg-white px-4 py-3 text-[15px] outline-none transition-colors placeholder:text-ink/30 focus:border-brand";
+  "w-full rounded-xl border border-ink/15 bg-white px-4 py-2.5 text-[15px] outline-none transition-colors placeholder:text-ink/30 focus:border-brand";
 
 function Field({
   label,
@@ -84,35 +29,6 @@ function Field({
   );
 }
 
-// ─── FAQ Accordion (reuses same pattern as existing FAQ component) ─────────────
-function ContactFAQ() {
-  const [open, setOpen] = useState<number | null>(0);
-  return (
-    <div className="mx-auto grid max-w-4xl gap-4">
-      {CONTACT_FAQS.map((f, i) => {
-        const isOpen = open === i;
-        return (
-          <div key={f.q} className={`card overflow-hidden transition-colors ${isOpen ? "border-brand/30" : ""}`}>
-            <button
-              type="button"
-              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
-              onClick={() => setOpen(isOpen ? null : i)}
-              aria-expanded={isOpen}
-            >
-              <span className="font-semibold">{f.q}</span>
-              <Plus size={18} className={`shrink-0 text-brand transition-transform duration-200 ${isOpen ? "rotate-45" : ""}`} />
-            </button>
-            {isOpen && (
-              <p className="px-6 pb-6 text-[15px] leading-relaxed text-ink-soft">{f.a}</p>
-            )}
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
-// ─── Main Form ────────────────────────────────────────────────────────────────
 function ProjectForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
@@ -148,17 +64,13 @@ function ProjectForm() {
 
   if (status === "success") {
     return (
-      <div className="card flex flex-col items-center p-12 text-center">
-        <CheckCircle2 size={48} className="text-brand" />
-        <h2 className="mt-4 font-display text-2xl font-semibold">Inquiry Sent!</h2>
-        <p className="mt-2 max-w-sm text-ink-soft">
-          Thank you! Your project inquiry has been sent successfully. We&apos;ll get back to you within 24 hours.
+      <div className="card flex flex-col items-center p-8 text-center">
+        <CheckCircle2 size={42} className="text-brand" />
+        <h2 className="mt-3 font-display text-2xl font-semibold">Inquiry Sent!</h2>
+        <p className="mt-2 max-w-sm text-sm text-ink-soft">
+          Thank you for reaching out. We&apos;ll get back to you within 24 hours.
         </p>
-        <button
-          type="button"
-          onClick={() => setStatus("idle")}
-          className="btn-outline mt-6"
-        >
+        <button type="button" onClick={() => setStatus("idle")} className="btn-outline mt-5">
           Send Another Inquiry
         </button>
       </div>
@@ -166,63 +78,43 @@ function ProjectForm() {
   }
 
   return (
-    <form className="card grid gap-4 p-6 sm:p-8" onSubmit={handleSubmit}>
-      <Field label="Your Name" required htmlFor="name">
-        <input
-          id="name"
-          name="name"
-          autoComplete="name"
-          required
-          placeholder="Your full name"
-          className={inputCls}
-        />
-      </Field>
-
-      <Field label="Email or WhatsApp Number" required htmlFor="contact">
-        <input
-          id="contact"
-          name="contact"
-          autoCapitalize="none"
-          spellCheck={false}
-          required
-          placeholder="you@yourbrand.com or +1 234 567 8900"
-          className={inputCls}
-        />
-      </Field>
-
-      <div>
-        <Field label="Product Category" htmlFor="service">
-          <select id="service" name="service" defaultValue="" className={inputCls}>
-            <option value="">Choose a category</option>
-            <option value="Clothing and apparel">Clothing and apparel</option>
-            <option value="Skincare and beauty">Skincare and beauty</option>
-            <option value="Footwear">Footwear</option>
-            <option value="Handbags and accessories">Handbags and accessories</option>
-            <option value="Other ecommerce products">Other ecommerce products</option>
-          </select>
+    <form className="card grid gap-4 p-5 sm:p-7" onSubmit={handleSubmit}>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Field label="Your Name" required htmlFor="name">
+          <input id="name" name="name" autoComplete="name" required placeholder="Your full name" className={inputCls} />
+        </Field>
+        <Field label="Email or WhatsApp Number" required htmlFor="contact">
+          <input id="contact" name="contact" autoCapitalize="none" spellCheck={false} required placeholder="you@yourbrand.com or +1 234 567 8900" className={inputCls} />
         </Field>
       </div>
 
-      <Field label="Project Details" required htmlFor="message">
+      <Field label="Product Category" htmlFor="service">
+        <select id="service" name="service" defaultValue="" className={inputCls}>
+          <option value="">Choose a category (optional)</option>
+          <option value="Clothing and apparel">Clothing and apparel</option>
+          <option value="Skincare and beauty">Skincare and beauty</option>
+          <option value="Footwear">Footwear</option>
+          <option value="Handbags and accessories">Handbags and accessories</option>
+          <option value="Other ecommerce products">Other ecommerce products</option>
+        </select>
+      </Field>
+
+      <Field label="Tell Us About Your Project" required htmlFor="message">
         <textarea
           id="message"
           name="message"
-          rows={4}
+          rows={3}
           required
-          placeholder="How many products or SKUs do you have? What image styles do you need (studio, model, lifestyle or campaign)? Include a product photo or reference link if available."
+          placeholder="Briefly describe your products and the photos or videos you need. You can share product images or reference links after we reply."
           className={inputCls}
         />
       </Field>
 
       {status === "error" && (
-        <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-600">{errorMsg}</p>
+        <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600">{errorMsg}</p>
       )}
 
-      <button
-        type="submit"
-        disabled={status === "loading"}
-        className="btn-primary w-full disabled:opacity-60"
-      >
+      <button type="submit" disabled={status === "loading"} className="btn-primary w-full disabled:opacity-60">
         {status === "loading" ? (
           <>
             <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white" />
@@ -230,89 +122,43 @@ function ProjectForm() {
           </>
         ) : (
           <>
-            Send Project <Send size={15} />
+            Send Message <Send size={15} />
           </>
         )}
       </button>
-
       <p className="text-center text-xs text-ink-soft">
-        We reply within 24 hours. We use your details to respond to this enquiry. See our <a href="/privacy" className="underline underline-offset-2">Privacy Policy</a>.
+        We usually reply within 24 hours. Your details are used only to respond to your enquiry.{" "}
+        <a href="/privacy" className="underline underline-offset-2">Privacy Policy</a>.
       </p>
     </form>
   );
 }
 
-// ─── Page ─────────────────────────────────────────────────────────────────────
 export default function ContactPageClient() {
   return (
-    <>
-
-      <section className="container-site pb-2 pt-24 sm:pt-28">
-        <div className="mx-auto max-w-3xl text-center">
+    <main className="container-site pb-10 pt-24 sm:pb-12 sm:pt-28">
+      <div className="mx-auto max-w-3xl">
+        <header className="mb-6 text-center">
           <p className="eyebrow">Contact Us</p>
-          <h1 className="mt-3 font-display text-3xl font-semibold leading-tight sm:text-4xl">
+          <h1 className="mt-2 font-display text-3xl font-semibold leading-tight sm:text-4xl">
             Let&apos;s Discuss Your <span className="text-brand">Project</span>
           </h1>
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
+          <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
             Tell us what you need. We&apos;ll review your enquiry and get back to you within 24 hours.
           </p>
+        </header>
+
+        <ProjectForm />
+
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm text-ink-soft">
+          <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2 hover:text-brand">
+            <Mail size={15} /> {site.email}
+          </a>
+          <span className="inline-flex items-center gap-2">
+            <Clock size={15} /> Response within 24 hours
+          </span>
         </div>
-      </section>
-
-      {/* Form + Contact Info */}
-      <section className="container-site grid gap-8 pb-14 pt-6 lg:grid-cols-[0.85fr_1.5fr] lg:gap-10">
-        {/* Left: contact info */}
-        <Reveal className="space-y-6">
-          <div>
-            <p className="eyebrow">Get in Touch</p>
-            <h2 className="mt-2 font-display text-2xl font-semibold leading-tight sm:text-3xl">
-              Tell Us About Your Photography Project
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Share your product category, image requirements and creative direction. Our team will review your brief and discuss a suitable project scope.
-            </p>
-          </div>
-
-          {/* Contact cards */}
-          {[
-            { icon: Mail,  label: "Email",         value: site.email, href: `mailto:${site.email}` },
-            { icon: Clock, label: "Response Time", value: "Within 24 Hours",        href: null },
-            { icon: Globe, label: "Availability",  value: "United States and worldwide, remote", href: null },
-          ].map(({ icon: Icon, label, value, href }) => (
-            <div key={label} className="flex gap-4">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand">
-                <Icon size={20} />
-              </span>
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-ink-soft">{label}</p>
-                {href ? (
-                  <a href={href} className="mt-0.5 font-semibold text-ink underline decoration-brand">
-                    {value}
-                  </a>
-                ) : (
-                  <p className="mt-0.5 font-semibold">{value}</p>
-                )}
-              </div>
-            </div>
-          ))}
-
-          {/* What happens next */}
-          <div className="card p-6 text-sm leading-relaxed text-ink-soft">
-            <p className="font-bold text-ink">What happens next?</p>
-            <ol className="mt-3 list-decimal space-y-2 pl-4">
-              <li>We review your products and goals.</li>
-              <li>You get a tailored proposal and timeline.</li>
-              <li>If a sample is suitable for your brief, we confirm its scope and timing before production.</li>
-            </ol>
-          </div>
-        </Reveal>
-
-        {/* Right: form */}
-        <Reveal delay={0.1}>
-          <ProjectForm />
-        </Reveal>
-      </section>
-
-    </>
+      </div>
+    </main>
   );
 }
