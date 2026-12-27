@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { CheckCircle2, Send, Mail, Clock } from "lucide-react";
 import { site } from "@/lib/data";
-import Image from "next/image";
 
 const inputCls =
   "w-full rounded-xl border border-ink/15 bg-white px-4 py-2.5 text-[15px] outline-none transition-colors placeholder:text-ink/30 focus:border-brand";
@@ -137,40 +136,27 @@ function ProjectForm() {
 
 export default function ContactPageClient() {
   return (
-    <main className="pb-8 sm:pb-10">
-      <section className="relative mt-[72px] h-[150px] overflow-hidden bg-ink text-white sm:h-[180px] lg:h-[200px]" aria-labelledby="contact-heading">
-        <Image
-          src="/images/portfolio-page-banner.jpeg"
-          alt="SetlesStudio creative photography work"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center"
-        />
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/15" />
-        <div className="container-site relative flex h-full flex-col justify-center">
-          <p className="eyebrow text-brand">Contact Us</p>
-          <h1 id="contact-heading" className="mt-2 max-w-2xl font-display text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
+    <main className="container-site pb-8 pt-20 sm:pb-10 sm:pt-24">
+      <div className="mx-auto max-w-3xl">
+        <header className="mb-4 text-center">
+          <p className="eyebrow">Contact Us</p>
+          <h1 className="mt-1 font-display text-3xl font-semibold leading-tight sm:text-4xl">
             Let&apos;s Discuss Your <span className="text-brand">Project</span>
           </h1>
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-white/90 sm:text-base">
+          <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
             Tell us what you need. We&apos;ll review your enquiry and get back to you within 24 hours.
           </p>
-        </div>
-      </section>
+        </header>
 
-      <div className="container-site mt-6">
-        <div className="mx-auto max-w-3xl">
-          <ProjectForm />
+        <ProjectForm />
 
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm text-ink-soft">
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm text-ink-soft">
           <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2 hover:text-brand">
             <Mail size={15} /> {site.email}
           </a>
           <span className="inline-flex items-center gap-2">
             <Clock size={15} /> Response within 24 hours
           </span>
-          </div>
         </div>
       </div>
     </main>
