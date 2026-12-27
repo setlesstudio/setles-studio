@@ -68,6 +68,10 @@ const furtherReading: Record<string, Array<{ slug: string; title: string }>> = {
     { slug: "ecommerce-product-photography-tips-2026-increase-sales", title: "Ecommerce product photography tips for product pages" },
     { slug: "ai-fashion-product-photography-studio-or-lifestyle", title: "Choose between studio and lifestyle product imagery" },
   ],
+  "ai-product-photography-ecommerce-brands-usa": [
+    { slug: "ai-skincare-product-photography-ecommerce-guide", title: "Explore skincare product photography examples" },
+    { slug: "ecommerce-product-photography-tips-2026-increase-sales", title: "Improve ecommerce product photography" },
+  ],
 };
 
 function articleDescription(slug: string, post: { metaDescription?: string; excerpt?: string }) {
@@ -172,6 +176,7 @@ export default async function BlogPostPage({
     "clothing-photography-guide-shoot-like-a-pro-studio": { href: "/services/realistic-ai-studio-photography", title: "Explore AI fashion photography for clothing brands" },
     "ai-skincare-product-photography-ecommerce-guide": { href: "/services/ai-beauty-skincare-photography", title: "Explore AI product photography for beauty and skincare brands" },
     "ecommerce-product-photography-tips-2026-increase-sales": { href: "/services", title: "Explore AI fashion and product photography services" },
+    "ai-product-photography-ecommerce-brands-usa": { href: "/services", title: "Explore SetlesStudio product photography services" },
   };
   const nextPost = allBlogs[index + 1];
   const related = relatedPages[params.slug] || (nextPost && { href: "/blog/" + (nextPost.slug?.current || nextPost.slug), title: articleHeading(nextPost.slug?.current || nextPost.slug, nextPost.title) });
