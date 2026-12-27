@@ -138,7 +138,7 @@ function ProjectForm() {
 export default function ContactPageClient() {
   return (
     <main className="pb-8 sm:pb-10">
-      <section className="relative mt-[72px] h-[190px] overflow-hidden bg-ink text-white sm:h-[230px] lg:h-[270px]" aria-labelledby="contact-heading">
+      <section className="relative mt-[72px] h-[150px] overflow-hidden bg-ink text-white sm:h-[180px] lg:h-[200px]" aria-labelledby="contact-heading">
         <Image
           src="/images/portfolio-page-banner.jpeg"
           alt="SetlesStudio creative photography work"
