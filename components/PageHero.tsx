@@ -23,6 +23,7 @@ export default function PageHero({
   imageAlt = "",
   video,
   fullHeight = true,
+  compactHero = false,
   animateReveal = false,
   containerClassName = "",
 }: {
@@ -46,6 +47,7 @@ export default function PageHero({
   imageAlt?: string;
   video?: string;
   fullHeight?: boolean;
+  compactHero?: boolean;
   animateReveal?: boolean;
   containerClassName?: string;
   isContactPage?: boolean;
@@ -222,7 +224,7 @@ export default function PageHero({
   ) : null;
 
   return (
-    <section className={`relative flex ${lightStudio ? "gap-6 bg-[#f7f7f5] pb-12 pt-24 text-ink md:min-h-screen md:justify-center md:pb-20" : `${fullHeight ? "min-h-screen" : "min-h-[560px]"} bg-ink pb-20 pt-28 text-white`} flex-col justify-end overflow-hidden`}>
+    <section className={`relative flex ${lightStudio ? "gap-6 bg-[#f7f7f5] pb-12 pt-24 text-ink md:min-h-screen md:justify-center md:pb-20" : `${compactHero ? "min-h-[360px] sm:min-h-[420px]" : fullHeight ? "min-h-screen" : "min-h-[560px]"} bg-ink pb-20 pt-28 text-white`} flex-col justify-end overflow-hidden`}>
       {videoBlock}
       {animateReveal && imageBlock ? (
         <div className="absolute inset-0">
