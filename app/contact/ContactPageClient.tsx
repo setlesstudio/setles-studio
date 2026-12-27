@@ -78,7 +78,7 @@ function ProjectForm() {
   }
 
   return (
-    <form className="card grid gap-4 p-5 sm:p-7" onSubmit={handleSubmit}>
+    <form className="card grid gap-3 p-4 sm:p-6" onSubmit={handleSubmit}>
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Your Name" required htmlFor="name">
           <input id="name" name="name" autoComplete="name" required placeholder="Your full name" className={inputCls} />
@@ -103,7 +103,7 @@ function ProjectForm() {
         <textarea
           id="message"
           name="message"
-          rows={3}
+          rows={2}
           required
           placeholder="Briefly describe your products and the photos or videos you need. You can share product images or reference links after we reply."
           className={inputCls}
@@ -136,14 +136,14 @@ function ProjectForm() {
 
 export default function ContactPageClient() {
   return (
-    <main className="container-site pb-10 pt-24 sm:pb-12 sm:pt-28">
+    <main className="container-site pb-8 pt-20 sm:pb-10 sm:pt-24">
       <div className="mx-auto max-w-3xl">
-        <header className="mb-6 text-center">
+        <header className="mb-4 text-center">
           <p className="eyebrow">Contact Us</p>
-          <h1 className="mt-2 font-display text-3xl font-semibold leading-tight sm:text-4xl">
+          <h1 className="mt-1 font-display text-3xl font-semibold leading-tight sm:text-4xl">
             Let&apos;s Discuss Your <span className="text-brand">Project</span>
           </h1>
-          <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
+          <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
             Tell us what you need. We&apos;ll review your enquiry and get back to you within 24 hours.
           </p>
         </header>
