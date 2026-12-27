@@ -56,8 +56,7 @@ export default function Navbar() {
     pathname === "/portfolio" ||
     pathname === "/pricing" ||
     pathname === "/learn" ||
-    pathname === "/blog" ||
-    pathname === "/contact";
+    pathname === "/blog";
 
   const opaque = scrolled || open || pathname === "/pricing" || !hasDarkHero || pathname === "/services/realistic-ai-studio-photography" || pathname === "/services/footwear-realistic-ai-photography";
 
