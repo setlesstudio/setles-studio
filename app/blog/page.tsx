@@ -62,6 +62,11 @@ function formatDate(d: string) {
 
 const priorityGuides = [
   {
+    href: "/blog/ai-product-photography-ecommerce-brands-usa",
+    title: "AI Product Photography for Ecommerce Brands",
+    text: "See product-focused examples and learn how to review clothing, skincare and footwear imagery for online stores.",
+  },
+  {
     href: "/blog/ai-fashion-photography-quality-control-garment-accuracy",
     title: "AI Fashion Photography Quality Control",
     text: "Use a practical checklist to review garment colour, fabric, seams, branding and fit before publishing.",
