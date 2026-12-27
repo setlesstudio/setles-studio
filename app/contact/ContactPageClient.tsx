@@ -202,7 +202,7 @@ function ProjectForm() {
         />
       </Field>
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-5">
         <Field label="Product Category" htmlFor="service">
           <select id="service" name="service" defaultValue="" className={inputCls}>
             <option value="">Choose a category</option>
@@ -211,28 +211,6 @@ function ProjectForm() {
             <option value="Footwear">Footwear</option>
             <option value="Handbags and accessories">Handbags and accessories</option>
             <option value="Other ecommerce products">Other ecommerce products</option>
-          </select>
-        </Field>
-        <Field label="Number of Final Images" htmlFor="images">
-          <select id="images" name="images" defaultValue="" className={inputCls}>
-            <option value="">Not decided yet</option>
-            <option value="1–10">1–10</option>
-            <option value="11–20">11–20</option>
-            <option value="21–50">21–50</option>
-            <option value="51–100">51–100</option>
-            <option value="100+">100+</option>
-          </select>
-        </Field>
-        <Field label="Target Launch Date" htmlFor="deadline">
-          <input id="deadline" name="deadline" type="date" className={inputCls} />
-        </Field>
-        <Field label="Estimated Budget (USD)" htmlFor="budget">
-          <select id="budget" name="budget" defaultValue="" className={inputCls}>
-            <option value="">Prefer to discuss</option>
-            <option value="Under $300">Under $300</option>
-            <option value="$300–$799">$300–$799</option>
-            <option value="$800–$1,999">$800–$1,999</option>
-            <option value="$2,000+">$2,000+</option>
           </select>
         </Field>
       </div>
@@ -293,6 +271,7 @@ export default function ContactPageClient() {
         image="/images/project_image.jpeg"
         imageMobile="/images/project_image.jpeg"
         animateReveal
+        compactHero
       />
 
       {/* Form + Contact Info */}
