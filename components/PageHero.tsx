@@ -142,7 +142,7 @@ export default function PageHero({
             <div aria-hidden="true" className="mb-3 h-[3px] w-8 rounded-full bg-brand" />
             <h1 className="font-display text-[clamp(1.8rem,4.7vw,2.8rem)] font-semibold leading-[1.06] tracking-tight lg:text-[clamp(1.7rem,2.45vw,2.6rem)]">{title}</h1>
             {text && <p className="mt-2.5 max-w-[520px] text-sm leading-[1.38] text-white/90 sm:text-[0.95rem] lg:max-w-none lg:text-[clamp(0.8rem,1vw,0.95rem)]">{text}</p>}
-            {children && <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
+            {children && <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2.5">{children}</div>}
           </div>
         </div>
       </section>
