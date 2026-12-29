@@ -1,1 +1,8 @@
-export default function HomeHeroTitle() {\n  return (\n    <span className=\"block text-[clamp(1.5rem,4.7vw,2.3rem)] lg:text-[clamp(1.35rem,2.25vw,2.3rem)]\">\n      <span className=\"block\">AI Fashion &amp; Product <span className=\"text-brand\">Photography</span></span>\n      <span className=\"block\"><span className=\"text-brand\">Services</span> for Ecommerce Brands Worldwide</span>\n    </span>\n  );\n}\n"
+export default function HomeHeroTitle() {
+  return (
+    <span className="block text-[clamp(1.5rem,4.7vw,2.3rem)] lg:text-[clamp(1.35rem,2.25vw,2.3rem)]">
+      <span className="block">AI Fashion &amp; Product <span className="text-brand">Photography</span></span>
+      <span className="block"><span className="text-brand">Services</span> for Ecommerce Brands Worldwide</span>
+    </span>
+  );
+}
