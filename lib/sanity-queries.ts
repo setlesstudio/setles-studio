@@ -9,6 +9,7 @@ import burgundyGuide from "@/content/burgundy-look.json";
 import comparison from "@/content/fashion-shoot-comparison.json";
 import skincareGuide from "@/content/ai-skincare-product-photography-ecommerce-guide.json";
 import usFashionCaseStudy from "@/content/ai-fashion-photography-case-study-us-fashion-brands.json";
+import ecommercePhotographyChallenges from "@/content/how-ai-solves-ecommerce-product-photography-challenges.json";
 
 const comparisonSlug = "ai-fashion-photography-vs-traditional-photoshoot-which-one-actually-fits-your-brand";
 const comparisonPublishedAt = "2026-11-24T18:48:05.421Z";
@@ -24,7 +25,7 @@ import garmentQualityGuide from "@/content/ai-fashion-photography-quality-contro
 import ecommerceProductGuide from "@/content/ai-product-photography-ecommerce-brands-usa.json";
 import aiDangers2027 from "@/content/dark-side-of-artificial-intelligence-dangers-2027.json";
 
-const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy, flatLayModelGuide, fashionCampaignGuide, garmentQualityGuide, ecommerceProductGuide, aiDangers2027];
+const studioGuides = [luxuryModelRealism, fashionContent, plumGuide, burgundyGuide, skincareGuide, usFashionCaseStudy, flatLayModelGuide, fashionCampaignGuide, garmentQualityGuide, ecommerceProductGuide, aiDangers2027, ecommercePhotographyChallenges];
 
 const apparelArticleSlug = "apparel-photography-stop-losing-sales-to-bad-photos";
 const legacyApparelSlug = `${apparelArticleSlug}-`;
